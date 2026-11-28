@@ -56,17 +56,19 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 2 new roles this update · 1364 tracked total · updated `2026-11-28T12:12:39+00:00`
+### 🆕 3 new roles this update · 1363 tracked total · updated `2026-11-28T20:18:11+00:00`
 
 | Firm | New roles |
 | --- | ---: |
 | Robert Half | 1 |
-| Honda | 1 |
+| Agility Connect | 1 |
+| DHL | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Artificial Intelligence Ai Engineer](https://www.roberthalf.com/us/en/job/cincinnati-oh/artificial-intelligence-ai-engineer/04340-0013537148-usen) | Robert Half | Cincinnati, 04340 | 2026-11-28 |
-| [ADAS Test Engineer](https://careers.honda.com/us/en/job/12684) | Honda | Raymond, Ohio, United States | 2026-11-28 |
+| [Data Engineer](https://www.roberthalf.com/us/en/job/cincinnati-oh/data-engineer/02940-0013519706-usen) | Robert Half | Cincinnati, 02940 | 2026-11-28 |
+| [Senior Back End Developer](https://agilityconnect.io/jobs/8649) | Agility Connect | Columbus, Ohio | 2026-11-28 |
+| [Dir IT Database Administration](https://cf-apply.jobappnetwork.com/apply/c_dhl/l_en/Dir-IT-Database-Administration-USO--job-Westerville-OH-US-11185478.html) | DHL | Westerville, Ohio | 2026-11-28 |
 <!-- JOBS:END -->
 
 ## How it works
