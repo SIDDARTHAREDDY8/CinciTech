@@ -56,15 +56,17 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 1344 tracked total · updated `2026-11-29T02:20:34+00:00`
+### 🆕 2 new roles this update · 1345 tracked total · updated `2026-11-29T12:10:00+00:00`
 
 | Firm | New roles |
 | --- | ---: |
 | Robert Half | 1 |
+| Lincoln Electric | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Artificial Intelligence Ai Engineer](https://www.roberthalf.com/us/en/job/cincinnati-oh/artificial-intelligence-ai-engineer/04340-0013537148-usen) | Robert Half | Cincinnati, 04340 | 2026-11-29 |
+| [Data Engineer](https://www.roberthalf.com/us/en/job/cincinnati-oh/data-engineer/02940-0013519706-usen) | Robert Half | Cincinnati, 02940 | 2026-11-29 |
+| [Quality Assurance Technician - Electronics Manufacturing](https://jobs.lincolnelectric.com/job/Cleveland-Quality-Assurance-Technician-Electronics-Manufacturing-OH-44117/1442045633/) | Lincoln Electric | OH | 2026-11-29 |
 <!-- JOBS:END -->
 
 ## How it works
