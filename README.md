@@ -56,19 +56,19 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 3 new roles this update · 1344 tracked total · updated `2026-11-29T20:46:47+00:00`
+### 🆕 3 new roles this update · 1322 tracked total · updated `2026-11-30T03:04:46+00:00`
 
 | Firm | New roles |
 | --- | ---: |
 | Robert Half | 1 |
-| Honda | 1 |
-| L3Harris | 1 |
+| Root Insurance | 1 |
+| Dana Incorporated | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Artificial Intelligence Ai Engineer](https://www.roberthalf.com/us/en/job/cincinnati-oh/artificial-intelligence-ai-engineer/04340-0013537148-usen) | Robert Half | Cincinnati, 04340 | 2026-11-29 |
-| [ADAS Test Engineer](https://careers.honda.com/us/en/job/12684) | Honda | Raymond, Ohio, United States | 2026-11-29 |
-| [Senior Manager, IT Architecture - Generative AI & Services](https://careers.l3harris.com/en/job/united-states/senior-manager-it-architecture-generative-ai-and-services/4832/102258066016) | L3Harris | Remote | 2026-11-29 |
+| [Data Engineer](https://www.roberthalf.com/us/en/job/cincinnati-oh/data-engineer/02940-0013519706-usen) | Robert Half | Cincinnati, 02940 | 2026-11-30 |
+| [Lead Data Scientist, Telematics](https://ats.rippling.com/joinroot/jobs/bae91667-0606-40bb-9ff5-ee606d82ef72) | Root Insurance | Remote (United States) | 2026-11-30 |
+| [Test Engineer](https://jobs.dana.com/job/Maumee-Test-Engineer-OH-43537/1434982900/) | Dana Incorporated | OH | 2026-11-30 |
 <!-- JOBS:END -->
 
 ## How it works
