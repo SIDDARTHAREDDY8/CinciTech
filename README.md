@@ -56,17 +56,49 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 2 new roles this update · 1320 tracked total · updated `2026-11-30T13:49:10+00:00`
+### 🆕 21 new roles this update · 1305 tracked total · updated `2026-12-01T06:03:36+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 1 |
-| Honda | 1 |
+| Great American Insurance | 3 |
+| OhioHealth | 3 |
+| Robert Half | 2 |
+| Cleveland Clinic | 2 |
+| Apex Systems | 1 |
+| CareSource | 1 |
+| Fifth Third Bank | 1 |
+| Nationwide | 1 |
+| Sherwin-Williams | 1 |
+| FirstEnergy | 1 |
+| Huntington Bank | 1 |
+| GE Aerospace | 1 |
+| Vertiv | 1 |
+| Cintas | 1 |
+| Lincoln Electric | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Artificial Intelligence Ai Engineer](https://www.roberthalf.com/us/en/job/cincinnati-oh/artificial-intelligence-ai-engineer/04340-0013537148-usen) | Robert Half | Cincinnati, 04340 | 2026-11-30 |
-| [ADAS Test Engineer](https://careers.honda.com/us/en/job/12684) | Honda | Raymond, Ohio, United States | 2026-11-30 |
+| [ServiceNow CMDB Technical Analyst- REMOTE](https://www.apexsystems.com/job/3060387_usa/servicenow-cmdb-technical-analyst--remote) | Apex Systems | Remote, WI | 2026-12-01 |
+| [Data Engineer](https://www.roberthalf.com/us/en/job/cincinnati-oh/data-engineer/02940-0013519706-usen) | Robert Half | Cincinnati, 02940 | 2026-12-01 |
+| [Ai Data Resource](https://www.roberthalf.com/us/en/job/cincinnati-oh/ai-data-resource/03863-0013528923-usen) | Robert Half | Cincinnati, 03730 | 2026-12-01 |
+| [2027 Summer Internship Program - Software Engineer](https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Software-Engineer_R14137) | CareSource | Remote | 2026-12-01 |
+| [Business Controls Analyst - Commercial and Payments IT](https://fifththird.wd5.myworkdayjobs.com/53careers/job/Cincinnati-OH/Business-Controls-Associate---Commercial-and-Payments-IT_R71969-1) | Fifth Third Bank | Cincinnati, OH | 2026-12-01 |
+| [Software Engineer – APIs & Integrations](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/CUBE-API-Senior-Developer_R9886-1) | Great American Insurance | Cincinnati, OH (USA) | 2026-12-01 |
+| [IT Hosting Intern - Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/IT-Hosting-Intern---Summer-2027_R9956) | Great American Insurance | Cincinnati, OH (USA) | 2026-12-01 |
+| [Enterprise Security Architect](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Enterprise-Security-Architect_R9958) | Great American Insurance | Cincinnati, OH (USA) | 2026-12-01 |
+| [Sr Engineer, Software Engineer (Identity & Access Management)](https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/Ohio---Columbus-Three-Nationwide-Plaza/Sr-Engineer--Software-Engineer--Identity---Access-Management-_101439-1) | Nationwide | Ohio - Columbus, Three Nationwide Plaza | 2026-12-01 |
+| [Senior Data Scientist](https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Cleveland-Clinic-Administrative-Campus/Senior-Data-Scientist_363599) | Cleveland Clinic | Cleveland Clinic Administrative Campus | 2026-12-01 |
+| [Senior Data Scientist](https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Cleveland-Clinic-Administrative-Campus/Senior-Data-Scientist_363597-1) | Cleveland Clinic | Cleveland Clinic Administrative Campus | 2026-12-01 |
+| [Lead AI Platform Infrastructure Engineer](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2629442) | Sherwin-Williams | Cleveland, OH, United States | 2026-12-01 |
+| [Asset Management Systems Analyst III - Asset & Records Control - Center for Advanced Energy Technology](https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/106047) | FirstEnergy | Akron, OH, United States | 2026-12-01 |
+| [QA Testing Analyst - Senior](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/QA-Testing-Analyst---Senior_R0078085) | Huntington Bank | Columbus, OH | 2026-12-01 |
+| [IT Manager - Server/Storage Operations](https://ohiohealth.wd5.myworkdayjobs.com/OhioHealthJobs/job/HYBRID---BLOM-ADMINISTRATIVE-CAMPUS/IT-Manager---Server-Storage-Operations_JR161371) | OhioHealth | HYBRID - BLOM ADMINISTRATIVE CAMPUS | 2026-12-01 |
+| [IT Manager - Voice Operations](https://ohiohealth.wd5.myworkdayjobs.com/OhioHealthJobs/job/HYBRID---BLOM-ADMINISTRATIVE-CAMPUS/IT-Manager---Voice-Operations_JR161376-1) | OhioHealth | HYBRID - BLOM ADMINISTRATIVE CAMPUS | 2026-12-01 |
+| [IT Manager - Infrastructure Operations + Automation](https://ohiohealth.wd5.myworkdayjobs.com/OhioHealthJobs/job/HYBRID---BLOM-ADMINISTRATIVE-CAMPUS/IT-Manager---Infrastructure-Operations---Automation_JR161105) | OhioHealth | HYBRID - BLOM ADMINISTRATIVE CAMPUS | 2026-12-01 |
+| [Software Engineer](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Evendale/Software-Engineer_R5043764-2) | GE Aerospace | Evendale | 2026-12-01 |
+| [Quality Engineer](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20288161) | Vertiv | Ironton, OH, United States | 2026-12-01 |
+| [Quality Assurance Auditor - First Aid and Safety - 2nd Shift](https://careers.cintas.com/job/Middletown-Quality-Assurance-Auditor-First-Aid-and-Safety-2nd-Shift-OH-45044/1432424300/) | Cintas | OH | 2026-12-01 |
+| [Manager, IT Platform Engineering](https://jobs.lincolnelectric.com/job/Cleveland-Manager%2C-IT-Platform-Engineering-OH-44117/1461927533/) | Lincoln Electric | OH | 2026-12-01 |
 <!-- JOBS:END -->
 
 ## How it works
