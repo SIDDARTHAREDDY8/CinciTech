@@ -56,51 +56,39 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 23 new roles this update · 1299 tracked total · updated `2026-12-02T02:23:24+00:00`
+### 🆕 15 new roles this update · 1301 tracked total · updated `2026-12-03T02:19:33+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Vertiv | 4 |
-| TEKsystems | 3 |
-| Gina's Tech Jobs | 2 |
-| Next Step Systems | 2 |
-| FirstEnergy | 2 |
-| Robert Half | 1 |
-| Vernovis | 1 |
-| Kao USA | 1 |
-| Forge Biologics | 1 |
-| Branch Insurance | 1 |
-| Sherwin-Williams | 1 |
-| Owens Corning | 1 |
-| Total Quality Logistics | 1 |
-| L3Harris | 1 |
-| Festo | 1 |
+| Robert Half | 2 |
+| Sherwin-Williams | 2 |
+| Cintas | 2 |
+| DHL | 2 |
+| Apex Systems | 1 |
+| Agility Connect | 1 |
+| Path Robotics | 1 |
+| Root Insurance | 1 |
+| Westfield Insurance | 1 |
+| Battelle | 1 |
+| Honda | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Netsuite Administrator](https://careers.teksystems.com/us/en/job/JP-006452770/Netsuite-Administrator) | TEKsystems | Cleveland, Ohio | 2026-12-02 |
-| [Data Engineer](https://careers.teksystems.com/us/en/job/JP-006452323/Data-Engineer) | TEKsystems | Cincinnati, Ohio | 2026-12-02 |
-| [Netsuite Administrator](https://careers.teksystems.com/us/en/job/JP-006452990/Netsuite-Administrator) | TEKsystems | Cincinnati, Ohio | 2026-12-02 |
-| [Artificial Intelligence Ai Engineer](https://www.roberthalf.com/us/en/job/cincinnati-oh/artificial-intelligence-ai-engineer/04340-0013537148-usen) | Robert Half | Cincinnati, 04340 | 2026-12-02 |
-| [Data Analyst, Power BI Dashboards and Visualization Tools Experience Required – Work From Home](https://www.ginastechjobs.com/job/data-analyst-powerbi-dashboards-experience-required-work-from-home/) | Gina's Tech Jobs | Chicago, IL, USA (Remote) | 2026-12-02 |
-| [Senior Full Stack Developer – Work From Home](https://www.ginastechjobs.com/job/senior-full-stack-developer-work-from-home-3/) | Gina's Tech Jobs | Chicago, IL, USA (Remote) | 2026-12-02 |
-| [Senior Business Systems Analyst with SQL Experience – Work From Home](https://www.nextstepsystems.com/job/senior-business-systems-analyst-work-from-home/) | Next Step Systems | New Orleans, LA, USA (Remote) | 2026-12-02 |
-| [Ivalua Functional Analyst (Ivalua L2, L3 Certified) – Contract Position – Work From Home](https://www.nextstepsystems.com/job/ivalua-functional-analyst-ivalua-l2-l3-certified-contract-position-work-from-home/) | Next Step Systems | Annapolis, MD, USA (Remote) | 2026-12-02 |
-| [Internal Audit Manager](https://vernovis.com/blog/jobs/12211/) | Vernovis | Cincinnati, | 2026-12-02 |
-| [Research Scientist - Formulation](https://kao.voyse.io/gh-job/4731576006?gh_jid=4731576006) | Kao USA | Cincinnati | 2026-12-02 |
-| [Senior Specialist, IT Quality Assurance (GxP)](https://boards.greenhouse.io/forgebiologics/jobs/6270555004?gh_jid=6270555004) | Forge Biologics | Columbus, Ohio | 2026-12-02 |
-| [Technical Writer](https://job-boards.greenhouse.io/branch/jobs/8220887003) | Branch Insurance | Remote, US | 2026-12-02 |
-| [IT - Vendor Management Technical Analyst](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2629427) | Sherwin-Williams | Cleveland, OH, United States | 2026-12-02 |
-| [Systems Administrator - End User Services & IT Planning - Akron FirstEnergy Headquarters](https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/105130) | FirstEnergy | Akron, OH, United States | 2026-12-02 |
-| [Advanced Business Analyst - Data Analytics & Insights](https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/106057) | FirstEnergy | Akron, OH, United States | 2026-12-02 |
-| [Associate Application Engineer, AC Power](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20285641) | Vertiv | Delaware, OH, United States | 2026-12-02 |
-| [CAPEX Project Manager, Test Engineering](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20287556) | Vertiv | Delaware, OH, United States | 2026-12-02 |
-| [Supervisor, Test Engineering](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20287557) | Vertiv | Delaware, OH, United States | 2026-12-02 |
-| [Sr. Firmware Engineer](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286699) | Vertiv | Delaware, OH, United States | 2026-12-02 |
-| [Operational Technology (OT/ICS) Network Engineer](https://careers.owenscorning.com/job/Toledo-Operational-Technology-%28OTICS%29-Network-Engineer-OH-43659-0001/1435475300/) | Owens Corning | OH | 2026-12-02 |
-| [Director of Software Engineering](https://careers.tql.com/en_US/TQLexternalcareers/JobDetail/Director-of-Software-Engineering/19977?source=External+Career+Site) | Total Quality Logistics | Cincinnati, Ohio, USA | 2026-12-02 |
-| [Lead, Supplier Quality Engineer, Supplier Quality Auditor](https://careers.l3harris.com/en/job/united-states/lead-supplier-quality-engineer-supplier-quality-auditor/4832/104059259872) | L3Harris | Remote | 2026-12-02 |
-| [Supplier Quality Engineer Expert](https://jobs.festo.com/job/Mason-Supplier-Quality-Engineer-Expert-IL-45039/1462322333/) | Festo | Mason, US, 45039 | 2026-12-02 |
+| [Mid-level HRIT Cloud Analyst (Comp)](https://www.apexsystems.com/job/3060946_usa/mid-level-hrit-cloud-analyst-comp) | Apex Systems | Akron, OH | 2026-12-03 |
+| [Data Engineer](https://www.roberthalf.com/us/en/job/cincinnati-oh/data-engineer/02940-0013519706-usen) | Robert Half | Cincinnati, 02940 | 2026-12-03 |
+| [Ai Data Resource](https://www.roberthalf.com/us/en/job/cincinnati-oh/ai-data-resource/03863-0013528923-usen) | Robert Half | Cincinnati, 03730 | 2026-12-03 |
+| [Data Engineer](https://agilityconnect.io/jobs/8650) | Agility Connect | Cincinnati, OH | 2026-12-03 |
+| [Senior Machine Learning Engineer (World Models, Robot Learning, Reinforcement Learning)](https://boards.greenhouse.io/pathrobotics/jobs/8968350002?gh_jid=8968350002) | Path Robotics | Columbus, OH / San Francisco, CA | 2026-12-03 |
+| [Staff Data Scientist / ML Engineer, LTV](https://ats.rippling.com/joinroot/jobs/478d6fff-8380-4fa1-beaa-cc8b1c063b23) | Root Insurance | Remote (United States) | 2026-12-03 |
+| [Senior AI Platform Enablement Engineer](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2629447) | Sherwin-Williams | Cleveland, OH, United States | 2026-12-03 |
+| [IT - Senior Analyst](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2630412) | Sherwin-Williams | Cleveland, OH, United States | 2026-12-03 |
+| [Data Science Intern (Summer 2027)](https://fa-exdv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Careers/job/12079) | Westfield Insurance | Westfield Center, OH, United States | 2026-12-03 |
+| [IT Support Technician (Early Career)](https://jobs.battelle.org/us/en/job/76754) | Battelle | Columbus, OH | 2026-12-03 |
+| [Senior SAP Basis Engineer](https://careers.honda.com/us/en/job/13455) | Honda | Marysville, Ohio, United States | 2026-12-03 |
+| [SAP Functional Analyst-Level 3-Service Management](https://careers.cintas.com/job/Mason-SAP-Functional-Analyst-Level-3-Service-Management-OH-45040/1455228800/) | Cintas | OH | 2026-12-03 |
+| [IT Manager - Operational Technology](https://careers.cintas.com/job/Mason-IT-Manager-Operational-Technology-OH-45040/1435842600/) | Cintas | OH | 2026-12-03 |
+| [Quality Assurance Supervisor](https://cf-apply.jobappnetwork.com/apply/c_dhl/l_en/Quality-Assurance-Supervisor-USN-job-Canal-Winchester-OH-US-11188968.html) | DHL | Canal Winchester, Ohio | 2026-12-03 |
+| [Data Science and AI Mgr](https://cf-apply.jobappnetwork.com/apply/c_dhl/l_en/Data-Science-and-AI-Mgr-USO-job-Westerville-OH-US-11188937.html) | DHL | Westerville, Ohio | 2026-12-03 |
 <!-- JOBS:END -->
 
 ## How it works
