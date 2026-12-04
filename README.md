@@ -56,39 +56,47 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 15 new roles this update · 1301 tracked total · updated `2026-12-03T02:19:33+00:00`
+### 🆕 22 new roles this update · 1320 tracked total · updated `2026-12-04T04:23:26+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 2 |
+| Agility Connect | 3 |
+| FirstEnergy | 3 |
+| Cintas | 3 |
+| AtriCure | 2 |
+| Forge Biologics | 2 |
 | Sherwin-Williams | 2 |
-| Cintas | 2 |
-| DHL | 2 |
-| Apex Systems | 1 |
-| Agility Connect | 1 |
-| Path Robotics | 1 |
-| Root Insurance | 1 |
-| Westfield Insurance | 1 |
-| Battelle | 1 |
-| Honda | 1 |
+| L3Harris | 2 |
+| Procter & Gamble | 1 |
+| Vertiv | 1 |
+| STERIS | 1 |
+| Park National Bank | 1 |
+| Lubrizol | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Mid-level HRIT Cloud Analyst (Comp)](https://www.apexsystems.com/job/3060946_usa/mid-level-hrit-cloud-analyst-comp) | Apex Systems | Akron, OH | 2026-12-03 |
-| [Data Engineer](https://www.roberthalf.com/us/en/job/cincinnati-oh/data-engineer/02940-0013519706-usen) | Robert Half | Cincinnati, 02940 | 2026-12-03 |
-| [Ai Data Resource](https://www.roberthalf.com/us/en/job/cincinnati-oh/ai-data-resource/03863-0013528923-usen) | Robert Half | Cincinnati, 03730 | 2026-12-03 |
-| [Data Engineer](https://agilityconnect.io/jobs/8650) | Agility Connect | Cincinnati, OH | 2026-12-03 |
-| [Senior Machine Learning Engineer (World Models, Robot Learning, Reinforcement Learning)](https://boards.greenhouse.io/pathrobotics/jobs/8968350002?gh_jid=8968350002) | Path Robotics | Columbus, OH / San Francisco, CA | 2026-12-03 |
-| [Staff Data Scientist / ML Engineer, LTV](https://ats.rippling.com/joinroot/jobs/478d6fff-8380-4fa1-beaa-cc8b1c063b23) | Root Insurance | Remote (United States) | 2026-12-03 |
-| [Senior AI Platform Enablement Engineer](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2629447) | Sherwin-Williams | Cleveland, OH, United States | 2026-12-03 |
-| [IT - Senior Analyst](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2630412) | Sherwin-Williams | Cleveland, OH, United States | 2026-12-03 |
-| [Data Science Intern (Summer 2027)](https://fa-exdv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Careers/job/12079) | Westfield Insurance | Westfield Center, OH, United States | 2026-12-03 |
-| [IT Support Technician (Early Career)](https://jobs.battelle.org/us/en/job/76754) | Battelle | Columbus, OH | 2026-12-03 |
-| [Senior SAP Basis Engineer](https://careers.honda.com/us/en/job/13455) | Honda | Marysville, Ohio, United States | 2026-12-03 |
-| [SAP Functional Analyst-Level 3-Service Management](https://careers.cintas.com/job/Mason-SAP-Functional-Analyst-Level-3-Service-Management-OH-45040/1455228800/) | Cintas | OH | 2026-12-03 |
-| [IT Manager - Operational Technology](https://careers.cintas.com/job/Mason-IT-Manager-Operational-Technology-OH-45040/1435842600/) | Cintas | OH | 2026-12-03 |
-| [Quality Assurance Supervisor](https://cf-apply.jobappnetwork.com/apply/c_dhl/l_en/Quality-Assurance-Supervisor-USN-job-Canal-Winchester-OH-US-11188968.html) | DHL | Canal Winchester, Ohio | 2026-12-03 |
-| [Data Science and AI Mgr](https://cf-apply.jobappnetwork.com/apply/c_dhl/l_en/Data-Science-and-AI-Mgr-USO-job-Westerville-OH-US-11188937.html) | DHL | Westerville, Ohio | 2026-12-03 |
+| [Android Engineer](https://agilityconnect.io/jobs/8662) | Agility Connect | Cincinnati, OH | 2026-12-04 |
+| [Java & Test Data Management Lead Engineer](https://agilityconnect.io/jobs/8658) | Agility Connect | OH | 2026-12-04 |
+| [Sr Scrum Master](https://agilityconnect.io/jobs/8660) | Agility Connect | OH | 2026-12-04 |
+| [Senior Software Engineer](https://job-boards.greenhouse.io/atricure/jobs/4531438009) | AtriCure | Mason, OH | 2026-12-04 |
+| [Senior Systems Engineer](https://job-boards.greenhouse.io/atricure/jobs/4531492009) | AtriCure | Mason, OH | 2026-12-04 |
+| [Associate Manager, QA Operations - AAV Manufacturing (2nd shift)](https://boards.greenhouse.io/forgebiologics/jobs/6278294004?gh_jid=6278294004) | Forge Biologics | Columbus, Ohio | 2026-12-04 |
+| [Specialist I, QA Operations (2nd shift)](https://boards.greenhouse.io/forgebiologics/jobs/6279560004?gh_jid=6279560004) | Forge Biologics | Columbus, Ohio | 2026-12-04 |
+| [SCADA Senior Full Stack Application Developer - Industrial Automation](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2630420) | Sherwin-Williams | Cleveland, OH, United States | 2026-12-04 |
+| [Business Systems Analyst](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2630438) | Sherwin-Williams | Cleveland, OH, United States | 2026-12-04 |
+| [Application Configuration Analyst - IT Transmission Systems & Compliance](https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/104800) | FirstEnergy | Akron, OH, United States | 2026-12-04 |
+| [Cyber Threat Hunting Analyst - Cyber Security & TSOC](https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/105258) | FirstEnergy | Akron, OH, United States | 2026-12-04 |
+| [Solutions Architect - IT Enterprise Platforms](https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/106045) | FirstEnergy | Akron, OH, United States | 2026-12-04 |
+| [Senior Software Engineer - Artwork](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Senior-Software-Engineer---Artwork_R000162989) | Procter & Gamble | CINCINNATI GENERAL OFFICES | 2026-12-04 |
+| [Sr. Automation Engineer](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20285867) | Vertiv | Delaware, OH, United States | 2026-12-04 |
+| [Senior Software Development Engineer in Test (SDET)](https://career4.successfactors.com/careers?company=steriscorpP&lang=en_US&career_ns=job_application&career_job_req_id=57022&jobPipeline=PhenomCareerSite) | STERIS | Mentor, Ohio | 2026-12-04 |
+| [Digital Systems Analyst](https://recruiting.ultipro.com/PAR1025PNATB/JobBoard/78198a68-8e94-4f76-b970-3a27214b2ee3/OpportunityDetail?opportunityId=63a5b123-b531-4d9f-ad3c-cb95eef7b289) | Park National Bank | CEN Newark Alford Bldg | 2026-12-04 |
+| [Software Engineer-Level 1-Emerging Technology](https://careers.cintas.com/job/Mason-Software-Engineer-Level-1-Emerging-Technology-OH-45040/1455560400/) | Cintas | OH | 2026-12-04 |
+| [SAP Developer-Level 3-MDG](https://careers.cintas.com/job/Mason-SAP-Developer-Level-3-MDG-OH-45040/1455632200/) | Cintas | OH | 2026-12-04 |
+| [IT Data Engineer-Level 3](https://careers.cintas.com/job/Mason-IT-Data-Engineer-Level-3-OH-45040/1426468300/) | Cintas | OH | 2026-12-04 |
+| [Senior Corporate Software Quality Engineer](https://jobs.lubrizol.com/job/Brecksville-Senior-Corporate-Software-Quality-Engineer-OH-44141-3247/1434279900/) | Lubrizol | OH | 2026-12-04 |
+| [Sr. Specialist, Supplier Quality Engineer](https://careers.l3harris.com/en/job/united-states/sr-specialist-supplier-quality-engineer/4832/104152256240) | L3Harris | Remote | 2026-12-04 |
+| [Sr. Specialist, Supplier Quality Engineer](https://careers.l3harris.com/en/job/united-states/sr-specialist-supplier-quality-engineer/4832/104152256208) | L3Harris | Remote | 2026-12-04 |
 <!-- JOBS:END -->
 
 ## How it works
