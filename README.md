@@ -56,20 +56,23 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 4 new roles this update · 1322 tracked total · updated `2026-12-05T07:51:06+00:00`
+### 🆕 8 new roles this update · 1327 tracked total · updated `2026-12-05T18:08:53+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Huntington Bank | 2 |
-| Robert Half | 1 |
-| L3Harris | 1 |
+| Agility Connect | 6 |
+| DHL | 2 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Ai Data Resource](https://www.roberthalf.com/us/en/job/cincinnati-oh/ai-data-resource/03863-0013528923-usen) | Robert Half | Cincinnati, 03730 | 2026-12-05 |
-| [IAM RACF Security Engineer - Expert](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/IAM-Engineer---Expert_R0077775) | Huntington Bank | Columbus, OH | 2026-12-05 |
-| [Cybersecurity Analyst (Elevate)](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Cybersecurity-Analyst--Elevate-_R0077487) | Huntington Bank | Columbus, OH | 2026-12-05 |
-| [Senior Specialist, Software Engineering 1](https://careers.l3harris.com/en/job/mason/senior-specialist-software-engineering-1/4832/104196599632) | L3Harris | Mason, OH | 2026-12-05 |
+| [Android Engineer](https://agilityconnect.io/jobs/8680) | Agility Connect | Cincinnati, OH | 2026-12-05 |
+| [Senior Cloud Linux Infrastructure Engineer](https://agilityconnect.io/jobs/8672) | Agility Connect | Columbus, OH | 2026-12-05 |
+| [Senior Data Analyst](https://agilityconnect.io/jobs/8673) | Agility Connect | Columbus, OH | 2026-12-05 |
+| [Senior Full Stack Developer](https://agilityconnect.io/jobs/8671) | Agility Connect | Columbus, OH | 2026-12-05 |
+| [Forward Deployed Engineer](https://agilityconnect.io/jobs/8681) | Agility Connect | Cincinnati, OH | 2026-12-05 |
+| [Software Developer](https://agilityconnect.io/jobs/8674) | Agility Connect | Columbus, OH | 2026-12-05 |
+| [Quality Assurance Manager I](https://cf-apply.jobappnetwork.com/apply/c_dhl/l_en/QA-Manager-I-USN-job-Lockbourne-OH-US-11196032.html) | DHL | Lockbourne, Ohio | 2026-12-05 |
+| [Director IT](https://cf-apply.jobappnetwork.com/apply/c_dhl/l_en/Director-IT-USO--job-Westerville-OH-US-11196818.html) | DHL | Westerville, Ohio | 2026-12-05 |
 <!-- JOBS:END -->
 
 ## How it works
