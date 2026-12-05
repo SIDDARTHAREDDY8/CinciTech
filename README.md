@@ -56,27 +56,20 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 8 new roles this update · 1331 tracked total · updated `2026-12-04T22:42:57+00:00`
+### 🆕 4 new roles this update · 1322 tracked total · updated `2026-12-05T07:51:06+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| CareSource | 2 |
-| Path Robotics | 2 |
-| 84.51° | 1 |
-| Worthington Steel | 1 |
-| Cintas | 1 |
+| Huntington Bank | 2 |
+| Robert Half | 1 |
 | L3Harris | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Lead Software Engineer (P1016)](https://job-boards.greenhouse.io/8451/jobs/8950546002) | 84.51° | Cincinnati, OH; Chicago, IL | 2026-12-04 |
-| [Systems Analyst II - EDI/Edifecs](https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/Systems-Analyst-II---EDI-Edifecs_R14603) | CareSource | Remote | 2026-12-04 |
-| [AI Developer](https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/AI-Developer_R12673-1) | CareSource | Remote | 2026-12-04 |
-| [Data Engineer, ML Ops (Perception)](https://boards.greenhouse.io/pathrobotics/jobs/8973142002?gh_jid=8973142002) | Path Robotics | Columbus, OH | 2026-12-04 |
-| [Senior Software Engineer, ML Inference Runtime](https://boards.greenhouse.io/pathrobotics/jobs/8973187002?gh_jid=8973187002) | Path Robotics | Columbus, Ohio | 2026-12-04 |
-| [Sr. OT Security Engineer](https://cbdt.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WorthingtonSteelCareers/job/43311) | Worthington Steel | Columbus, OH, United States | 2026-12-04 |
-| [BTP Applications Developer](https://careers.cintas.com/job/Mason-BTP-Applications-Developer-OH-45040/1455950200/) | Cintas | OH | 2026-12-04 |
-| [Systems Engineer Intern](https://careers.l3harris.com/en/job/mason/systems-engineer-intern/4832/104184785392) | L3Harris | Mason, OH | 2026-12-04 |
+| [Ai Data Resource](https://www.roberthalf.com/us/en/job/cincinnati-oh/ai-data-resource/03863-0013528923-usen) | Robert Half | Cincinnati, 03730 | 2026-12-05 |
+| [IAM RACF Security Engineer - Expert](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/IAM-Engineer---Expert_R0077775) | Huntington Bank | Columbus, OH | 2026-12-05 |
+| [Cybersecurity Analyst (Elevate)](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Cybersecurity-Analyst--Elevate-_R0077487) | Huntington Bank | Columbus, OH | 2026-12-05 |
+| [Senior Specialist, Software Engineering 1](https://careers.l3harris.com/en/job/mason/senior-specialist-software-engineering-1/4832/104196599632) | L3Harris | Mason, OH | 2026-12-05 |
 <!-- JOBS:END -->
 
 ## How it works
