@@ -56,23 +56,19 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 8 new roles this update · 1327 tracked total · updated `2026-12-05T18:08:53+00:00`
+### 🆕 3 new roles this update · 1308 tracked total · updated `2026-12-06T00:12:12+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Agility Connect | 6 |
-| DHL | 2 |
+| Robert Half | 1 |
+| Great American Insurance | 1 |
+| American Electric Power | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Android Engineer](https://agilityconnect.io/jobs/8680) | Agility Connect | Cincinnati, OH | 2026-12-05 |
-| [Senior Cloud Linux Infrastructure Engineer](https://agilityconnect.io/jobs/8672) | Agility Connect | Columbus, OH | 2026-12-05 |
-| [Senior Data Analyst](https://agilityconnect.io/jobs/8673) | Agility Connect | Columbus, OH | 2026-12-05 |
-| [Senior Full Stack Developer](https://agilityconnect.io/jobs/8671) | Agility Connect | Columbus, OH | 2026-12-05 |
-| [Forward Deployed Engineer](https://agilityconnect.io/jobs/8681) | Agility Connect | Cincinnati, OH | 2026-12-05 |
-| [Software Developer](https://agilityconnect.io/jobs/8674) | Agility Connect | Columbus, OH | 2026-12-05 |
-| [Quality Assurance Manager I](https://cf-apply.jobappnetwork.com/apply/c_dhl/l_en/QA-Manager-I-USN-job-Lockbourne-OH-US-11196032.html) | DHL | Lockbourne, Ohio | 2026-12-05 |
-| [Director IT](https://cf-apply.jobappnetwork.com/apply/c_dhl/l_en/Director-IT-USO--job-Westerville-OH-US-11196818.html) | DHL | Westerville, Ohio | 2026-12-05 |
+| [Ai Data Resource](https://www.roberthalf.com/us/en/job/cincinnati-oh/ai-data-resource/03863-0013528923-usen) | Robert Half | Cincinnati, 03730 | 2026-12-06 |
+| [IT Asset Management Analyst Intern - Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/IT-Asset-Management-Analyst-Intern---Summer-2027_R9906) | Great American Insurance | Cincinnati, OH (USA) | 2026-12-06 |
+| [Cyber Cloud Solution Engineer Principal](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/Cyber-Cloud-Solution-Engineer-Principal_R21423) | American Electric Power | Columbus, OH | 2026-12-06 |
 <!-- JOBS:END -->
 
 ## How it works
