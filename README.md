@@ -56,19 +56,9 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 3 new roles this update · 1308 tracked total · updated `2026-12-06T00:12:12+00:00`
+### 🟢 No new roles this update · **1307** roles open total · updated `2026-12-06T07:37:23+00:00`
 
-| Firm | New roles |
-| --- | ---: |
-| Robert Half | 1 |
-| Great American Insurance | 1 |
-| American Electric Power | 1 |
-
-| Role | Firm | Location | Found |
-| --- | --- | --- | --- |
-| [Ai Data Resource](https://www.roberthalf.com/us/en/job/cincinnati-oh/ai-data-resource/03863-0013528923-usen) | Robert Half | Cincinnati, 03730 | 2026-12-06 |
-| [IT Asset Management Analyst Intern - Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/IT-Asset-Management-Analyst-Intern---Summer-2027_R9906) | Great American Insurance | Cincinnati, OH (USA) | 2026-12-06 |
-| [Cyber Cloud Solution Engineer Principal](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/Cyber-Cloud-Solution-Engineer-Principal_R21423) | American Electric Power | Columbus, OH | 2026-12-06 |
+Nothing new since the last run — [browse all 1307 open roles on the board »](https://siddarthareddy8.github.io/CinciTech/)
 <!-- JOBS:END -->
 
 ## How it works
