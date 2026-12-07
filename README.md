@@ -56,15 +56,26 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 1284 tracked total · updated `2026-12-07T08:12:32+00:00`
+### 🆕 7 new roles this update · 1282 tracked total · updated `2026-12-07T23:03:00+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 1 |
+| Cleveland Clinic | 2 |
+| Next Step Systems | 1 |
+| Vernovis | 1 |
+| Sherwin-Williams | 1 |
+| Vertiv | 1 |
+| Fidelity Investments | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Ai Data Resource](https://www.roberthalf.com/us/en/job/cincinnati-oh/ai-data-resource/03863-0013528923-usen) | Robert Half | Cincinnati, 03730 | 2026-12-07 |
+| [Chief Technology Officer (CTO), Artificial Intelligence (AI) Required, Work From Home](https://www.nextstepsystems.com/job/chief-technology-officer-cto-artificial-intelligence-ai-required-work-from-home/) | Next Step Systems | San Francisco, CA, USA (Remote) | 2026-12-07 |
+| [Senior Software Developer](https://vernovis.com/blog/jobs/12075/) | Vernovis | Cincinnati, | 2026-12-07 |
+| [Lead Systems Analyst](https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Remote-Location/Lead-Systems-Analyst_354921-1) | Cleveland Clinic | Remote Location | 2026-12-07 |
+| [Systems Analyst III](https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Remote-Location/Systems-Analyst-III_351224) | Cleveland Clinic | Remote Location | 2026-12-07 |
+| [Automation-Enterprise Systems Developer](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2630664) | Sherwin-Williams | Cleveland, OH, United States | 2026-12-07 |
+| [Predictive Analytics Engineer](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20281153) | Vertiv | Westerville, OH, United States | 2026-12-07 |
+| [Software Engineer, Python](https://wd1.myworkdaysite.com/recruiting/fmr/FidelityCareers/job/Covington-KY/Software-Engineer--Python_2137843-2) | Fidelity Investments | Covington, KY | 2026-12-07 |
 <!-- JOBS:END -->
 
 ## How it works
