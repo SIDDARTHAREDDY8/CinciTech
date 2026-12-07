@@ -56,15 +56,15 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 1284 tracked total · updated `2026-12-07T00:23:06+00:00`
+### 🆕 1 new roles this update · 1284 tracked total · updated `2026-12-07T08:12:32+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| DHL | 1 |
+| Robert Half | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Quality Assurance Specialist](https://cf-apply.jobappnetwork.com/apply/c_dhl/l_en/QA-Specialist-USN-job-Cincinnati-OH-US-11195785.html) | DHL | Cincinnati, Ohio | 2026-12-07 |
+| [Ai Data Resource](https://www.roberthalf.com/us/en/job/cincinnati-oh/ai-data-resource/03863-0013528923-usen) | Robert Half | Cincinnati, 03730 | 2026-12-07 |
 <!-- JOBS:END -->
 
 ## How it works
