@@ -56,19 +56,34 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 3 new roles this update · 1257 tracked total · updated `2026-12-08T11:05:27+00:00`
+### 🆕 13 new roles this update · 1268 tracked total · updated `2026-12-08T23:49:31+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 1 |
-| Pinnacle Group | 1 |
-| Honda | 1 |
+| Medpace | 3 |
+| Path Robotics | 2 |
+| Cincinnati Insurance | 2 |
+| L3Harris | 2 |
+| Strategic Staffing Solutions | 1 |
+| Diebold Nixdorf | 1 |
+| Nationwide Children's Hospital | 1 |
+| Lincoln Electric | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Ai Data Resource](https://www.roberthalf.com/us/en/job/cincinnati-oh/ai-data-resource/03863-0013528923-usen) | Robert Half | Cincinnati, 03730 | 2026-12-08 |
-| [Manager, Enterprise AI Strategy & Transformation](https://pinnaclegroup.wd1.myworkdayjobs.com/PinnacleGroup/job/Remote-NJ/Manager--Enterprise-AI-Strategy---Transformation_JR1317) | Pinnacle Group | Remote NJ | 2026-12-08 |
-| [ADAS Test Engineer](https://careers.honda.com/us/en/job/12684) | Honda | Raymond, Ohio, United States | 2026-12-08 |
+| [Cybersecurity Engineer](https://jobs.strategicstaff.com/jobs/cybersecurity-engineer-170607/) | Strategic Staffing Solutions | Kaunas, Hybrid | 2026-12-08 |
+| [Desktop Support Specialist](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20885) | Diebold Nixdorf | North Canton, OH, United States | 2026-12-08 |
+| [Engineering Manager, Test Engineering](https://boards.greenhouse.io/pathrobotics/jobs/8928322002?gh_jid=8928322002) | Path Robotics | Columbus, OH | 2026-12-08 |
+| [Equipment Support Specialist Epsilon Data Manipulation T1.2](https://boards.greenhouse.io/pathrobotics/jobs/8976823002?gh_jid=8976823002) | Path Robotics | Columbus, OH | 2026-12-08 |
+| [ETL Production Support Analyst](https://nationwidechildrens.wd5.myworkdayjobs.com/NCHCareers/job/431-S-18th-St-Columbus-OH/ETL-Production-Support-Analyst_R-29218-1) | Nationwide Children's Hospital | 431 S 18th St, Columbus, OH | 2026-12-08 |
+| [IT - Developer II - IV (Remote)](https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=170608) | Cincinnati Insurance | ["Remote"] | 2026-12-08 |
+| [IT - Testing Engineer IV (Remote)](https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=170531) | Cincinnati Insurance | ["Remote"] | 2026-12-08 |
+| [Embedded Software Engineer](https://jobs.lincolnelectric.com/job/Cleveland-Embedded-Software-Engineer-OH-44117/1450937233/) | Lincoln Electric | OH | 2026-12-08 |
+| [Information Security Intern- Summer 2027](https://uscareers-medpace.icims.com/jobs/14180/login) | Medpace | Cincinnati, Ohio | 2026-12-08 |
+| [Software QA Test Engineer Intern - Spring 2027](https://uscareers-medpace.icims.com/jobs/12923/login) | Medpace | Cincinnati, Ohio | 2026-12-08 |
+| [Data Engineer Intern - Spring 2027](https://uscareers-medpace.icims.com/jobs/12921/login) | Medpace | Cincinnati, Ohio | 2026-12-08 |
+| [Senior Specialist, Supplier Quality Engineering](https://careers.l3harris.com/en/job/mason/senior-specialist-supplier-quality-engineering/4832/101667662352) | L3Harris | Mason, OH | 2026-12-08 |
+| [Senior Specialist, Supplier Quality Engineering](https://careers.l3harris.com/en/job/mason/senior-specialist-supplier-quality-engineering/4832/101667662336) | L3Harris | Mason, OH | 2026-12-08 |
 <!-- JOBS:END -->
 
 ## How it works
