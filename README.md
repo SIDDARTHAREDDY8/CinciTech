@@ -56,34 +56,24 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 13 new roles this update · 1268 tracked total · updated `2026-12-08T23:49:31+00:00`
+### 🆕 6 new roles this update · 1255 tracked total · updated `2026-12-09T11:24:23+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Medpace | 3 |
-| Path Robotics | 2 |
-| Cincinnati Insurance | 2 |
-| L3Harris | 2 |
-| Strategic Staffing Solutions | 1 |
-| Diebold Nixdorf | 1 |
-| Nationwide Children's Hospital | 1 |
-| Lincoln Electric | 1 |
+| American Electric Power | 2 |
+| Robert Half | 1 |
+| Great American Insurance | 1 |
+| Abbott (Columbus) | 1 |
+| Honda | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Cybersecurity Engineer](https://jobs.strategicstaff.com/jobs/cybersecurity-engineer-170607/) | Strategic Staffing Solutions | Kaunas, Hybrid | 2026-12-08 |
-| [Desktop Support Specialist](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20885) | Diebold Nixdorf | North Canton, OH, United States | 2026-12-08 |
-| [Engineering Manager, Test Engineering](https://boards.greenhouse.io/pathrobotics/jobs/8928322002?gh_jid=8928322002) | Path Robotics | Columbus, OH | 2026-12-08 |
-| [Equipment Support Specialist Epsilon Data Manipulation T1.2](https://boards.greenhouse.io/pathrobotics/jobs/8976823002?gh_jid=8976823002) | Path Robotics | Columbus, OH | 2026-12-08 |
-| [ETL Production Support Analyst](https://nationwidechildrens.wd5.myworkdayjobs.com/NCHCareers/job/431-S-18th-St-Columbus-OH/ETL-Production-Support-Analyst_R-29218-1) | Nationwide Children's Hospital | 431 S 18th St, Columbus, OH | 2026-12-08 |
-| [IT - Developer II - IV (Remote)](https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=170608) | Cincinnati Insurance | ["Remote"] | 2026-12-08 |
-| [IT - Testing Engineer IV (Remote)](https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=170531) | Cincinnati Insurance | ["Remote"] | 2026-12-08 |
-| [Embedded Software Engineer](https://jobs.lincolnelectric.com/job/Cleveland-Embedded-Software-Engineer-OH-44117/1450937233/) | Lincoln Electric | OH | 2026-12-08 |
-| [Information Security Intern- Summer 2027](https://uscareers-medpace.icims.com/jobs/14180/login) | Medpace | Cincinnati, Ohio | 2026-12-08 |
-| [Software QA Test Engineer Intern - Spring 2027](https://uscareers-medpace.icims.com/jobs/12923/login) | Medpace | Cincinnati, Ohio | 2026-12-08 |
-| [Data Engineer Intern - Spring 2027](https://uscareers-medpace.icims.com/jobs/12921/login) | Medpace | Cincinnati, Ohio | 2026-12-08 |
-| [Senior Specialist, Supplier Quality Engineering](https://careers.l3harris.com/en/job/mason/senior-specialist-supplier-quality-engineering/4832/101667662352) | L3Harris | Mason, OH | 2026-12-08 |
-| [Senior Specialist, Supplier Quality Engineering](https://careers.l3harris.com/en/job/mason/senior-specialist-supplier-quality-engineering/4832/101667662336) | L3Harris | Mason, OH | 2026-12-08 |
+| [Ai Data Resource](https://www.roberthalf.com/us/en/job/cincinnati-oh/ai-data-resource/03863-0013528923-usen) | Robert Half | Cincinnati, 03730 | 2026-12-09 |
+| [Business Intelligence Supervisor/Manager - Enterprise Analytics](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Business-Intelligence-Supervisor-Manager---Enterprise-Analytics_R9980) | Great American Insurance | Cincinnati, OH (USA) | 2026-12-09 |
+| [AI Security Platform Engineer Sr](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/AI-Security-Platform-Engineer-Sr_R21127) | American Electric Power | Columbus, OH | 2026-12-09 |
+| [AI Security Platform Engineer Lead](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/AI-Security-Platform-Engineer-Lead_R21126) | American Electric Power | Columbus, OH | 2026-12-09 |
+| [Sr. AI/ML Engineer- Life Sciences](https://abbott.wd5.myworkdayjobs.com/abbottcareers2/job/United-States-of-America--Remote/Sr-AI-ML-Engineer--Life-Sciences_31168879) | Abbott (Columbus) | United States of America : Remote | 2026-12-09 |
+| [Principal Data Analytics and Business Intelligence](https://careers.honda.com/us/en/job/13454) | Honda | Raymond, Ohio, United States | 2026-12-09 |
 <!-- JOBS:END -->
 
 ## How it works
