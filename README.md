@@ -56,24 +56,31 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 6 new roles this update · 1255 tracked total · updated `2026-12-09T11:24:23+00:00`
+### 🆕 11 new roles this update · 1258 tracked total · updated `2026-12-10T03:09:01+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| American Electric Power | 2 |
-| Robert Half | 1 |
-| Great American Insurance | 1 |
-| Abbott (Columbus) | 1 |
-| Honda | 1 |
+| Robert Half | 5 |
+| Vernovis | 1 |
+| Huntington Bank | 1 |
+| Battelle | 1 |
+| Cintas | 1 |
+| Dana Incorporated | 1 |
+| Lubrizol | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Ai Data Resource](https://www.roberthalf.com/us/en/job/cincinnati-oh/ai-data-resource/03863-0013528923-usen) | Robert Half | Cincinnati, 03730 | 2026-12-09 |
-| [Business Intelligence Supervisor/Manager - Enterprise Analytics](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Business-Intelligence-Supervisor-Manager---Enterprise-Analytics_R9980) | Great American Insurance | Cincinnati, OH (USA) | 2026-12-09 |
-| [AI Security Platform Engineer Sr](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/AI-Security-Platform-Engineer-Sr_R21127) | American Electric Power | Columbus, OH | 2026-12-09 |
-| [AI Security Platform Engineer Lead](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/AI-Security-Platform-Engineer-Lead_R21126) | American Electric Power | Columbus, OH | 2026-12-09 |
-| [Sr. AI/ML Engineer- Life Sciences](https://abbott.wd5.myworkdayjobs.com/abbottcareers2/job/United-States-of-America--Remote/Sr-AI-ML-Engineer--Life-Sciences_31168879) | Abbott (Columbus) | United States of America : Remote | 2026-12-09 |
-| [Principal Data Analytics and Business Intelligence](https://careers.honda.com/us/en/job/13454) | Honda | Raymond, Ohio, United States | 2026-12-09 |
+| [Internal Audit Director](https://www.roberthalf.com/us/en/job/cinncinnati-oh/internal-audit-director/02942-0013540907-usen) | Robert Half | Cinncinnati, OH | 2026-12-10 |
+| [Quality Assurance Coordinator](https://www.roberthalf.com/us/en/job/independence-oh/quality-assurance-coordinator/03340-0013522307-usen) | Robert Half | Independence, OH | 2026-12-10 |
+| [Site Reliability Engineer Sre](https://www.roberthalf.com/us/en/job/maumee-oh/site-reliability-engineer-sre/03340-0013519435-usen) | Robert Half | Maumee, OH | 2026-12-10 |
+| [Senior Data Architect](https://www.roberthalf.com/us/en/job/raymond-oh/senior-data-architect/04837-0013536860-usen) | Robert Half | Raymond, OH | 2026-12-10 |
+| [Cloud Engineer](https://www.roberthalf.com/us/en/job/richfield-oh/cloud-engineer/03340-0013548486-usen) | Robert Half | Richfield, OH | 2026-12-10 |
+| [Technical Product Manager - ERP, CPQ, Enterprise Quoting](https://vernovis.com/blog/jobs/12351/) | Vernovis | Cincinnati, | 2026-12-10 |
+| [Cybersecurity Analyst (Elevate)](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Cybersecurity-Analyst--Elevate-_R0077475) | Huntington Bank | Columbus, OH | 2026-12-10 |
+| [DoD SkillBridge - Network Systems Administrator](https://jobs.battelle.org/us/en/job/76758) | Battelle | Columbus, OH | 2026-12-10 |
+| [SAP Developer-Level 1](https://careers.cintas.com/job/Mason-SAP-Developer-Level-1-OH-45040/1457125600/) | Cintas | OH | 2026-12-10 |
+| [Sr. Mechatronics Test Engineer](https://jobs.dana.com/job/Maumee-Sr_-Mechatronics-Test-Engineer-OH-43537/1457149800/) | Dana Incorporated | OH | 2026-12-10 |
+| [Senior Data Scientist, AI & Product Development](https://jobs.lubrizol.com/job/Wickliffe-Senior-Data-Scientist%2C-AI-&-Product-Development-OH-44092-2298/1438407000/) | Lubrizol | OH | 2026-12-10 |
 <!-- JOBS:END -->
 
 ## How it works
