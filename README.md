@@ -56,31 +56,29 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 11 new roles this update · 1258 tracked total · updated `2026-12-10T03:09:01+00:00`
+### 🆕 9 new roles this update · 1257 tracked total · updated `2026-12-10T18:12:53+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 5 |
-| Vernovis | 1 |
-| Huntington Bank | 1 |
-| Battelle | 1 |
-| Cintas | 1 |
-| Dana Incorporated | 1 |
-| Lubrizol | 1 |
+| Agility Connect | 2 |
+| Cleveland Clinic | 2 |
+| TEKsystems | 1 |
+| Robert Half | 1 |
+| Stanton House | 1 |
+| Sherwin-Williams | 1 |
+| Kroger | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Internal Audit Director](https://www.roberthalf.com/us/en/job/cinncinnati-oh/internal-audit-director/02942-0013540907-usen) | Robert Half | Cinncinnati, OH | 2026-12-10 |
-| [Quality Assurance Coordinator](https://www.roberthalf.com/us/en/job/independence-oh/quality-assurance-coordinator/03340-0013522307-usen) | Robert Half | Independence, OH | 2026-12-10 |
-| [Site Reliability Engineer Sre](https://www.roberthalf.com/us/en/job/maumee-oh/site-reliability-engineer-sre/03340-0013519435-usen) | Robert Half | Maumee, OH | 2026-12-10 |
-| [Senior Data Architect](https://www.roberthalf.com/us/en/job/raymond-oh/senior-data-architect/04837-0013536860-usen) | Robert Half | Raymond, OH | 2026-12-10 |
-| [Cloud Engineer](https://www.roberthalf.com/us/en/job/richfield-oh/cloud-engineer/03340-0013548486-usen) | Robert Half | Richfield, OH | 2026-12-10 |
-| [Technical Product Manager - ERP, CPQ, Enterprise Quoting](https://vernovis.com/blog/jobs/12351/) | Vernovis | Cincinnati, | 2026-12-10 |
-| [Cybersecurity Analyst (Elevate)](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Cybersecurity-Analyst--Elevate-_R0077475) | Huntington Bank | Columbus, OH | 2026-12-10 |
-| [DoD SkillBridge - Network Systems Administrator](https://jobs.battelle.org/us/en/job/76758) | Battelle | Columbus, OH | 2026-12-10 |
-| [SAP Developer-Level 1](https://careers.cintas.com/job/Mason-SAP-Developer-Level-1-OH-45040/1457125600/) | Cintas | OH | 2026-12-10 |
-| [Sr. Mechatronics Test Engineer](https://jobs.dana.com/job/Maumee-Sr_-Mechatronics-Test-Engineer-OH-43537/1457149800/) | Dana Incorporated | OH | 2026-12-10 |
-| [Senior Data Scientist, AI & Product Development](https://jobs.lubrizol.com/job/Wickliffe-Senior-Data-Scientist%2C-AI-&-Product-Development-OH-44092-2298/1438407000/) | Lubrizol | OH | 2026-12-10 |
+| [Fulfillment Technician](https://careers.teksystems.com/us/en/job/JP-006472270/Fulfillment-Technician) | TEKsystems | New Albany, Ohio | 2026-12-10 |
+| [Ai Data Resource](https://www.roberthalf.com/us/en/job/cincinnati-oh/ai-data-resource/03863-0013528923-usen) | Robert Half | Cincinnati, OH | 2026-12-10 |
+| [Senior Systems Engineer](https://www.stantonhouse.com/us/jobs/33739-Senior-Systems-Engineer) | Stanton House | Remote in the US | 2026-12-10 |
+| [Lead ETL Developer](https://agilityconnect.io/jobs/8697) | Agility Connect | OH | 2026-12-10 |
+| [iOS Engineer](https://agilityconnect.io/jobs/8693) | Agility Connect | Cincinnati, OH | 2026-12-10 |
+| [Epic Access Optimization Analyst I/II - Capacity Management](https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Remote-Location/Epic-Access-Optimization-Analyst-I-II---Capacity-Management_364779-1) | Cleveland Clinic | Remote Location | 2026-12-10 |
+| [Senior IT Solution Architect](https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Remote-Location/Senior-IT-Solution-Architect_361020) | Cleveland Clinic | Remote Location | 2026-12-10 |
+| [IT Contract Analyst](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2630699) | Sherwin-Williams | Cleveland, OH, United States | 2026-12-10 |
+| [Summer 2027 Enterprise Sourcing Intern](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/261453) | Kroger | Cincinnati, OH, United States | 2026-12-10 |
 <!-- JOBS:END -->
 
 ## How it works
