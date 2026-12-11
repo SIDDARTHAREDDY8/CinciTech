@@ -56,29 +56,31 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 9 new roles this update · 1257 tracked total · updated `2026-12-10T18:12:53+00:00`
+### 🆕 10 new roles this update · 1258 tracked total · updated `2026-12-11T09:27:50+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Agility Connect | 2 |
-| Cleveland Clinic | 2 |
-| TEKsystems | 1 |
-| Robert Half | 1 |
-| Stanton House | 1 |
+| Robert Half | 3 |
+| Pinnacle Group | 1 |
 | Sherwin-Williams | 1 |
-| Kroger | 1 |
+| Huntington Bank | 1 |
+| Honda | 1 |
+| Lincoln Electric | 1 |
+| Lubrizol | 1 |
+| Fidelity Investments | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Fulfillment Technician](https://careers.teksystems.com/us/en/job/JP-006472270/Fulfillment-Technician) | TEKsystems | New Albany, Ohio | 2026-12-10 |
-| [Ai Data Resource](https://www.roberthalf.com/us/en/job/cincinnati-oh/ai-data-resource/03863-0013528923-usen) | Robert Half | Cincinnati, OH | 2026-12-10 |
-| [Senior Systems Engineer](https://www.stantonhouse.com/us/jobs/33739-Senior-Systems-Engineer) | Stanton House | Remote in the US | 2026-12-10 |
-| [Lead ETL Developer](https://agilityconnect.io/jobs/8697) | Agility Connect | OH | 2026-12-10 |
-| [iOS Engineer](https://agilityconnect.io/jobs/8693) | Agility Connect | Cincinnati, OH | 2026-12-10 |
-| [Epic Access Optimization Analyst I/II - Capacity Management](https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Remote-Location/Epic-Access-Optimization-Analyst-I-II---Capacity-Management_364779-1) | Cleveland Clinic | Remote Location | 2026-12-10 |
-| [Senior IT Solution Architect](https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Remote-Location/Senior-IT-Solution-Architect_361020) | Cleveland Clinic | Remote Location | 2026-12-10 |
-| [IT Contract Analyst](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2630699) | Sherwin-Williams | Cleveland, OH, United States | 2026-12-10 |
-| [Summer 2027 Enterprise Sourcing Intern](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/261453) | Kroger | Cincinnati, OH, United States | 2026-12-10 |
+| [Internal Audit Director](https://www.roberthalf.com/us/en/job/cinncinnati-oh/internal-audit-director/02942-0013540907-usen) | Robert Half | Cinncinnati, OH | 2026-12-11 |
+| [Quality Assurance Coordinator](https://www.roberthalf.com/us/en/job/independence-oh/quality-assurance-coordinator/03340-0013522307-usen) | Robert Half | Independence, OH | 2026-12-11 |
+| [Site Reliability Engineer Sre](https://www.roberthalf.com/us/en/job/maumee-oh/site-reliability-engineer-sre/03340-0013519435-usen) | Robert Half | Maumee, OH | 2026-12-11 |
+| [Lead Internal Applications Developer](https://pinnaclegroup.wd1.myworkdayjobs.com/PinnacleGroup/job/Remote-TX/Lead-Internal-Applications-Developer_JR1310) | Pinnacle Group | Remote TX | 2026-12-11 |
+| [Senior AI Platform Enablement Engineer](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631134) | Sherwin-Williams | Cleveland, OH, United States | 2026-12-11 |
+| [Automation Developer Analyst Sr](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Automation-Developer-Analyst-Sr_R0078114) | Huntington Bank | Columbus, OH | 2026-12-11 |
+| [ADAS Test Engineer](https://careers.honda.com/us/en/job/12684) | Honda | Raymond, Ohio, United States | 2026-12-11 |
+| [Embedded Software Engineer](https://jobs.lincolnelectric.com/job/Cleveland-Embedded-Software-Engineer-OH-44117/1465262833/) | Lincoln Electric | OH | 2026-12-11 |
+| [Data Scientist](https://jobs.lubrizol.com/job/Wickliffe-Data-Scientist-OH-44092-2298/1457777200/) | Lubrizol | OH | 2026-12-11 |
+| [Senior Cloud Engineer (golden gate)](https://wd1.myworkdaysite.com/recruiting/fmr/FidelityCareers/job/Covington-KY/Senior-Cloud-Engineer--golden-gate-_2138232) | Fidelity Investments | Covington, KY | 2026-12-11 |
 <!-- JOBS:END -->
 
 ## How it works
