@@ -56,31 +56,35 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 10 new roles this update · 1258 tracked total · updated `2026-12-11T09:27:50+00:00`
+### 🆕 13 new roles this update · 1242 tracked total · updated `2026-12-12T02:38:59+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 3 |
-| Pinnacle Group | 1 |
-| Sherwin-Williams | 1 |
+| Agility Connect | 3 |
+| Robert Half | 2 |
+| Sherwin-Williams | 2 |
+| TEKsystems | 1 |
+| CareSource | 1 |
+| Abercrombie & Fitch | 1 |
 | Huntington Bank | 1 |
-| Honda | 1 |
-| Lincoln Electric | 1 |
-| Lubrizol | 1 |
-| Fidelity Investments | 1 |
+| Vertiv | 1 |
+| STERIS | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Internal Audit Director](https://www.roberthalf.com/us/en/job/cinncinnati-oh/internal-audit-director/02942-0013540907-usen) | Robert Half | Cinncinnati, OH | 2026-12-11 |
-| [Quality Assurance Coordinator](https://www.roberthalf.com/us/en/job/independence-oh/quality-assurance-coordinator/03340-0013522307-usen) | Robert Half | Independence, OH | 2026-12-11 |
-| [Site Reliability Engineer Sre](https://www.roberthalf.com/us/en/job/maumee-oh/site-reliability-engineer-sre/03340-0013519435-usen) | Robert Half | Maumee, OH | 2026-12-11 |
-| [Lead Internal Applications Developer](https://pinnaclegroup.wd1.myworkdayjobs.com/PinnacleGroup/job/Remote-TX/Lead-Internal-Applications-Developer_JR1310) | Pinnacle Group | Remote TX | 2026-12-11 |
-| [Senior AI Platform Enablement Engineer](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631134) | Sherwin-Williams | Cleveland, OH, United States | 2026-12-11 |
-| [Automation Developer Analyst Sr](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Automation-Developer-Analyst-Sr_R0078114) | Huntington Bank | Columbus, OH | 2026-12-11 |
-| [ADAS Test Engineer](https://careers.honda.com/us/en/job/12684) | Honda | Raymond, Ohio, United States | 2026-12-11 |
-| [Embedded Software Engineer](https://jobs.lincolnelectric.com/job/Cleveland-Embedded-Software-Engineer-OH-44117/1465262833/) | Lincoln Electric | OH | 2026-12-11 |
-| [Data Scientist](https://jobs.lubrizol.com/job/Wickliffe-Data-Scientist-OH-44092-2298/1457777200/) | Lubrizol | OH | 2026-12-11 |
-| [Senior Cloud Engineer (golden gate)](https://wd1.myworkdaysite.com/recruiting/fmr/FidelityCareers/job/Covington-KY/Senior-Cloud-Engineer--golden-gate-_2138232) | Fidelity Investments | Covington, KY | 2026-12-11 |
+| [Data Architect](https://careers.teksystems.com/us/en/job/JP-006473460/Data-Architect) | TEKsystems | Cincinnati, Ohio | 2026-12-12 |
+| [Ai Data Resource](https://www.roberthalf.com/us/en/job/cincinnati-oh/ai-data-resource/03863-0013528923-usen) | Robert Half | Cincinnati, OH | 2026-12-12 |
+| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552182-usen) | Robert Half | Massillon, OH | 2026-12-12 |
+| [Android SDET](https://agilityconnect.io/jobs/8699) | Agility Connect | Cincinnati, OH | 2026-12-12 |
+| [IAM Engineer](https://agilityconnect.io/jobs/8701) | Agility Connect | Columbus, OH | 2026-12-12 |
+| [Junior System Admin](https://agilityconnect.io/jobs/8698) | Agility Connect | OH | 2026-12-12 |
+| [Business Analyst III (Medicaid/CMS Contract Experience in Enrollment a must)](https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/Business-Analyst-III_R13623) | CareSource | Remote | 2026-12-12 |
+| [Manager, Enterprise Data Governance - A&F Co.](https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/Manager--Enterprise-Data-Governance---A-F-Co_JR104340) | Abercrombie & Fitch | Columbus, Ohio | 2026-12-12 |
+| [SCADA Full Stack Application Developer - Industrial Automation](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631158) | Sherwin-Williams | Cleveland, OH, United States | 2026-12-12 |
+| [SCADA Full Stack Application Developer - Industrial Automation](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631157) | Sherwin-Williams | Cleveland, OH, United States | 2026-12-12 |
+| [AI Senior Project Manager](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/AI-Senior-Project-Manager_R0078212) | Huntington Bank | Columbus, OH | 2026-12-12 |
+| [Firmware Engineer - DSP](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20291298) | Vertiv | Delaware, OH, United States | 2026-12-12 |
+| [Systems Engineer I](https://career4.successfactors.com/careers?company=steriscorpP&lang=en_US&career_ns=job_application&career_job_req_id=57779&jobPipeline=PhenomCareerSite) | STERIS | Mentor, Ohio | 2026-12-12 |
 <!-- JOBS:END -->
 
 ## How it works
