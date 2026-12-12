@@ -56,35 +56,27 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 13 new roles this update · 1242 tracked total · updated `2026-12-12T02:38:59+00:00`
+### 🆕 9 new roles this update · 1248 tracked total · updated `2026-12-12T18:11:54+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Agility Connect | 3 |
+| Agility Connect | 4 |
 | Robert Half | 2 |
-| Sherwin-Williams | 2 |
-| TEKsystems | 1 |
-| CareSource | 1 |
-| Abercrombie & Fitch | 1 |
-| Huntington Bank | 1 |
-| Vertiv | 1 |
-| STERIS | 1 |
+| Battelle | 1 |
+| Honda | 1 |
+| L3Harris | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Data Architect](https://careers.teksystems.com/us/en/job/JP-006473460/Data-Architect) | TEKsystems | Cincinnati, Ohio | 2026-12-12 |
-| [Ai Data Resource](https://www.roberthalf.com/us/en/job/cincinnati-oh/ai-data-resource/03863-0013528923-usen) | Robert Half | Cincinnati, OH | 2026-12-12 |
-| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552182-usen) | Robert Half | Massillon, OH | 2026-12-12 |
-| [Android SDET](https://agilityconnect.io/jobs/8699) | Agility Connect | Cincinnati, OH | 2026-12-12 |
-| [IAM Engineer](https://agilityconnect.io/jobs/8701) | Agility Connect | Columbus, OH | 2026-12-12 |
-| [Junior System Admin](https://agilityconnect.io/jobs/8698) | Agility Connect | OH | 2026-12-12 |
-| [Business Analyst III (Medicaid/CMS Contract Experience in Enrollment a must)](https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/Business-Analyst-III_R13623) | CareSource | Remote | 2026-12-12 |
-| [Manager, Enterprise Data Governance - A&F Co.](https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/Manager--Enterprise-Data-Governance---A-F-Co_JR104340) | Abercrombie & Fitch | Columbus, Ohio | 2026-12-12 |
-| [SCADA Full Stack Application Developer - Industrial Automation](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631158) | Sherwin-Williams | Cleveland, OH, United States | 2026-12-12 |
-| [SCADA Full Stack Application Developer - Industrial Automation](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631157) | Sherwin-Williams | Cleveland, OH, United States | 2026-12-12 |
-| [AI Senior Project Manager](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/AI-Senior-Project-Manager_R0078212) | Huntington Bank | Columbus, OH | 2026-12-12 |
-| [Firmware Engineer - DSP](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20291298) | Vertiv | Delaware, OH, United States | 2026-12-12 |
-| [Systems Engineer I](https://career4.successfactors.com/careers?company=steriscorpP&lang=en_US&career_ns=job_application&career_job_req_id=57779&jobPipeline=PhenomCareerSite) | STERIS | Mentor, Ohio | 2026-12-12 |
+| [Quality Assurance Coordinator](https://www.roberthalf.com/us/en/job/independence-oh/quality-assurance-coordinator/03340-0013522307-usen) | Robert Half | Independence, OH | 2026-12-12 |
+| [Site Reliability Engineer Sre](https://www.roberthalf.com/us/en/job/maumee-oh/site-reliability-engineer-sre/03340-0013519435-usen) | Robert Half | Maumee, OH | 2026-12-12 |
+| [Lead Business Systems Analyst](https://agilityconnect.io/jobs/8712) | Agility Connect | OH | 2026-12-12 |
+| [Power BI Developer](https://agilityconnect.io/jobs/8708) | Agility Connect | Cincinnati, OH | 2026-12-12 |
+| [Senior Data Engineer](https://agilityconnect.io/jobs/8710) | Agility Connect | Cincinnati, OH | 2026-12-12 |
+| [Senior Data Engineer](https://agilityconnect.io/jobs/8705) | Agility Connect | Cincinnati, OH | 2026-12-12 |
+| [Senior Test Engineer, Autonomous UAS Systems](https://jobs.battelle.org/us/en/job/76441) | Battelle | Beavercreek, OH | 2026-12-12 |
+| [Principal Development Research Engineer](https://careers.honda.com/us/en/job/13620) | Honda | Raymond, Ohio, United States | 2026-12-12 |
+| [Sr. Specialist, Supplier Quality Engineer (Composites)](https://careers.l3harris.com/en/job/united-states/sr-specialist-supplier-quality-engineer-composites/4832/102746788912) | L3Harris | Remote | 2026-12-12 |
 <!-- JOBS:END -->
 
 ## How it works
