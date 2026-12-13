@@ -56,27 +56,22 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 9 new roles this update · 1248 tracked total · updated `2026-12-12T18:11:54+00:00`
+### 🆕 5 new roles this update · 1216 tracked total · updated `2026-12-13T07:45:54+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Agility Connect | 4 |
-| Robert Half | 2 |
-| Battelle | 1 |
-| Honda | 1 |
-| L3Harris | 1 |
+| L3Harris | 2 |
+| Robert Half | 1 |
+| Cleveland Clinic | 1 |
+| Lubrizol | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Quality Assurance Coordinator](https://www.roberthalf.com/us/en/job/independence-oh/quality-assurance-coordinator/03340-0013522307-usen) | Robert Half | Independence, OH | 2026-12-12 |
-| [Site Reliability Engineer Sre](https://www.roberthalf.com/us/en/job/maumee-oh/site-reliability-engineer-sre/03340-0013519435-usen) | Robert Half | Maumee, OH | 2026-12-12 |
-| [Lead Business Systems Analyst](https://agilityconnect.io/jobs/8712) | Agility Connect | OH | 2026-12-12 |
-| [Power BI Developer](https://agilityconnect.io/jobs/8708) | Agility Connect | Cincinnati, OH | 2026-12-12 |
-| [Senior Data Engineer](https://agilityconnect.io/jobs/8710) | Agility Connect | Cincinnati, OH | 2026-12-12 |
-| [Senior Data Engineer](https://agilityconnect.io/jobs/8705) | Agility Connect | Cincinnati, OH | 2026-12-12 |
-| [Senior Test Engineer, Autonomous UAS Systems](https://jobs.battelle.org/us/en/job/76441) | Battelle | Beavercreek, OH | 2026-12-12 |
-| [Principal Development Research Engineer](https://careers.honda.com/us/en/job/13620) | Honda | Raymond, Ohio, United States | 2026-12-12 |
-| [Sr. Specialist, Supplier Quality Engineer (Composites)](https://careers.l3harris.com/en/job/united-states/sr-specialist-supplier-quality-engineer-composites/4832/102746788912) | L3Harris | Remote | 2026-12-12 |
+| [Ai Data Resource](https://www.roberthalf.com/us/en/job/cincinnati-oh/ai-data-resource/03863-0013528923-usen) | Robert Half | Cincinnati, OH | 2026-12-13 |
+| [Lead Systems Analyst - Quantitative Health Sciences](https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Cleveland-Clinic-Main-Campus/Lead-Systems-Analyst--Clinical-Trials-King-_358357) | Cleveland Clinic | Cleveland Clinic Main Campus | 2026-12-13 |
+| [Data Governance Specialist](https://jobs.lubrizol.com/job/Wickliffe-Data-Governance-Specialist-OH-44092-2298/1418450500/) | Lubrizol | OH | 2026-12-13 |
+| [Lead, Application Developer](https://careers.l3harris.com/en/job/united-states/lead-application-developer/4832/104365281584) | L3Harris | Remote | 2026-12-13 |
+| [Specialist, Systems Engineer - Cybersecurity](https://careers.l3harris.com/en/job/cincinnati/specialist-systems-engineer-cybersecurity/4832/102510215952) | L3Harris | Cincinnati, OH | 2026-12-13 |
 <!-- JOBS:END -->
 
 ## How it works
