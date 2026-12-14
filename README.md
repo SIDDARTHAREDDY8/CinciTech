@@ -56,27 +56,34 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 10 new roles this update · 1206 tracked total · updated `2026-12-14T00:58:23+00:00`
+### 🆕 12 new roles this update · 1210 tracked total · updated `2026-12-14T19:12:57+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| American Electric Power | 6 |
+| Vertiv | 3 |
 | Robert Half | 2 |
-| AES Ohio | 1 |
+| Brooksource | 1 |
+| ProMedica | 1 |
+| Sherwin-Williams | 1 |
 | Battelle | 1 |
+| Dana Incorporated | 1 |
+| Medpace | 1 |
+| L3Harris | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Quality Assurance Coordinator](https://www.roberthalf.com/us/en/job/independence-oh/quality-assurance-coordinator/03340-0013522307-usen) | Robert Half | Independence, OH | 2026-12-14 |
-| [Site Reliability Engineer Sre](https://www.roberthalf.com/us/en/job/maumee-oh/site-reliability-engineer-sre/03340-0013519435-usen) | Robert Half | Maumee, OH | 2026-12-14 |
-| [SOAR Cybersecurity Specialist](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/SOAR-Cybersecurity-Specialist_R21455) | American Electric Power | Columbus, OH | 2026-12-14 |
-| [AI Cybersecurity Specialist](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/AI-Cybersecurity-Specialist_R21457) | American Electric Power | Columbus, OH | 2026-12-14 |
-| [Data Analytics Cybersecurity Specialist](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/Data-Analytics-Cybersecurity-Specialist_R21458) | American Electric Power | Columbus, OH | 2026-12-14 |
-| [Supply Chain Data Governance Lead](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/Data-Governance-Lead_R21466) | American Electric Power | Columbus, OH | 2026-12-14 |
-| [Data Scientist (Assc - Sr)](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/New-Albany-OH/Data-Scientist_R21404) | American Electric Power | New Albany, OH | 2026-12-14 |
-| [Data Scientist (Sr) - Economic Forecasting](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/Data-Scientist--Sr----Economic-Forecasting_R21547) | American Electric Power | Columbus, OH | 2026-12-14 |
-| [Sr Network Engineer](https://aes.wd1.myworkdayjobs.com/AES_US/job/US-Dayton-OH/Sr-Network-Engineer_R1065757-1) | AES Ohio | US, Dayton, OH | 2026-12-14 |
-| [AI/ML Engineer - Entry Level](https://jobs.battelle.org/us/en/job/76620) | Battelle | Columbus, OH | 2026-12-14 |
+| [Ai Data Resource](https://www.roberthalf.com/us/en/job/cincinnati-oh/ai-data-resource/03863-0013528923-usen) | Robert Half | Cincinnati, OH | 2026-12-14 |
+| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552182-usen) | Robert Half | Massillon, OH | 2026-12-14 |
+| [Network Engineer II](https://jobs.brooksource.com/jobs/job/a1wcv0000017hbdeam-network-engineer-ii-cincinnati-ohio/) | Brooksource | Cincinnati, Ohio | 2026-12-14 |
+| [Epic eLearning Design Specialist](https://promedica.wd12.myworkdayjobs.com/External_Careers/job/Remote---US/Epic-eLearning-Design-Specialist_JR-10741) | ProMedica | Remote - US | 2026-12-14 |
+| [SCADA Full Stack Application Developer - Industrial Automation](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631230) | Sherwin-Williams | Cleveland, OH, United States | 2026-12-14 |
+| [Senior AI & Machine Learning Analyst](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284258) | Vertiv | Westerville, OH, United States | 2026-12-14 |
+| [Preferred Account Representative, Neocloud / AI Factory](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20285303) | Vertiv | Columbus, OH, United States | 2026-12-14 |
+| [Lead, Enterprise Risk Management](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20292678) | Vertiv | Westerville, OH, United States | 2026-12-14 |
+| [Chief Information Security Officer](https://jobs.battelle.org/us/en/job/76769) | Battelle | Columbus, OH | 2026-12-14 |
+| [Sr. Quality Engineer](https://jobs.dana.com/job/Toledo-Sr_-Quality-Engineer-OH-43610/1457542100/) | Dana Incorporated | OH | 2026-12-14 |
+| [Data Engineer Intern - Summer 2027](https://uscareers-medpace.icims.com/jobs/14444/login) | Medpace | Cincinnati, Ohio | 2026-12-14 |
+| [Lead, AI Data Architect](https://careers.l3harris.com/en/job/united-states/lead-ai-data-architect/4832/104430180368) | L3Harris | Remote | 2026-12-14 |
 <!-- JOBS:END -->
 
 ## How it works
