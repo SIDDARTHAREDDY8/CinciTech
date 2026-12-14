@@ -56,22 +56,27 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 5 new roles this update · 1216 tracked total · updated `2026-12-13T07:45:54+00:00`
+### 🆕 10 new roles this update · 1206 tracked total · updated `2026-12-14T00:58:23+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| L3Harris | 2 |
-| Robert Half | 1 |
-| Cleveland Clinic | 1 |
-| Lubrizol | 1 |
+| American Electric Power | 6 |
+| Robert Half | 2 |
+| AES Ohio | 1 |
+| Battelle | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Ai Data Resource](https://www.roberthalf.com/us/en/job/cincinnati-oh/ai-data-resource/03863-0013528923-usen) | Robert Half | Cincinnati, OH | 2026-12-13 |
-| [Lead Systems Analyst - Quantitative Health Sciences](https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Cleveland-Clinic-Main-Campus/Lead-Systems-Analyst--Clinical-Trials-King-_358357) | Cleveland Clinic | Cleveland Clinic Main Campus | 2026-12-13 |
-| [Data Governance Specialist](https://jobs.lubrizol.com/job/Wickliffe-Data-Governance-Specialist-OH-44092-2298/1418450500/) | Lubrizol | OH | 2026-12-13 |
-| [Lead, Application Developer](https://careers.l3harris.com/en/job/united-states/lead-application-developer/4832/104365281584) | L3Harris | Remote | 2026-12-13 |
-| [Specialist, Systems Engineer - Cybersecurity](https://careers.l3harris.com/en/job/cincinnati/specialist-systems-engineer-cybersecurity/4832/102510215952) | L3Harris | Cincinnati, OH | 2026-12-13 |
+| [Quality Assurance Coordinator](https://www.roberthalf.com/us/en/job/independence-oh/quality-assurance-coordinator/03340-0013522307-usen) | Robert Half | Independence, OH | 2026-12-14 |
+| [Site Reliability Engineer Sre](https://www.roberthalf.com/us/en/job/maumee-oh/site-reliability-engineer-sre/03340-0013519435-usen) | Robert Half | Maumee, OH | 2026-12-14 |
+| [SOAR Cybersecurity Specialist](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/SOAR-Cybersecurity-Specialist_R21455) | American Electric Power | Columbus, OH | 2026-12-14 |
+| [AI Cybersecurity Specialist](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/AI-Cybersecurity-Specialist_R21457) | American Electric Power | Columbus, OH | 2026-12-14 |
+| [Data Analytics Cybersecurity Specialist](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/Data-Analytics-Cybersecurity-Specialist_R21458) | American Electric Power | Columbus, OH | 2026-12-14 |
+| [Supply Chain Data Governance Lead](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/Data-Governance-Lead_R21466) | American Electric Power | Columbus, OH | 2026-12-14 |
+| [Data Scientist (Assc - Sr)](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/New-Albany-OH/Data-Scientist_R21404) | American Electric Power | New Albany, OH | 2026-12-14 |
+| [Data Scientist (Sr) - Economic Forecasting](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/Data-Scientist--Sr----Economic-Forecasting_R21547) | American Electric Power | Columbus, OH | 2026-12-14 |
+| [Sr Network Engineer](https://aes.wd1.myworkdayjobs.com/AES_US/job/US-Dayton-OH/Sr-Network-Engineer_R1065757-1) | AES Ohio | US, Dayton, OH | 2026-12-14 |
+| [AI/ML Engineer - Entry Level](https://jobs.battelle.org/us/en/job/76620) | Battelle | Columbus, OH | 2026-12-14 |
 <!-- JOBS:END -->
 
 ## How it works
