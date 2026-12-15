@@ -56,34 +56,28 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 12 new roles this update · 1210 tracked total · updated `2026-12-14T19:12:57+00:00`
+### 🆕 9 new roles this update · 1195 tracked total · updated `2026-12-15T15:30:59+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Vertiv | 3 |
-| Robert Half | 2 |
-| Brooksource | 1 |
-| ProMedica | 1 |
-| Sherwin-Williams | 1 |
-| Battelle | 1 |
-| Dana Incorporated | 1 |
-| Medpace | 1 |
-| L3Harris | 1 |
+| Robert Half | 3 |
+| Battelle | 2 |
+| Compunnel | 1 |
+| Root Insurance | 1 |
+| Kroger | 1 |
+| Medical Mutual of Ohio | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Ai Data Resource](https://www.roberthalf.com/us/en/job/cincinnati-oh/ai-data-resource/03863-0013528923-usen) | Robert Half | Cincinnati, OH | 2026-12-14 |
-| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552182-usen) | Robert Half | Massillon, OH | 2026-12-14 |
-| [Network Engineer II](https://jobs.brooksource.com/jobs/job/a1wcv0000017hbdeam-network-engineer-ii-cincinnati-ohio/) | Brooksource | Cincinnati, Ohio | 2026-12-14 |
-| [Epic eLearning Design Specialist](https://promedica.wd12.myworkdayjobs.com/External_Careers/job/Remote---US/Epic-eLearning-Design-Specialist_JR-10741) | ProMedica | Remote - US | 2026-12-14 |
-| [SCADA Full Stack Application Developer - Industrial Automation](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631230) | Sherwin-Williams | Cleveland, OH, United States | 2026-12-14 |
-| [Senior AI & Machine Learning Analyst](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284258) | Vertiv | Westerville, OH, United States | 2026-12-14 |
-| [Preferred Account Representative, Neocloud / AI Factory](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20285303) | Vertiv | Columbus, OH, United States | 2026-12-14 |
-| [Lead, Enterprise Risk Management](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20292678) | Vertiv | Westerville, OH, United States | 2026-12-14 |
-| [Chief Information Security Officer](https://jobs.battelle.org/us/en/job/76769) | Battelle | Columbus, OH | 2026-12-14 |
-| [Sr. Quality Engineer](https://jobs.dana.com/job/Toledo-Sr_-Quality-Engineer-OH-43610/1457542100/) | Dana Incorporated | OH | 2026-12-14 |
-| [Data Engineer Intern - Summer 2027](https://uscareers-medpace.icims.com/jobs/14444/login) | Medpace | Cincinnati, Ohio | 2026-12-14 |
-| [Lead, AI Data Architect](https://careers.l3harris.com/en/job/united-states/lead-ai-data-architect/4832/104430180368) | L3Harris | Remote | 2026-12-14 |
+| [Quality Assurance Coordinator](https://www.roberthalf.com/us/en/job/independence-oh/quality-assurance-coordinator/03340-0013522307-usen) | Robert Half | Independence, OH | 2026-12-15 |
+| [Site Reliability Engineer Sre](https://www.roberthalf.com/us/en/job/maumee-oh/site-reliability-engineer-sre/03340-0013519435-usen) | Robert Half | Maumee, OH | 2026-12-15 |
+| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552195-usen) | Robert Half | Massillon, OH | 2026-12-15 |
+| [Software Developer .NET/PHP/WordPress](https://jobs.compunnel.com/jobs/6298198) | Compunnel | Columbus, Ohio, United States | 2026-12-15 |
+| [Senior Security Engineer - Data Security](https://ats.rippling.com/joinroot/jobs/bd4002aa-91a5-4338-87f9-9816dd00e999) | Root Insurance | Remote (United States) | 2026-12-15 |
+| [FRONT END/COURTESY CLERK](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/262999) | Kroger | Oxford, OH, United States | 2026-12-15 |
+| [Bioinformatics Program Manager](https://jobs.battelle.org/us/en/job/76627) | Battelle | Remote, OH | 2026-12-15 |
+| [Senior Industrial Hygienist / Safety & Health Professional - Environment & Infrastructure](https://jobs.battelle.org/us/en/job/76772) | Battelle | Columbus, OH | 2026-12-15 |
+| [VP Enterprise Data & Analytics](https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=61fa0e61-210e-4b2d-9dbe-64d7fcd71993) | Medical Mutual of Ohio | Brooklyn OH | 2026-12-15 |
 <!-- JOBS:END -->
 
 ## How it works
