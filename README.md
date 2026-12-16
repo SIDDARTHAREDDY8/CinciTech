@@ -56,35 +56,39 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 14 new roles this update · 1184 tracked total · updated `2026-12-16T08:37:08+00:00`
+### 🆕 17 new roles this update · 1193 tracked total · updated `2026-12-16T19:40:05+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| TEKsystems | 3 |
+| Vertiv | 5 |
 | Robert Half | 3 |
-| Vernovis | 2 |
-| Honda | 2 |
-| Root Insurance | 1 |
-| Sherwin-Williams | 1 |
-| Huntington Bank | 1 |
-| Cintas | 1 |
+| Talent Groups | 2 |
+| Path Robotics | 2 |
+| Agility Connect | 1 |
+| AtriCure | 1 |
+| FirstEnergy | 1 |
+| STERIS | 1 |
+| Battelle | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [NetSuite Integration Specialist / Technical Administrator](https://careers.teksystems.com/us/en/job/JP-006481088/NetSuite-Integration-Specialist-Technical-Administrator) | TEKsystems | Cleveland, Ohio | 2026-12-16 |
-| [Project Coordinator (Telecommunications)](https://careers.teksystems.com/us/en/job/JP-006482281/Project-Coordinator-Telecommunications) | TEKsystems | Columbus, Ohio | 2026-12-16 |
-| [QA/QC Fiber Infrastructure (ISP Or OSP)](https://careers.teksystems.com/us/en/job/JP-006480538/QA-QC-Fiber-Infrastructure-ISP-Or-OSP) | TEKsystems | Bowling Green, Ohio | 2026-12-16 |
-| [Ai Data Resource](https://www.roberthalf.com/us/en/job/cincinnati-oh/ai-data-resource/03863-0013528923-usen) | Robert Half | Cincinnati, OH | 2026-12-16 |
-| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552182-usen) | Robert Half | Massillon, OH | 2026-12-16 |
-| [Syteline Developer](https://www.roberthalf.com/us/en/job/sandusky-oh/syteline-developer/03340-0013548471-usen) | Robert Half | Sandusky, OH | 2026-12-16 |
-| [Network Engineer](https://vernovis.com/blog/jobs/12380/) | Vernovis | Cincinnati, | 2026-12-16 |
-| [Software Engineer](https://vernovis.com/blog/jobs/12258/) | Vernovis | Cincinnati, | 2026-12-16 |
-| [Lead Platform Engineer](https://ats.rippling.com/joinroot/jobs/439abf4c-c2df-41d8-a180-44361088f64f) | Root Insurance | Remote (United States) | 2026-12-16 |
-| [Senior Data Engineer](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631356) | Sherwin-Williams | Cleveland, OH, United States | 2026-12-16 |
-| [QA Manager (IT)](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/QA-Manager--IT-_R0078239) | Huntington Bank | Columbus, OH | 2026-12-16 |
-| [Market Quality Data Analyst](https://careers.honda.com/us/en/job/13661) | Honda | Raymond, Ohio, United States | 2026-12-16 |
-| [ADAS Test Engineer](https://careers.honda.com/us/en/job/12684) | Honda | Raymond, Ohio, United States | 2026-12-16 |
-| [IT Data Engineer-Level 3](https://careers.cintas.com/job/Mason-IT-Data-Engineer-Level-3-OH-45040/1458991500/) | Cintas | OH | 2026-12-16 |
+| [Quality Assurance Coordinator](https://www.roberthalf.com/us/en/job/independence-oh/quality-assurance-coordinator/03340-0013522307-usen) | Robert Half | Independence, OH | 2026-12-16 |
+| [Site Reliability Engineer Sre](https://www.roberthalf.com/us/en/job/maumee-oh/site-reliability-engineer-sre/03340-0013519435-usen) | Robert Half | Maumee, OH | 2026-12-16 |
+| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552195-usen) | Robert Half | Massillon, OH | 2026-12-16 |
+| [Epic Cogito Consultant (2 openings)](https://www.talentgroups.com/job-details/epic-cogito-consultant-2-openings-in-business-intelligence-and-analytics-jobs-1835550) | Talent Groups | Remote, TX | 2026-12-16 |
+| [IT Sourcing Manager](https://www.talentgroups.com/job-details/it-sourcing-manager-in-other-jobs-1835568) | Talent Groups | Remote, MD | 2026-12-16 |
+| [Back End Developer](https://agilityconnect.io/jobs/8716) | Agility Connect | OH | 2026-12-16 |
+| [Associate Business Intelligence Analyst](https://job-boards.greenhouse.io/atricure/jobs/4552202009) | AtriCure | Mason, OH | 2026-12-16 |
+| [Mission Control Support Specialist - 2nd shift](https://boards.greenhouse.io/pathrobotics/jobs/8989324002?gh_jid=8989324002) | Path Robotics | Columbus, OH | 2026-12-16 |
+| [Senior Platform Engineer- DevOps](https://boards.greenhouse.io/pathrobotics/jobs/8988277002?gh_jid=8988277002) | Path Robotics | Columbus, Ohio | 2026-12-16 |
+| [Manager Work Management Systems - IT Tx & Dx Systems and Compliance](https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/106222) | FirstEnergy | Akron, OH, United States | 2026-12-16 |
+| [IT Project Specialist](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284744) | Vertiv | Westerville, OH, United States | 2026-12-16 |
+| [IT Project Manager](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20285457) | Vertiv | Westerville, OH, United States | 2026-12-16 |
+| [Regional Business Specialist - IT Systems](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20288388) | Vertiv | Westerville, OH, United States | 2026-12-16 |
+| [Application Engineer - Thermal Management](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20289990) | Vertiv | Westerville, OH, United States | 2026-12-16 |
+| [Product Manager Data Center Infrastructure North America](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293025) | Vertiv | Columbus, OH, United States | 2026-12-16 |
+| [Cybersecurity Application Engineer II](https://career4.successfactors.com/careers?company=steriscorpP&lang=en_US&career_ns=job_application&career_job_req_id=53528&jobPipeline=PhenomCareerSite) | STERIS | Mentor, Ohio | 2026-12-16 |
+| [Benefits Systems Analyst](https://jobs.battelle.org/us/en/job/76778) | Battelle | Columbus, OH | 2026-12-16 |
 <!-- JOBS:END -->
 
 ## How it works
