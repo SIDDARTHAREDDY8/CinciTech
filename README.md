@@ -56,28 +56,35 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 9 new roles this update · 1195 tracked total · updated `2026-12-15T15:30:59+00:00`
+### 🆕 14 new roles this update · 1184 tracked total · updated `2026-12-16T08:37:08+00:00`
 
 | Firm | New roles |
 | --- | ---: |
+| TEKsystems | 3 |
 | Robert Half | 3 |
-| Battelle | 2 |
-| Compunnel | 1 |
+| Vernovis | 2 |
+| Honda | 2 |
 | Root Insurance | 1 |
-| Kroger | 1 |
-| Medical Mutual of Ohio | 1 |
+| Sherwin-Williams | 1 |
+| Huntington Bank | 1 |
+| Cintas | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Quality Assurance Coordinator](https://www.roberthalf.com/us/en/job/independence-oh/quality-assurance-coordinator/03340-0013522307-usen) | Robert Half | Independence, OH | 2026-12-15 |
-| [Site Reliability Engineer Sre](https://www.roberthalf.com/us/en/job/maumee-oh/site-reliability-engineer-sre/03340-0013519435-usen) | Robert Half | Maumee, OH | 2026-12-15 |
-| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552195-usen) | Robert Half | Massillon, OH | 2026-12-15 |
-| [Software Developer .NET/PHP/WordPress](https://jobs.compunnel.com/jobs/6298198) | Compunnel | Columbus, Ohio, United States | 2026-12-15 |
-| [Senior Security Engineer - Data Security](https://ats.rippling.com/joinroot/jobs/bd4002aa-91a5-4338-87f9-9816dd00e999) | Root Insurance | Remote (United States) | 2026-12-15 |
-| [FRONT END/COURTESY CLERK](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/262999) | Kroger | Oxford, OH, United States | 2026-12-15 |
-| [Bioinformatics Program Manager](https://jobs.battelle.org/us/en/job/76627) | Battelle | Remote, OH | 2026-12-15 |
-| [Senior Industrial Hygienist / Safety & Health Professional - Environment & Infrastructure](https://jobs.battelle.org/us/en/job/76772) | Battelle | Columbus, OH | 2026-12-15 |
-| [VP Enterprise Data & Analytics](https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=61fa0e61-210e-4b2d-9dbe-64d7fcd71993) | Medical Mutual of Ohio | Brooklyn OH | 2026-12-15 |
+| [NetSuite Integration Specialist / Technical Administrator](https://careers.teksystems.com/us/en/job/JP-006481088/NetSuite-Integration-Specialist-Technical-Administrator) | TEKsystems | Cleveland, Ohio | 2026-12-16 |
+| [Project Coordinator (Telecommunications)](https://careers.teksystems.com/us/en/job/JP-006482281/Project-Coordinator-Telecommunications) | TEKsystems | Columbus, Ohio | 2026-12-16 |
+| [QA/QC Fiber Infrastructure (ISP Or OSP)](https://careers.teksystems.com/us/en/job/JP-006480538/QA-QC-Fiber-Infrastructure-ISP-Or-OSP) | TEKsystems | Bowling Green, Ohio | 2026-12-16 |
+| [Ai Data Resource](https://www.roberthalf.com/us/en/job/cincinnati-oh/ai-data-resource/03863-0013528923-usen) | Robert Half | Cincinnati, OH | 2026-12-16 |
+| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552182-usen) | Robert Half | Massillon, OH | 2026-12-16 |
+| [Syteline Developer](https://www.roberthalf.com/us/en/job/sandusky-oh/syteline-developer/03340-0013548471-usen) | Robert Half | Sandusky, OH | 2026-12-16 |
+| [Network Engineer](https://vernovis.com/blog/jobs/12380/) | Vernovis | Cincinnati, | 2026-12-16 |
+| [Software Engineer](https://vernovis.com/blog/jobs/12258/) | Vernovis | Cincinnati, | 2026-12-16 |
+| [Lead Platform Engineer](https://ats.rippling.com/joinroot/jobs/439abf4c-c2df-41d8-a180-44361088f64f) | Root Insurance | Remote (United States) | 2026-12-16 |
+| [Senior Data Engineer](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631356) | Sherwin-Williams | Cleveland, OH, United States | 2026-12-16 |
+| [QA Manager (IT)](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/QA-Manager--IT-_R0078239) | Huntington Bank | Columbus, OH | 2026-12-16 |
+| [Market Quality Data Analyst](https://careers.honda.com/us/en/job/13661) | Honda | Raymond, Ohio, United States | 2026-12-16 |
+| [ADAS Test Engineer](https://careers.honda.com/us/en/job/12684) | Honda | Raymond, Ohio, United States | 2026-12-16 |
+| [IT Data Engineer-Level 3](https://careers.cintas.com/job/Mason-IT-Data-Engineer-Level-3-OH-45040/1458991500/) | Cintas | OH | 2026-12-16 |
 <!-- JOBS:END -->
 
 ## How it works
