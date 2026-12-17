@@ -56,21 +56,35 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 5 new roles this update · 1193 tracked total · updated `2026-12-17T09:49:19+00:00`
+### 🆕 13 new roles this update · 1203 tracked total · updated `2026-12-17T18:08:15+00:00`
 
 | Firm | New roles |
 | --- | ---: |
 | Robert Half | 3 |
-| TEKsystems | 1 |
-| Whirlpool | 1 |
+| Sherwin-Williams | 3 |
+| Strategic Staffing Solutions | 1 |
+| Agility Connect | 1 |
+| J.M. Smucker | 1 |
+| First Solar | 1 |
+| Cleveland Clinic | 1 |
+| Grange Insurance | 1 |
+| L3Harris | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Full Stack Software Developer](https://careers.teksystems.com/us/en/job/JP-006483949/Full-Stack-Software-Developer) | TEKsystems | Cincinnati, Ohio | 2026-12-17 |
-| [Quality Assurance Coordinator](https://www.roberthalf.com/us/en/job/independence-oh/quality-assurance-coordinator/03340-0013522307-usen) | Robert Half | Independence, OH | 2026-12-17 |
-| [Site Reliability Engineer Sre](https://www.roberthalf.com/us/en/job/maumee-oh/site-reliability-engineer-sre/03340-0013519435-usen) | Robert Half | Maumee, OH | 2026-12-17 |
-| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552195-usen) | Robert Half | Massillon, OH | 2026-12-17 |
-| [Supplier Quality Engineer](https://jobs.whirlpool.com/careers/job/34404338559) | Whirlpool | Clyde, OH, US | 2026-12-17 |
+| [Ai Data Resource](https://www.roberthalf.com/us/en/job/cincinnati-oh/ai-data-resource/03863-0013528923-usen) | Robert Half | Cincinnati, OH | 2026-12-17 |
+| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552182-usen) | Robert Half | Massillon, OH | 2026-12-17 |
+| [Workday Reporting Lead](https://www.roberthalf.com/us/en/job/akron-oh/workday-reporting-lead/03340-0013514417-usen) | Robert Half | Akron, OH | 2026-12-17 |
+| [Erp Application Support Analyst L2](https://jobs.strategicstaff.com/jobs/erp-application-support-analyst-l2-170719/) | Strategic Staffing Solutions | Remote, Costa Rica | 2026-12-17 |
+| [Scrum Master](https://agilityconnect.io/jobs/8718) | Agility Connect | OH | 2026-12-17 |
+| [Order Fulfillment Specialist, Customer Logistics](https://smucker.wd5.myworkdayjobs.com/US_External_Careers/job/Orrville-OH/Order-Fulfillment-Specialist--Customer-Logistics_116248) | J.M. Smucker | Orrville, OH | 2026-12-17 |
+| [Software Engineer- MES II USA](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026954) | First Solar | OH, United States | 2026-12-17 |
+| [Manager Cybersecurity](https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Remote-Location/Manager-Cybersecurity_362248) | Cleveland Clinic | Remote Location | 2026-12-17 |
+| [AI Strategy & PMO Manager](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631457) | Sherwin-Williams | Cleveland, OH, United States | 2026-12-17 |
+| [Associate Full Stack Application Developer - Industrial Automation](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631559) | Sherwin-Williams | Cleveland, OH, United States | 2026-12-17 |
+| [Senior Director, AI Value Realization and Governance](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631583) | Sherwin-Williams | Cleveland, OH, United States | 2026-12-17 |
+| [Senior Scrum Master (hybrid)](https://recruiting.ultipro.com/GRA1009GMC/JobBoard/59c4f4ab-af79-401b-8093-07af99fb34ac/OpportunityDetail?opportunityId=5494254d-d8c6-4cdb-a7e7-485eda5759d1) | Grange Insurance | Columbus, OH | 2026-12-17 |
+| [Specialist Systems Engineer](https://careers.l3harris.com/en/job/mason/specialist-systems-engineer/4832/104042563856) | L3Harris | Mason, OH | 2026-12-17 |
 <!-- JOBS:END -->
 
 ## How it works
