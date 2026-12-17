@@ -56,27 +56,21 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 8 new roles this update · 1190 tracked total · updated `2026-12-17T01:55:16+00:00`
+### 🆕 5 new roles this update · 1193 tracked total · updated `2026-12-17T09:49:19+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 2 |
-| Procter & Gamble | 2 |
-| 84.51° | 1 |
-| Vertiv | 1 |
-| Battelle | 1 |
+| Robert Half | 3 |
+| TEKsystems | 1 |
 | Whirlpool | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Ai Data Resource](https://www.roberthalf.com/us/en/job/cincinnati-oh/ai-data-resource/03863-0013528923-usen) | Robert Half | Cincinnati, OH | 2026-12-17 |
-| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552182-usen) | Robert Half | Massillon, OH | 2026-12-17 |
-| [Lead Product Manager- Applied AI (P4655) - Corporate Systems](https://job-boards.greenhouse.io/8451/jobs/8750855002) | 84.51° | Cincinnati, OH; | 2026-12-17 |
-| [Senior Software Engineer - AI Acceleration](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Senior-Software-Engineer---AI-Acceleration_R000162315) | Procter & Gamble | CINCINNATI GENERAL OFFICES | 2026-12-17 |
-| [Senior Security Analyst - Threat and Vulnerability Management](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Senior-Security-Analyst---Threat-and-Vulnerability-Management_R000156150-1) | Procter & Gamble | CINCINNATI GENERAL OFFICES | 2026-12-17 |
-| [Sr. Technical Support Engineer](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20285504) | Vertiv | Westerville, OH, United States | 2026-12-17 |
-| [Part-time Data Analyst Intern](https://jobs.battelle.org/us/en/job/76781) | Battelle | Columbus, OH | 2026-12-17 |
-| [Sr Supplier Quality Engineer](https://jobs.whirlpool.com/careers/job/34404294408) | Whirlpool | Greenville, OH, US | 2026-12-17 |
+| [Full Stack Software Developer](https://careers.teksystems.com/us/en/job/JP-006483949/Full-Stack-Software-Developer) | TEKsystems | Cincinnati, Ohio | 2026-12-17 |
+| [Quality Assurance Coordinator](https://www.roberthalf.com/us/en/job/independence-oh/quality-assurance-coordinator/03340-0013522307-usen) | Robert Half | Independence, OH | 2026-12-17 |
+| [Site Reliability Engineer Sre](https://www.roberthalf.com/us/en/job/maumee-oh/site-reliability-engineer-sre/03340-0013519435-usen) | Robert Half | Maumee, OH | 2026-12-17 |
+| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552195-usen) | Robert Half | Massillon, OH | 2026-12-17 |
+| [Supplier Quality Engineer](https://jobs.whirlpool.com/careers/job/34404338559) | Whirlpool | Clyde, OH, US | 2026-12-17 |
 <!-- JOBS:END -->
 
 ## How it works
