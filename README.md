@@ -56,32 +56,23 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 12 new roles this update · 1212 tracked total · updated `2026-12-17T22:10:13+00:00`
+### 🆕 6 new roles this update · 1213 tracked total · updated `2026-12-18T05:23:43+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| American Electric Power | 4 |
-| Robert Half | 3 |
-| TEKsystems | 1 |
-| Sherwin-Williams | 1 |
-| The Andersons | 1 |
-| Worthington Enterprises | 1 |
-| Honda | 1 |
+| Robert Half | 2 |
+| Honda | 2 |
+| Compunnel | 1 |
+| DHL | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Desktop IT Hardware Refresh Technician](https://careers.teksystems.com/us/en/job/JP-006485556/Desktop-IT-Hardware-Refresh-Technician) | TEKsystems | Bowling Green, Ohio | 2026-12-17 |
-| [Quality Assurance Coordinator](https://www.roberthalf.com/us/en/job/independence-oh/quality-assurance-coordinator/03340-0013522307-usen) | Robert Half | Independence, OH | 2026-12-17 |
-| [Site Reliability Engineer Sre](https://www.roberthalf.com/us/en/job/maumee-oh/site-reliability-engineer-sre/03340-0013519435-usen) | Robert Half | Maumee, OH | 2026-12-17 |
-| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552195-usen) | Robert Half | Massillon, OH | 2026-12-17 |
-| [Telecommunication Field Construction Representative Principal](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Findlay-OH/Telecommunication-Field-Construction-Representative-Principal_R21736) | American Electric Power | Findlay, OH | 2026-12-17 |
-| [Telecom Engineer Consultant](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Gahanna-OH/Telecom-Engineer-Consultant_R21019) | American Electric Power | Gahanna, OH | 2026-12-17 |
-| [Telecom Consultant - Telecom Consultant Sr](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Gahanna-OH/Telecom-Consultant---Telecom-Consultant-Sr_R21680) | American Electric Power | Gahanna, OH | 2026-12-17 |
-| [Senior Counsel, Cybersecurity, AI, National Security & Privacy](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/Senior-Counsel--Cybersecurity--AI--National-Security---Privacy_R21884-1) | American Electric Power | Columbus, OH | 2026-12-17 |
-| [Lead IT Auditor](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631515) | Sherwin-Williams | Cleveland, OH, United States | 2026-12-17 |
-| [Infrastructure Intern - Information Services (Summer 2027)](https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Infrastructure-Intern---Information-Services--Summer-2027-_R12475) | The Andersons | Maumee, OH | 2026-12-17 |
-| [IT Infrastructure Project Manager](https://fa-eygo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/43501) | Worthington Enterprises | Columbus, OH, United States | 2026-12-17 |
-| [Business Systems Analyst](https://careers.honda.com/us/en/job/13683) | Honda | Marysville, Ohio, United States | 2026-12-17 |
+| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552182-usen) | Robert Half | Massillon, OH | 2026-12-18 |
+| [Workday Reporting Lead](https://www.roberthalf.com/us/en/job/akron-oh/workday-reporting-lead/03340-0013514417-usen) | Robert Half | Akron, OH | 2026-12-18 |
+| [Cybersecurity Engineer](https://jobs.compunnel.com/jobs/6341988) | Compunnel | Covington, Kentucky, United States | 2026-12-18 |
+| [Senior Electrical Powertrain Software Engineer I](https://careers.honda.com/us/en/job/13051) | Honda | Raymond, Ohio, United States | 2026-12-18 |
+| [ADAS Test Engineer](https://careers.honda.com/us/en/job/12684) | Honda | Raymond, Ohio, United States | 2026-12-18 |
+| [Business Data Analyst II](https://cf-apply.jobappnetwork.com/apply/c_dhl/l_en/Business-Data-Analyst-II-USN--job-Lockbourne-OH-US-11205766.html) | DHL | Lockbourne, Ohio | 2026-12-18 |
 <!-- JOBS:END -->
 
 ## How it works
