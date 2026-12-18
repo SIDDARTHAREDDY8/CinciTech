@@ -56,22 +56,26 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 7 new roles this update · 1217 tracked total · updated `2026-12-18T12:54:23+00:00`
+### 🆕 8 new roles this update · 1222 tracked total · updated `2026-12-18T19:58:18+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Cincinnati Children's Hospital | 4 |
 | Robert Half | 3 |
+| CareSource | 2 |
+| Honda | 1 |
+| Lubrizol | 1 |
+| Honeywell | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Quality Assurance Coordinator](https://www.roberthalf.com/us/en/job/independence-oh/quality-assurance-coordinator/03340-0013522307-usen) | Robert Half | Independence, OH | 2026-12-18 |
-| [Site Reliability Engineer Sre](https://www.roberthalf.com/us/en/job/maumee-oh/site-reliability-engineer-sre/03340-0013519435-usen) | Robert Half | Maumee, OH | 2026-12-18 |
-| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552195-usen) | Robert Half | Massillon, OH | 2026-12-18 |
-| [Senior Data Engineer](https://cincinnatichildrens.wd5.myworkdayjobs.com/careersatcincinnatichildrens/job/Burnet-Campus/Senior-Data-Engineer_JR228218) | Cincinnati Children's Hospital | 2 Locations | 2026-12-18 |
-| [Developer II - Integration](https://cincinnatichildrens.wd5.myworkdayjobs.com/careersatcincinnatichildrens/job/Remote/Developer-II---Integration_JR227753) | Cincinnati Children's Hospital | Remote | 2026-12-18 |
-| [Senior Business Intelligence Analyst](https://cincinnatichildrens.wd5.myworkdayjobs.com/careersatcincinnatichildrens/job/Burnet-Campus/Senior-Business-Intelligence-Analyst_JR226614) | Cincinnati Children's Hospital | Burnet Campus | 2026-12-18 |
-| [Imaging Informatics Analyst I](https://cincinnatichildrens.wd5.myworkdayjobs.com/careersatcincinnatichildrens/job/Burnet-Campus/Imaging-Informatics-Analyst-I_JR227709) | Cincinnati Children's Hospital | Burnet Campus | 2026-12-18 |
+| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552182-usen) | Robert Half | Massillon, OH | 2026-12-18 |
+| [Workday Reporting Lead](https://www.roberthalf.com/us/en/job/akron-oh/workday-reporting-lead/03340-0013514417-usen) | Robert Half | Akron, OH | 2026-12-18 |
+| [Software Engineer](https://www.roberthalf.com/us/en/job/maumee-oh/software-engineer/03340-0013530556-usen) | Robert Half | Maumee, OH | 2026-12-18 |
+| [Healthcare Quality AI Analyst II](https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/AI-Analyst-II_R14687) | CareSource | Remote | 2026-12-18 |
+| [AI Analyst IV](https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/AI-Analyst-IV_R14794) | CareSource | Remote | 2026-12-18 |
+| [Principal Technical Project Manager](https://careers.honda.com/us/en/job/13646) | Honda | Raymond, Ohio, United States | 2026-12-18 |
+| [Enterprise ServiceNow Governance & Strategy Lead](https://jobs.lubrizol.com/job/Wickliffe-Enterprise-ServiceNow-Governance-&-Strategy-Lead-OH-44092-2298/1429783100/) | Lubrizol | OH | 2026-12-18 |
+| [Systems Engineer II](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163472) | Honeywell | Independence, OH, United States | 2026-12-18 |
 <!-- JOBS:END -->
 
 ## How it works
