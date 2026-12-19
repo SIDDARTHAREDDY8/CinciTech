@@ -56,26 +56,22 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 8 new roles this update · 1222 tracked total · updated `2026-12-18T19:58:18+00:00`
+### 🆕 6 new roles this update · 1209 tracked total · updated `2026-12-19T00:37:38+00:00`
 
 | Firm | New roles |
 | --- | ---: |
 | Robert Half | 3 |
-| CareSource | 2 |
-| Honda | 1 |
-| Lubrizol | 1 |
-| Honeywell | 1 |
+| Honda | 2 |
+| Root Insurance | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552182-usen) | Robert Half | Massillon, OH | 2026-12-18 |
-| [Workday Reporting Lead](https://www.roberthalf.com/us/en/job/akron-oh/workday-reporting-lead/03340-0013514417-usen) | Robert Half | Akron, OH | 2026-12-18 |
-| [Software Engineer](https://www.roberthalf.com/us/en/job/maumee-oh/software-engineer/03340-0013530556-usen) | Robert Half | Maumee, OH | 2026-12-18 |
-| [Healthcare Quality AI Analyst II](https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/AI-Analyst-II_R14687) | CareSource | Remote | 2026-12-18 |
-| [AI Analyst IV](https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/AI-Analyst-IV_R14794) | CareSource | Remote | 2026-12-18 |
-| [Principal Technical Project Manager](https://careers.honda.com/us/en/job/13646) | Honda | Raymond, Ohio, United States | 2026-12-18 |
-| [Enterprise ServiceNow Governance & Strategy Lead](https://jobs.lubrizol.com/job/Wickliffe-Enterprise-ServiceNow-Governance-&-Strategy-Lead-OH-44092-2298/1429783100/) | Lubrizol | OH | 2026-12-18 |
-| [Systems Engineer II](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163472) | Honeywell | Independence, OH, United States | 2026-12-18 |
+| [Quality Assurance Coordinator](https://www.roberthalf.com/us/en/job/independence-oh/quality-assurance-coordinator/03340-0013522307-usen) | Robert Half | Independence, OH | 2026-12-19 |
+| [Site Reliability Engineer Sre](https://www.roberthalf.com/us/en/job/maumee-oh/site-reliability-engineer-sre/03340-0013519435-usen) | Robert Half | Maumee, OH | 2026-12-19 |
+| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552195-usen) | Robert Half | Massillon, OH | 2026-12-19 |
+| [Staff Data Scientist / ML Engineer](https://ats.rippling.com/joinroot/jobs/3f4d0213-8941-4a27-949f-4ba3c88007a6) | Root Insurance | Remote (United States) | 2026-12-19 |
+| [Vehicle Controls Systems Engineer I](https://careers.honda.com/us/en/job/13716) | Honda | Raymond, Ohio, United States | 2026-12-19 |
+| [ADAS Test Engineer](https://careers.honda.com/us/en/job/12684) | Honda | Raymond, Ohio, United States | 2026-12-19 |
 <!-- JOBS:END -->
 
 ## How it works
