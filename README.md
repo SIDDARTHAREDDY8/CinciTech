@@ -56,22 +56,19 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 6 new roles this update · 1209 tracked total · updated `2026-12-19T00:37:38+00:00`
+### 🆕 4 new roles this update · 1209 tracked total · updated `2026-12-19T09:19:31+00:00`
 
 | Firm | New roles |
 | --- | ---: |
 | Robert Half | 3 |
-| Honda | 2 |
-| Root Insurance | 1 |
+| American Electric Power | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Quality Assurance Coordinator](https://www.roberthalf.com/us/en/job/independence-oh/quality-assurance-coordinator/03340-0013522307-usen) | Robert Half | Independence, OH | 2026-12-19 |
-| [Site Reliability Engineer Sre](https://www.roberthalf.com/us/en/job/maumee-oh/site-reliability-engineer-sre/03340-0013519435-usen) | Robert Half | Maumee, OH | 2026-12-19 |
-| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552195-usen) | Robert Half | Massillon, OH | 2026-12-19 |
-| [Staff Data Scientist / ML Engineer](https://ats.rippling.com/joinroot/jobs/3f4d0213-8941-4a27-949f-4ba3c88007a6) | Root Insurance | Remote (United States) | 2026-12-19 |
-| [Vehicle Controls Systems Engineer I](https://careers.honda.com/us/en/job/13716) | Honda | Raymond, Ohio, United States | 2026-12-19 |
-| [ADAS Test Engineer](https://careers.honda.com/us/en/job/12684) | Honda | Raymond, Ohio, United States | 2026-12-19 |
+| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552182-usen) | Robert Half | Massillon, OH | 2026-12-19 |
+| [Workday Reporting Lead](https://www.roberthalf.com/us/en/job/akron-oh/workday-reporting-lead/03340-0013514417-usen) | Robert Half | Akron, OH | 2026-12-19 |
+| [Software Engineer](https://www.roberthalf.com/us/en/job/maumee-oh/software-engineer/03340-0013530556-usen) | Robert Half | Maumee, OH | 2026-12-19 |
+| [Managing Director - IT Revenue Systems](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/Managing-Director---IT-Revenue-Systems_R21970) | American Electric Power | Columbus, OH | 2026-12-19 |
 <!-- JOBS:END -->
 
 ## How it works
