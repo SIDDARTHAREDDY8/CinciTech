@@ -56,22 +56,17 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 7 new roles this update · 1213 tracked total · updated `2026-12-19T15:11:04+00:00`
+### 🆕 3 new roles this update · 1213 tracked total · updated `2026-12-19T19:14:24+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Agility Connect | 4 |
 | Robert Half | 3 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Quality Assurance Coordinator](https://www.roberthalf.com/us/en/job/independence-oh/quality-assurance-coordinator/03340-0013522307-usen) | Robert Half | Independence, OH | 2026-12-19 |
-| [Site Reliability Engineer Sre](https://www.roberthalf.com/us/en/job/maumee-oh/site-reliability-engineer-sre/03340-0013519435-usen) | Robert Half | Maumee, OH | 2026-12-19 |
-| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552195-usen) | Robert Half | Massillon, OH | 2026-12-19 |
-| [Full Stack Software Engineer](https://agilityconnect.io/jobs/8724) | Agility Connect | Columbus, OH | 2026-12-19 |
-| [Platform Engineer](https://agilityconnect.io/jobs/8722) | Agility Connect | OH | 2026-12-19 |
-| [Agentic Commerce Data Analyst](https://agilityconnect.io/jobs/8727) | Agility Connect | Cincinnati, OH | 2026-12-19 |
-| [Backend Engineer, Apex - Scan & Pay](https://agilityconnect.io/jobs/8723) | Agility Connect | Cincinnati, OH | 2026-12-19 |
+| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552182-usen) | Robert Half | Massillon, OH | 2026-12-19 |
+| [Workday Reporting Lead](https://www.roberthalf.com/us/en/job/akron-oh/workday-reporting-lead/03340-0013514417-usen) | Robert Half | Akron, OH | 2026-12-19 |
+| [Software Engineer](https://www.roberthalf.com/us/en/job/maumee-oh/software-engineer/03340-0013530556-usen) | Robert Half | Maumee, OH | 2026-12-19 |
 <!-- JOBS:END -->
 
 ## How it works
