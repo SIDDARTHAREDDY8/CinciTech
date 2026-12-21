@@ -56,21 +56,22 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 5 new roles this update · 1176 tracked total · updated `2026-12-20T21:39:42+00:00`
+### 🆕 6 new roles this update · 1165 tracked total · updated `2026-12-21T05:40:17+00:00`
 
 | Firm | New roles |
 | --- | ---: |
 | Robert Half | 3 |
-| Great American Insurance | 1 |
-| DHL | 1 |
+| Cintas | 2 |
+| Huntington Bank | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Quality Assurance Coordinator](https://www.roberthalf.com/us/en/job/independence-oh/quality-assurance-coordinator/03340-0013522307-usen) | Robert Half | Independence, OH | 2026-12-20 |
-| [Site Reliability Engineer Sre](https://www.roberthalf.com/us/en/job/maumee-oh/site-reliability-engineer-sre/03340-0013519435-usen) | Robert Half | Maumee, OH | 2026-12-20 |
-| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552195-usen) | Robert Half | Massillon, OH | 2026-12-20 |
-| [Vulnerability & Risk Governance Lead](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Vulnerability---Risk-Governance-Lead_R10013) | Great American Insurance | Cincinnati, OH (USA) | 2026-12-20 |
-| [Thermonet Quality Assurance Agent](https://dpdhlgroup.avature.net/jobs/ApplicationMethods?jobId=397774&source=careers.dhl.com) | DHL | Hebron, Kentucky | 2026-12-20 |
+| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552182-usen) | Robert Half | Massillon, OH | 2026-12-21 |
+| [Workday Reporting Lead](https://www.roberthalf.com/us/en/job/akron-oh/workday-reporting-lead/03340-0013514417-usen) | Robert Half | Akron, OH | 2026-12-21 |
+| [Software Engineer](https://www.roberthalf.com/us/en/job/maumee-oh/software-engineer/03340-0013530556-usen) | Robert Half | Maumee, OH | 2026-12-21 |
+| [Senior Data Scientist, AI/ML](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Senior-Data-Scientist--AI-ML_R0078653) | Huntington Bank | Columbus, OH | 2026-12-21 |
+| [IT SAP Manager - Data Integrations](https://careers.cintas.com/job/Mason-IT-SAP-Manager-Data-Integrations-OH-45040/1441898800/) | Cintas | OH | 2026-12-21 |
+| [IAM Administrator-Level 2](https://careers.cintas.com/job/Mason-IAM-Administrator-Level-2-OH-45040/1441898600/) | Cintas | OH | 2026-12-21 |
 <!-- JOBS:END -->
 
 ## How it works
