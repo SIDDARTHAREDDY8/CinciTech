@@ -56,22 +56,19 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 6 new roles this update · 1165 tracked total · updated `2026-12-21T05:40:17+00:00`
+### 🆕 4 new roles this update · 1165 tracked total · updated `2026-12-21T15:12:30+00:00`
 
 | Firm | New roles |
 | --- | ---: |
 | Robert Half | 3 |
-| Cintas | 2 |
-| Huntington Bank | 1 |
+| 84.51° | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552182-usen) | Robert Half | Massillon, OH | 2026-12-21 |
-| [Workday Reporting Lead](https://www.roberthalf.com/us/en/job/akron-oh/workday-reporting-lead/03340-0013514417-usen) | Robert Half | Akron, OH | 2026-12-21 |
-| [Software Engineer](https://www.roberthalf.com/us/en/job/maumee-oh/software-engineer/03340-0013530556-usen) | Robert Half | Maumee, OH | 2026-12-21 |
-| [Senior Data Scientist, AI/ML](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Senior-Data-Scientist--AI-ML_R0078653) | Huntington Bank | Columbus, OH | 2026-12-21 |
-| [IT SAP Manager - Data Integrations](https://careers.cintas.com/job/Mason-IT-SAP-Manager-Data-Integrations-OH-45040/1441898800/) | Cintas | OH | 2026-12-21 |
-| [IAM Administrator-Level 2](https://careers.cintas.com/job/Mason-IAM-Administrator-Level-2-OH-45040/1441898600/) | Cintas | OH | 2026-12-21 |
+| [Quality Assurance Coordinator](https://www.roberthalf.com/us/en/job/independence-oh/quality-assurance-coordinator/03340-0013522307-usen) | Robert Half | Independence, OH | 2026-12-21 |
+| [Site Reliability Engineer Sre](https://www.roberthalf.com/us/en/job/maumee-oh/site-reliability-engineer-sre/03340-0013519435-usen) | Robert Half | Maumee, OH | 2026-12-21 |
+| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552195-usen) | Robert Half | Massillon, OH | 2026-12-21 |
+| [Lead AI/ML Engineer (P4023)](https://job-boards.greenhouse.io/8451/jobs/8971208002) | 84.51° | Cincinnati, OH; Chicago, IL | 2026-12-21 |
 <!-- JOBS:END -->
 
 ## How it works
