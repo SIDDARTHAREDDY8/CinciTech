@@ -56,19 +56,29 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 4 new roles this update · 1165 tracked total · updated `2026-12-21T15:12:30+00:00`
+### 🆕 10 new roles this update · 1171 tracked total · updated `2026-12-21T22:45:38+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 3 |
-| 84.51° | 1 |
+| Robert Half | 4 |
+| Honda | 2 |
+| ProMedica | 1 |
+| Forge Biologics | 1 |
+| Vertiv | 1 |
+| Park National Bank | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Quality Assurance Coordinator](https://www.roberthalf.com/us/en/job/independence-oh/quality-assurance-coordinator/03340-0013522307-usen) | Robert Half | Independence, OH | 2026-12-21 |
-| [Site Reliability Engineer Sre](https://www.roberthalf.com/us/en/job/maumee-oh/site-reliability-engineer-sre/03340-0013519435-usen) | Robert Half | Maumee, OH | 2026-12-21 |
-| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552195-usen) | Robert Half | Massillon, OH | 2026-12-21 |
-| [Lead AI/ML Engineer (P4023)](https://job-boards.greenhouse.io/8451/jobs/8971208002) | 84.51° | Cincinnati, OH; Chicago, IL | 2026-12-21 |
+| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552182-usen) | Robert Half | Massillon, OH | 2026-12-21 |
+| [Workday Reporting Lead](https://www.roberthalf.com/us/en/job/akron-oh/workday-reporting-lead/03340-0013514417-usen) | Robert Half | Akron, OH | 2026-12-21 |
+| [Software Engineer](https://www.roberthalf.com/us/en/job/maumee-oh/software-engineer/03340-0013530556-usen) | Robert Half | Maumee, OH | 2026-12-21 |
+| [Business Systems Dynamics 365 Analyst](https://www.roberthalf.com/us/en/job/north-canton-oh/business-systems-dynamics-365-analyst/03340-0013554179-usen) | Robert Half | North Canton, OH | 2026-12-21 |
+| [ServiceNow Engineer- Remote](https://promedica.wd12.myworkdayjobs.com/External_Careers/job/Remote---US/ServiceNow-Engineer--Remote_JR-11489) | ProMedica | Remote - US | 2026-12-21 |
+| [Senior Information Security Analyst](https://boards.greenhouse.io/forgebiologics/jobs/6293276004?gh_jid=6293276004) | Forge Biologics | Remote | 2026-12-21 |
+| [Test Engineer](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293451) | Vertiv | Delaware, OH, United States | 2026-12-21 |
+| [Information Technology/Data Analytics Co-op/Intern - Fall 2027 1](https://careers.honda.com/us/en/job/13758) | Honda | Marysville, Ohio, United States | 2026-12-21 |
+| [Senior Data Analytics and Business Intelligence Analyst](https://careers.honda.com/us/en/job/13726) | Honda | Raymond, Ohio, United States | 2026-12-21 |
+| [Cybersecurity Analyst](https://recruiting.ultipro.com/PAR1025PNATB/JobBoard/78198a68-8e94-4f76-b970-3a27214b2ee3/OpportunityDetail?opportunityId=1444adaa-6412-45ab-90c0-c70a04a0feca) | Park National Bank | CEN Newark Alford Bldg | 2026-12-21 |
 <!-- JOBS:END -->
 
 ## How it works
