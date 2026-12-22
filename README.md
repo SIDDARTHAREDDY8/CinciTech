@@ -56,35 +56,26 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 14 new roles this update · 1159 tracked total · updated `2026-12-22T06:49:15+00:00`
+### 🆕 8 new roles this update · 1160 tracked total · updated `2026-12-22T16:50:55+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| L3Harris | 4 |
-| Robert Half | 3 |
-| Vernovis | 2 |
-| TEKsystems | 1 |
-| Compunnel | 1 |
-| American Electric Power | 1 |
-| STERIS | 1 |
-| Cintas | 1 |
+| Robert Half | 4 |
+| Kao USA | 1 |
+| Huntington Bank | 1 |
+| Battelle | 1 |
+| DHL | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Infrastructure Delivery Technicians](https://careers.teksystems.com/us/en/job/JP-006491491/Infrastructure-Delivery-Technicians) | TEKsystems | Jeffersonville, Ohio | 2026-12-22 |
-| [Quality Assurance Coordinator](https://www.roberthalf.com/us/en/job/independence-oh/quality-assurance-coordinator/03340-0013522307-usen) | Robert Half | Independence, OH | 2026-12-22 |
-| [Site Reliability Engineer Sre](https://www.roberthalf.com/us/en/job/maumee-oh/site-reliability-engineer-sre/03340-0013519435-usen) | Robert Half | Maumee, OH | 2026-12-22 |
-| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552195-usen) | Robert Half | Massillon, OH | 2026-12-22 |
-| [Android Developer](https://jobs.compunnel.com/jobs/6366524) | Compunnel | Columbus, Ohio, United States | 2026-12-22 |
-| [IT Project Manager](https://vernovis.com/blog/jobs/12392/) | Vernovis | Cincinnati, | 2026-12-22 |
-| [Project Manager - Cybersecurity](https://vernovis.com/blog/jobs/12396/) | Vernovis | Cincinnati, | 2026-12-22 |
-| [Telecom Network Operator Assc](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Gahanna-OH/Telecom-Network-Operator-Assc_R21763) | American Electric Power | Gahanna, OH | 2026-12-22 |
-| [Senior Quality Engineer](https://career4.successfactors.com/careers?company=steriscorpP&lang=en_US&career_ns=job_application&career_job_req_id=57804&jobPipeline=PhenomCareerSite) | STERIS | Mentor, Ohio | 2026-12-22 |
-| [IT SAP Developer-Level 3-Fiori](https://careers.cintas.com/job/Mason-IT-SAP-Developer-Level-3-Fiori-OH-45040/1442382200/) | Cintas | OH | 2026-12-22 |
-| [Lead, UDL Application Support Analyst](https://careers.l3harris.com/en/job/united-states/lead-udl-application-support-analyst/4832/104907968688) | L3Harris | Remote | 2026-12-22 |
-| [Manager, Unified Data Layer Application Support](https://careers.l3harris.com/en/job/united-states/manager-unified-data-layer-application-support/4832/104907968672) | L3Harris | Remote | 2026-12-22 |
-| [Specialist, UDL Application Support Analyst](https://careers.l3harris.com/en/job/united-states/specialist-udl-application-support-analyst/4832/104907968656) | L3Harris | Remote | 2026-12-22 |
-| [Senior Associate, Quality Engineering](https://careers.l3harris.com/en/job/cincinnati/senior-associate-quality-engineering/4832/102205536432) | L3Harris | Cincinnati, OH | 2026-12-22 |
+| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552182-usen) | Robert Half | Massillon, OH | 2026-12-22 |
+| [Workday Reporting Lead](https://www.roberthalf.com/us/en/job/akron-oh/workday-reporting-lead/03340-0013514417-usen) | Robert Half | Akron, OH | 2026-12-22 |
+| [Software Engineer](https://www.roberthalf.com/us/en/job/maumee-oh/software-engineer/03340-0013530556-usen) | Robert Half | Maumee, OH | 2026-12-22 |
+| [Business Systems Dynamics 365 Analyst](https://www.roberthalf.com/us/en/job/north-canton-oh/business-systems-dynamics-365-analyst/03340-0013554179-usen) | Robert Half | North Canton, OH | 2026-12-22 |
+| [IT Operations Senior Manager](https://kao.voyse.io/gh-job/4733088006?gh_jid=4733088006) | Kao USA | Cincinnati | 2026-12-22 |
+| [Senior Application Architect (IT)](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Senior-Application-Architect_R0078787) | Huntington Bank | Columbus, OH | 2026-12-22 |
+| [Senior System Security Engineer](https://jobs.battelle.org/us/en/job/76792) | Battelle | Columbus, OH | 2026-12-22 |
+| [Global Head Enterprise Brand & Content](https://cf-apply.jobappnetwork.com/apply/c_dhl/l_en/Global-Head-Enterprise-Brand--Content--USO-job-Westerville-OH-US-11207628.html) | DHL | Westerville, Ohio | 2026-12-22 |
 <!-- JOBS:END -->
 
 ## How it works
