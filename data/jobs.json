@@ -1,49 +1,159 @@
 {
-  "updated": "2026-12-21T22:45:38+00:00",
-  "count": 1171,
+  "updated": "2026-12-22T06:49:15+00:00",
+  "count": 1159,
   "jobs": [
+    {
+      "firm": "TEKsystems",
+      "title": "Infrastructure Delivery Technicians",
+      "location": "Jeffersonville, Ohio",
+      "url": "https://careers.teksystems.com/us/en/job/JP-006491491/Infrastructure-Delivery-Technicians",
+      "posted": "2026-12-21T21:41:49.937+0000",
+      "id": "6711368e00eb",
+      "first_seen": "2026-12-22T06:49:15+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "Robert Half",
+      "title": "Quality Assurance Coordinator",
+      "location": "Independence, OH",
+      "url": "https://www.roberthalf.com/us/en/job/independence-oh/quality-assurance-coordinator/03340-0013522307-usen",
+      "posted": "2026-12-16",
+      "id": "cd4e7bce3bce",
+      "first_seen": "2026-12-22T06:49:15+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "Robert Half",
+      "title": "Site Reliability Engineer Sre",
+      "location": "Maumee, OH",
+      "url": "https://www.roberthalf.com/us/en/job/maumee-oh/site-reliability-engineer-sre/03340-0013519435-usen",
+      "posted": "2026-12-09",
+      "id": "7caf329404f7",
+      "first_seen": "2026-12-22T06:49:15+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
+      "readme_posted": true
+    },
     {
       "firm": "Robert Half",
       "title": "Master Data Analyst",
       "location": "Massillon, OH",
-      "url": "https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552182-usen",
-      "posted": "2026-12-10",
-      "id": "d2096dc2595c",
-      "first_seen": "2026-12-21T22:45:38+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Robert Half",
-      "title": "Workday Reporting Lead",
-      "location": "Akron, OH",
-      "url": "https://www.roberthalf.com/us/en/job/akron-oh/workday-reporting-lead/03340-0013514417-usen",
+      "url": "https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552195-usen",
       "posted": "2026-12-17",
-      "id": "086213d5799a",
-      "first_seen": "2026-12-21T22:45:38+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "id": "3cc2b6f70eee",
+      "first_seen": "2026-12-22T06:49:15+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
-      "firm": "Robert Half",
-      "title": "Software Engineer",
-      "location": "Maumee, OH",
-      "url": "https://www.roberthalf.com/us/en/job/maumee-oh/software-engineer/03340-0013530556-usen",
-      "posted": "2026-12-08",
-      "id": "625a6bd186ac",
-      "first_seen": "2026-12-21T22:45:38+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "firm": "Compunnel",
+      "title": "Android Developer",
+      "location": "Columbus, Ohio, United States",
+      "url": "https://jobs.compunnel.com/jobs/6366524",
+      "posted": "2026-12-11",
+      "id": "6f0c0dcafd04",
+      "first_seen": "2026-12-22T06:49:15+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
-      "firm": "Robert Half",
-      "title": "Business Systems Dynamics 365 Analyst",
-      "location": "North Canton, OH",
-      "url": "https://www.roberthalf.com/us/en/job/north-canton-oh/business-systems-dynamics-365-analyst/03340-0013554179-usen",
-      "posted": "2026-12-07",
-      "id": "b56212d7db20",
-      "first_seen": "2026-12-21T22:45:38+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "firm": "Vernovis",
+      "title": "IT Project Manager",
+      "location": "Cincinnati,",
+      "url": "https://vernovis.com/blog/jobs/12392/",
+      "posted": "",
+      "id": "bbf4b4e42d9d",
+      "first_seen": "2026-12-22T06:49:15+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "Vernovis",
+      "title": "Project Manager - Cybersecurity",
+      "location": "Cincinnati,",
+      "url": "https://vernovis.com/blog/jobs/12396/",
+      "posted": "",
+      "id": "91cf625bacb1",
+      "first_seen": "2026-12-22T06:49:15+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "American Electric Power",
+      "title": "Telecom Network Operator Assc",
+      "location": "Gahanna, OH",
+      "url": "https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Gahanna-OH/Telecom-Network-Operator-Assc_R21763",
+      "posted": "2026-12-22",
+      "id": "803fc5c780dd",
+      "first_seen": "2026-12-22T06:49:15+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "STERIS",
+      "title": "Senior Quality Engineer",
+      "location": "Mentor, Ohio",
+      "url": "https://career4.successfactors.com/careers?company=steriscorpP&lang=en_US&career_ns=job_application&career_job_req_id=57804&jobPipeline=PhenomCareerSite",
+      "posted": "2026-12-21T00:00:00.000+0000",
+      "id": "d57d3d5c5596",
+      "first_seen": "2026-12-22T06:49:15+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "Cintas",
+      "title": "IT SAP Developer-Level 3-Fiori",
+      "location": "OH",
+      "url": "https://careers.cintas.com/job/Mason-IT-SAP-Developer-Level-3-Fiori-OH-45040/1442382200/",
+      "posted": "",
+      "id": "8c58979a3ac6",
+      "first_seen": "2026-12-22T06:49:15+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "L3Harris",
+      "title": "Lead, UDL Application Support Analyst",
+      "location": "Remote",
+      "url": "https://careers.l3harris.com/en/job/united-states/lead-udl-application-support-analyst/4832/104907968688",
+      "posted": "",
+      "id": "12ff75f359f3",
+      "first_seen": "2026-12-22T06:49:15+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "L3Harris",
+      "title": "Manager, Unified Data Layer Application Support",
+      "location": "Remote",
+      "url": "https://careers.l3harris.com/en/job/united-states/manager-unified-data-layer-application-support/4832/104907968672",
+      "posted": "",
+      "id": "935252bcf5e4",
+      "first_seen": "2026-12-22T06:49:15+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "L3Harris",
+      "title": "Specialist, UDL Application Support Analyst",
+      "location": "Remote",
+      "url": "https://careers.l3harris.com/en/job/united-states/specialist-udl-application-support-analyst/4832/104907968656",
+      "posted": "",
+      "id": "dd94a647dc2d",
+      "first_seen": "2026-12-22T06:49:15+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "L3Harris",
+      "title": "Senior Associate, Quality Engineering",
+      "location": "Cincinnati, OH",
+      "url": "https://careers.l3harris.com/en/job/cincinnati/senior-associate-quality-engineering/4832/102205536432",
+      "posted": "",
+      "id": "86b8ddaba7ea",
+      "first_seen": "2026-12-22T06:49:15+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -51,10 +161,10 @@
       "title": "ServiceNow Engineer- Remote",
       "location": "Remote - US",
       "url": "https://promedica.wd12.myworkdayjobs.com/External_Careers/job/Remote---US/ServiceNow-Engineer--Remote_JR-11489",
-      "posted": "2026-12-21",
+      "posted": "2026-12-22",
       "id": "c22eb2fbd7c6",
       "first_seen": "2026-12-21T22:45:38+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -65,7 +175,7 @@
       "posted": "2026-12-21T13:56:49-05:00",
       "id": "7c17ecc9a1db",
       "first_seen": "2026-12-21T22:45:38+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -76,7 +186,7 @@
       "posted": "2026-12-21",
       "id": "2071a658e9f2",
       "first_seen": "2026-12-21T22:45:38+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -87,7 +197,7 @@
       "posted": "2026-12-21T00:00:00.000+0000",
       "id": "4e4dfb017ad7",
       "first_seen": "2026-12-21T22:45:38+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -98,7 +208,7 @@
       "posted": "2026-12-21T00:00:00.000+0000",
       "id": "a284d5d635e1",
       "first_seen": "2026-12-21T22:45:38+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -109,7 +219,7 @@
       "posted": "2026-12-21T20:33:30.508Z",
       "id": "5ef393fe127c",
       "first_seen": "2026-12-21T22:45:38+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -120,7 +230,7 @@
       "posted": "2026-12-21T09:15:55-05:00",
       "id": "fb1d9f547374",
       "first_seen": "2026-12-21T15:12:30+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -128,10 +238,10 @@
       "title": "Senior Data Scientist, AI/ML",
       "location": "Columbus, OH",
       "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Senior-Data-Scientist--AI-ML_R0078653",
-      "posted": "2026-12-21",
+      "posted": "2026-12-22",
       "id": "b4fe6e626b7b",
       "first_seen": "2026-12-21T05:40:17+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -142,7 +252,7 @@
       "posted": "",
       "id": "0c7180ca7cf2",
       "first_seen": "2026-12-21T05:40:17+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -153,7 +263,7 @@
       "posted": "",
       "id": "9fd02a23a47e",
       "first_seen": "2026-12-21T05:40:17+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -186,7 +296,7 @@
       "posted": "2026-12-20",
       "id": "5b21704d7db7",
       "first_seen": "2026-12-20T17:28:32+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -208,7 +318,7 @@
       "posted": "2026-12-17",
       "id": "15b7da35752e",
       "first_seen": "2026-12-19T15:11:04+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -219,7 +329,7 @@
       "posted": "2026-12-16",
       "id": "516ed62a36a7",
       "first_seen": "2026-12-19T15:11:04+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -230,7 +340,7 @@
       "posted": "2026-12-15",
       "id": "79506b4e30fa",
       "first_seen": "2026-12-19T15:11:04+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -241,7 +351,7 @@
       "posted": "2026-12-14",
       "id": "36863574b27f",
       "first_seen": "2026-12-19T15:11:04+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -249,10 +359,10 @@
       "title": "Managing Director - IT Revenue Systems",
       "location": "Columbus, OH",
       "url": "https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/Managing-Director---IT-Revenue-Systems_R21970",
-      "posted": "2026-12-18",
+      "posted": "2026-12-19",
       "id": "450431c4d9e4",
       "first_seen": "2026-12-19T09:19:31+00:00",
-      "last_seen": "2026-12-20T21:39:42+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -263,7 +373,7 @@
       "posted": "",
       "id": "c74992d1841f",
       "first_seen": "2026-12-19T00:37:38+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -274,7 +384,7 @@
       "posted": "2026-12-18T00:00:00.000+0000",
       "id": "d4ddd626c3bd",
       "first_seen": "2026-12-19T00:37:38+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -282,10 +392,10 @@
       "title": "Healthcare Quality AI Analyst II",
       "location": "Remote",
       "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/AI-Analyst-II_R14687",
-      "posted": "2026-12-18",
+      "posted": "2026-12-19",
       "id": "6a4ab4b46b79",
       "first_seen": "2026-12-18T19:58:18+00:00",
-      "last_seen": "2026-12-20T12:19:19+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -293,10 +403,10 @@
       "title": "AI Analyst IV",
       "location": "Remote",
       "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/AI-Analyst-IV_R14794",
-      "posted": "2026-12-17",
+      "posted": "2026-12-18",
       "id": "7fb00f45bbde",
       "first_seen": "2026-12-18T19:58:18+00:00",
-      "last_seen": "2026-12-20T12:19:19+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -304,10 +414,10 @@
       "title": "Principal Technical Project Manager",
       "location": "Raymond, Ohio, United States",
       "url": "https://careers.honda.com/us/en/job/13646",
-      "posted": "2026-12-16T00:00:00.000+0000",
+      "posted": "2026-12-18T00:00:00.000+0000",
       "id": "51e04f575bd6",
       "first_seen": "2026-12-18T19:58:18+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -318,7 +428,7 @@
       "posted": "",
       "id": "2ca6d52426f3",
       "first_seen": "2026-12-18T19:58:18+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -329,7 +439,7 @@
       "posted": "2026-12-18",
       "id": "4dcbe7778703",
       "first_seen": "2026-12-18T19:58:18+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -417,7 +527,7 @@
       "posted": "2026-12-17T18:26:10.106+0000",
       "id": "493047dd32ce",
       "first_seen": "2026-12-17T22:10:13+00:00",
-      "last_seen": "2026-12-20T21:39:42+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -425,10 +535,10 @@
       "title": "Telecommunication Field Construction Representative Principal",
       "location": "Findlay, OH",
       "url": "https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Findlay-OH/Telecommunication-Field-Construction-Representative-Principal_R21736",
-      "posted": "2026-12-18",
+      "posted": "2026-12-19",
       "id": "f8cfc83968b4",
       "first_seen": "2026-12-17T22:10:13+00:00",
-      "last_seen": "2026-12-20T21:39:42+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -447,10 +557,10 @@
       "title": "Telecom Consultant - Telecom Consultant Sr",
       "location": "Gahanna, OH",
       "url": "https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Gahanna-OH/Telecom-Consultant---Telecom-Consultant-Sr_R21680",
-      "posted": "2026-12-17",
+      "posted": "2026-12-18",
       "id": "7c7395afe6c5",
       "first_seen": "2026-12-17T22:10:13+00:00",
-      "last_seen": "2026-12-20T21:39:42+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -458,10 +568,10 @@
       "title": "Senior Counsel, Cybersecurity, AI, National Security & Privacy",
       "location": "Columbus, OH",
       "url": "https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/Senior-Counsel--Cybersecurity--AI--National-Security---Privacy_R21884-1",
-      "posted": "2026-12-17",
+      "posted": "2026-12-18",
       "id": "78c3d92e2341",
       "first_seen": "2026-12-17T22:10:13+00:00",
-      "last_seen": "2026-12-20T21:39:42+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -480,10 +590,10 @@
       "title": "Infrastructure Intern - Information Services (Summer 2027)",
       "location": "Maumee, OH",
       "url": "https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Infrastructure-Intern---Information-Services--Summer-2027-_R12475",
-      "posted": "2026-12-03",
+      "posted": "2026-12-04",
       "id": "b6a42d16764f",
       "first_seen": "2026-12-17T22:10:13+00:00",
-      "last_seen": "2026-12-19T15:11:04+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -494,7 +604,7 @@
       "posted": "2026-12-17",
       "id": "dcacb792678b",
       "first_seen": "2026-12-17T22:10:13+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -505,7 +615,7 @@
       "posted": "2026-12-17T00:00:00.000+0000",
       "id": "37806ab5466b",
       "first_seen": "2026-12-17T22:10:13+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -527,7 +637,7 @@
       "posted": "2026-12-15",
       "id": "a6d8a66f6050",
       "first_seen": "2026-12-17T18:08:15+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -549,7 +659,7 @@
       "posted": "2026-12-17",
       "id": "506d4d979f3d",
       "first_seen": "2026-12-17T18:08:15+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -604,7 +714,7 @@
       "posted": "2026-12-17T13:17:06.236Z",
       "id": "b9e522f4f6cd",
       "first_seen": "2026-12-17T18:08:15+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -615,7 +725,7 @@
       "posted": "",
       "id": "e953715a159c",
       "first_seen": "2026-12-17T18:08:15+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -626,7 +736,7 @@
       "posted": "2026-12-16T21:24:27.670+0000",
       "id": "beca3f784102",
       "first_seen": "2026-12-17T09:49:19+00:00",
-      "last_seen": "2026-12-20T21:39:42+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -648,7 +758,7 @@
       "posted": "2026-12-16T14:58:40-05:00",
       "id": "d73f2c6ae518",
       "first_seen": "2026-12-17T01:55:16+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -681,7 +791,7 @@
       "posted": "2026-12-16",
       "id": "ff969df8a040",
       "first_seen": "2026-12-17T01:55:16+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -714,7 +824,7 @@
       "posted": "2026-12-16T18:39:24.13",
       "id": "3f95c2d8ec06",
       "first_seen": "2026-12-16T19:40:05+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -725,7 +835,7 @@
       "posted": "2026-12-16T18:49:18.56",
       "id": "38cce8757509",
       "first_seen": "2026-12-16T19:40:05+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -736,7 +846,7 @@
       "posted": "2026-12-14",
       "id": "9dcc309e2431",
       "first_seen": "2026-12-16T19:40:05+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -747,7 +857,7 @@
       "posted": "2026-12-16T13:23:52-05:00",
       "id": "e62ce8059ff6",
       "first_seen": "2026-12-16T19:40:05+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -758,7 +868,7 @@
       "posted": "2026-12-16T14:15:02-05:00",
       "id": "99f73fea2249",
       "first_seen": "2026-12-16T19:40:05+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -769,7 +879,7 @@
       "posted": "2026-12-16T10:51:11-05:00",
       "id": "d388fd345485",
       "first_seen": "2026-12-16T19:40:05+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -780,7 +890,7 @@
       "posted": "2026-12-16",
       "id": "f0891fb279eb",
       "first_seen": "2026-12-16T19:40:05+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -824,7 +934,7 @@
       "posted": "2026-12-16",
       "id": "78e2ffa85178",
       "first_seen": "2026-12-16T19:40:05+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -835,7 +945,7 @@
       "posted": "2026-12-17",
       "id": "c5c054d22c59",
       "first_seen": "2026-12-16T19:40:05+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -846,7 +956,7 @@
       "posted": "2026-12-16T00:00:00.000+0000",
       "id": "8607f38e8f49",
       "first_seen": "2026-12-16T19:40:05+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -857,7 +967,7 @@
       "posted": "2018-04-22T17:57:54.000+0000",
       "id": "5623e569146c",
       "first_seen": "2026-12-16T19:40:05+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -868,7 +978,7 @@
       "posted": "2026-12-15T17:42:43.675+0000",
       "id": "6d6759a90bda",
       "first_seen": "2026-12-16T08:37:08+00:00",
-      "last_seen": "2026-12-20T21:39:42+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -879,7 +989,7 @@
       "posted": "2026-12-15T23:59:00.753+0000",
       "id": "c4836247653d",
       "first_seen": "2026-12-16T08:37:08+00:00",
-      "last_seen": "2026-12-20T21:39:42+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -890,7 +1000,7 @@
       "posted": "2026-12-15T15:30:37.533+0000",
       "id": "5cc0cd13a693",
       "first_seen": "2026-12-16T08:37:08+00:00",
-      "last_seen": "2026-12-20T21:39:42+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -901,7 +1011,7 @@
       "posted": "",
       "id": "85d855cb9634",
       "first_seen": "2026-12-16T08:37:08+00:00",
-      "last_seen": "2026-12-21T15:12:30+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -912,7 +1022,7 @@
       "posted": "",
       "id": "83b5cf1e79c6",
       "first_seen": "2026-12-16T08:37:08+00:00",
-      "last_seen": "2026-12-21T15:12:30+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -956,7 +1066,7 @@
       "posted": "2026-12-15T00:00:00.000+0000",
       "id": "9d002b764057",
       "first_seen": "2026-12-16T08:37:08+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -967,7 +1077,7 @@
       "posted": "",
       "id": "e1395ff72f31",
       "first_seen": "2026-12-16T08:37:08+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1011,7 +1121,7 @@
       "posted": "2022-12-08T15:31:47.000+0000",
       "id": "1112c9e73f25",
       "first_seen": "2026-12-15T15:30:59+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1022,7 +1132,7 @@
       "posted": "2018-04-22T17:57:54.000+0000",
       "id": "c618c8a89a4d",
       "first_seen": "2026-12-15T15:30:59+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1033,7 +1143,7 @@
       "posted": "2026-12-14T22:07:38.924Z",
       "id": "f0460e37c01c",
       "first_seen": "2026-12-15T15:30:59+00:00",
-      "last_seen": "2026-12-20T21:39:42+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1052,10 +1162,10 @@
       "title": "Epic eLearning Design Specialist",
       "location": "Remote - US",
       "url": "https://promedica.wd12.myworkdayjobs.com/External_Careers/job/Remote---US/Epic-eLearning-Design-Specialist_JR-10741",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "id": "3c356de0fc8c",
       "first_seen": "2026-12-14T19:12:57+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1110,7 +1220,7 @@
       "posted": "2018-04-22T17:57:54.000+0000",
       "id": "73353bbcbdea",
       "first_seen": "2026-12-14T19:12:57+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1121,7 +1231,7 @@
       "posted": "",
       "id": "52a3e1aea0ab",
       "first_seen": "2026-12-14T19:12:57+00:00",
-      "last_seen": "2026-12-19T00:37:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1184,10 +1294,10 @@
       "title": "Supply Chain Data Governance Lead",
       "location": "Columbus, OH",
       "url": "https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/Data-Governance-Lead_R21466",
-      "posted": "2026-12-10",
+      "posted": "2026-12-11",
       "id": "543b875289b0",
       "first_seen": "2026-12-14T00:58:23+00:00",
-      "last_seen": "2026-12-20T21:39:42+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1206,10 +1316,10 @@
       "title": "Data Scientist (Sr) - Economic Forecasting",
       "location": "Columbus, OH",
       "url": "https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/Data-Scientist--Sr----Economic-Forecasting_R21547",
-      "posted": "2026-12-10",
+      "posted": "2026-12-11",
       "id": "9eda3b1d3bb3",
       "first_seen": "2026-12-14T00:58:23+00:00",
-      "last_seen": "2026-12-20T21:39:42+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1231,7 +1341,7 @@
       "posted": "2019-09-25T17:09:18.000+0000",
       "id": "13a8f897e879",
       "first_seen": "2026-12-14T00:58:23+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1286,7 +1396,7 @@
       "posted": "2026-12-11",
       "id": "c4eef4790919",
       "first_seen": "2026-12-12T18:11:54+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1297,7 +1407,7 @@
       "posted": "2026-12-11",
       "id": "2306d3945c8b",
       "first_seen": "2026-12-12T18:11:54+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1308,7 +1418,7 @@
       "posted": "2026-12-11",
       "id": "4faa9c123386",
       "first_seen": "2026-12-12T18:11:54+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1319,7 +1429,7 @@
       "posted": "2026-12-09",
       "id": "94dee9f1ee71",
       "first_seen": "2026-12-12T18:11:54+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1330,7 +1440,7 @@
       "posted": "2018-04-22T17:57:54.000+0000",
       "id": "cff59796b447",
       "first_seen": "2026-12-12T18:11:54+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1341,7 +1451,7 @@
       "posted": "2026-12-12T00:00:00.000+0000",
       "id": "0738d004481f",
       "first_seen": "2026-12-12T18:11:54+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1363,7 +1473,7 @@
       "posted": "2026-12-10T19:53:44.830+0000",
       "id": "4bd14f437b01",
       "first_seen": "2026-12-12T02:38:59+00:00",
-      "last_seen": "2026-12-20T21:39:42+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1374,7 +1484,7 @@
       "posted": "2026-12-09",
       "id": "f33dcf975e23",
       "first_seen": "2026-12-12T02:38:59+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1385,7 +1495,7 @@
       "posted": "2026-12-09",
       "id": "f72ede88d767",
       "first_seen": "2026-12-12T02:38:59+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1415,10 +1525,10 @@
       "title": "Manager, Enterprise Data Governance - A&F Co.",
       "location": "Columbus, Ohio",
       "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/Manager--Enterprise-Data-Governance---A-F-Co_JR104340",
-      "posted": "2026-12-11",
+      "posted": "2026-12-12",
       "id": "19fd1bc71fbe",
       "first_seen": "2026-12-12T02:38:59+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1448,10 +1558,10 @@
       "title": "AI Senior Project Manager",
       "location": "Columbus, OH",
       "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/AI-Senior-Project-Manager_R0078212",
-      "posted": "2026-12-11",
+      "posted": "2026-12-12",
       "id": "7b1d8418fc05",
       "first_seen": "2026-12-12T02:38:59+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1503,10 +1613,10 @@
       "title": "Automation Developer Analyst Sr",
       "location": "Columbus, OH",
       "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Automation-Developer-Analyst-Sr_R0078114",
-      "posted": "2026-12-10",
+      "posted": "2026-12-11",
       "id": "b678cccf31c8",
       "first_seen": "2026-12-11T09:27:50+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1517,7 +1627,7 @@
       "posted": "",
       "id": "d21b47b9db15",
       "first_seen": "2026-12-11T09:27:50+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1536,10 +1646,10 @@
       "title": "Senior Cloud Engineer (golden gate)",
       "location": "Covington, KY",
       "url": "https://wd1.myworkdaysite.com/recruiting/fmr/FidelityCareers/job/Covington-KY/Senior-Cloud-Engineer--golden-gate-_2138232",
-      "posted": "2026-12-10",
+      "posted": "2026-12-11",
       "id": "6cd358bd5552",
       "first_seen": "2026-12-11T09:27:50+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1550,7 +1660,7 @@
       "posted": "2026-12-10T14:10:12.393+0000",
       "id": "c2c73357321b",
       "first_seen": "2026-12-10T18:12:53+00:00",
-      "last_seen": "2026-12-20T21:39:42+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1572,7 +1682,7 @@
       "posted": "2026-12-08",
       "id": "ee9b7a6a90dc",
       "first_seen": "2026-12-10T18:12:53+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1583,7 +1693,7 @@
       "posted": "2026-12-07",
       "id": "0a9a74ffe86c",
       "first_seen": "2026-12-10T18:12:53+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1638,7 +1748,7 @@
       "posted": "",
       "id": "eac89f794c7a",
       "first_seen": "2026-12-10T03:09:01+00:00",
-      "last_seen": "2026-12-21T15:12:30+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1660,7 +1770,7 @@
       "posted": "2018-04-22T17:57:54.000+0000",
       "id": "f015bd4ef7d8",
       "first_seen": "2026-12-10T03:09:01+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1671,7 +1781,7 @@
       "posted": "",
       "id": "31b92a3940e3",
       "first_seen": "2026-12-10T03:09:01+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1682,7 +1792,7 @@
       "posted": "",
       "id": "8f7345490be7",
       "first_seen": "2026-12-10T03:09:01+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1693,7 +1803,7 @@
       "posted": "",
       "id": "bebc8f3b8b7d",
       "first_seen": "2026-12-10T03:09:01+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1748,7 +1858,7 @@
       "posted": "2026-12-08T00:00:00.000+0000",
       "id": "b798a488098a",
       "first_seen": "2026-12-09T11:24:23+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1770,7 +1880,7 @@
       "posted": "2026-12-08",
       "id": "1b32f58cf1e3",
       "first_seen": "2026-12-08T23:49:31+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1781,7 +1891,7 @@
       "posted": "2026-12-11T13:34:12-05:00",
       "id": "4bc5bc2403f7",
       "first_seen": "2026-12-08T23:49:31+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1880,7 +1990,7 @@
       "posted": "",
       "id": "6772dccd5f31",
       "first_seen": "2026-12-08T23:49:31+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1891,7 +2001,7 @@
       "posted": "",
       "id": "38cc7829c889",
       "first_seen": "2026-12-08T23:49:31+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1913,7 +2023,7 @@
       "posted": "2026-12-07",
       "id": "5c78aab7ecd0",
       "first_seen": "2026-12-07T23:03:00+00:00",
-      "last_seen": "2026-12-20T21:39:42+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1924,7 +2034,7 @@
       "posted": "",
       "id": "7993091028b4",
       "first_seen": "2026-12-07T23:03:00+00:00",
-      "last_seen": "2026-12-21T15:12:30+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -1976,10 +2086,10 @@
       "title": "Software Engineer, Python",
       "location": "Covington, KY",
       "url": "https://wd1.myworkdaysite.com/recruiting/fmr/FidelityCareers/job/Covington-KY/Software-Engineer--Python_2137843-2",
-      "posted": "2026-12-07",
+      "posted": "2026-12-08",
       "id": "db847fef6d2c",
       "first_seen": "2026-12-07T23:03:00+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2023,7 +2133,7 @@
       "posted": "2026-12-04",
       "id": "b13cce0a9035",
       "first_seen": "2026-12-05T18:08:53+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2034,7 +2144,7 @@
       "posted": "2026-12-04",
       "id": "4d4d6a38853f",
       "first_seen": "2026-12-05T18:08:53+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2056,7 +2166,7 @@
       "posted": "2026-12-03",
       "id": "94e3b6ab61a6",
       "first_seen": "2026-12-05T18:08:53+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2067,7 +2177,7 @@
       "posted": "2026-12-02",
       "id": "2ca0f4a9b2b3",
       "first_seen": "2026-12-05T18:08:53+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2108,10 +2218,10 @@
       "title": "IAM RACF Security Engineer - Expert",
       "location": "Columbus, OH",
       "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/IAM-Engineer---Expert_R0077775",
-      "posted": "2026-12-03",
+      "posted": "2026-12-04",
       "id": "60386ab338b6",
       "first_seen": "2026-12-05T07:51:06+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2133,7 +2243,7 @@
       "posted": "",
       "id": "d8af5cb88b41",
       "first_seen": "2026-12-05T07:51:06+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2144,7 +2254,7 @@
       "posted": "2026-12-04T12:08:11-05:00",
       "id": "0e5f40739710",
       "first_seen": "2026-12-04T22:42:57+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2177,7 +2287,7 @@
       "posted": "2026-12-04T16:39:50-05:00",
       "id": "5d04ecb92623",
       "first_seen": "2026-12-04T22:42:57+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2188,7 +2298,7 @@
       "posted": "2026-12-04T16:43:20-05:00",
       "id": "430218c23739",
       "first_seen": "2026-12-04T22:42:57+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2199,7 +2309,7 @@
       "posted": "2026-12-04",
       "id": "584b59c65a28",
       "first_seen": "2026-12-04T22:42:57+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2210,7 +2320,7 @@
       "posted": "",
       "id": "7d7aa7169d5e",
       "first_seen": "2026-12-04T22:42:57+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2232,7 +2342,7 @@
       "posted": "2026-12-02",
       "id": "1cb41cd80e53",
       "first_seen": "2026-12-04T15:03:20+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2265,7 +2375,7 @@
       "posted": "2026-12-02",
       "id": "560c0b4f267c",
       "first_seen": "2026-12-04T04:23:26+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2298,7 +2408,7 @@
       "posted": "2026-12-15T16:10:42-05:00",
       "id": "c96add3af293",
       "first_seen": "2026-12-04T04:23:26+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2309,7 +2419,7 @@
       "posted": "2026-12-15T16:09:53-05:00",
       "id": "78446c534bce",
       "first_seen": "2026-12-04T04:23:26+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2320,7 +2430,7 @@
       "posted": "2026-12-07T09:12:23-05:00",
       "id": "8b0f706b8565",
       "first_seen": "2026-12-04T04:23:26+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2331,7 +2441,7 @@
       "posted": "2026-12-03T11:30:09-05:00",
       "id": "7cbcd55d468f",
       "first_seen": "2026-12-04T04:23:26+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2364,7 +2474,7 @@
       "posted": "2026-12-03",
       "id": "b57d865aefb9",
       "first_seen": "2026-12-04T04:23:26+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2375,7 +2485,7 @@
       "posted": "2026-12-03",
       "id": "98cb0769b72f",
       "first_seen": "2026-12-04T04:23:26+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2386,7 +2496,7 @@
       "posted": "2026-12-03",
       "id": "ffc108d682b6",
       "first_seen": "2026-12-04T04:23:26+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2441,7 +2551,7 @@
       "posted": "",
       "id": "38104e17a7ab",
       "first_seen": "2026-12-04T04:23:26+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2452,7 +2562,7 @@
       "posted": "",
       "id": "77f4fde7b4fe",
       "first_seen": "2026-12-04T04:23:26+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2474,7 +2584,7 @@
       "posted": "",
       "id": "6e913eda0005",
       "first_seen": "2026-12-04T04:23:26+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2518,7 +2628,7 @@
       "posted": "2026-11-30",
       "id": "228f0b9bd654",
       "first_seen": "2026-12-03T02:19:33+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2529,7 +2639,7 @@
       "posted": "2026-12-02T07:38:41-05:00",
       "id": "e83bd30ebdd4",
       "first_seen": "2026-12-03T02:19:33+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2540,7 +2650,7 @@
       "posted": "",
       "id": "2e99aa81a0da",
       "first_seen": "2026-12-03T02:19:33+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2573,7 +2683,7 @@
       "posted": "2026-12-03",
       "id": "50af2bc3c9b5",
       "first_seen": "2026-12-03T02:19:33+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2584,7 +2694,7 @@
       "posted": "2018-04-22T17:57:54.000+0000",
       "id": "5d759c06d2ea",
       "first_seen": "2026-12-03T02:19:33+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2595,7 +2705,7 @@
       "posted": "2026-12-02T00:00:00.000+0000",
       "id": "403b8d5dc58f",
       "first_seen": "2026-12-03T02:19:33+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2606,7 +2716,7 @@
       "posted": "",
       "id": "b076050e6d1a",
       "first_seen": "2026-12-03T02:19:33+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2617,7 +2727,7 @@
       "posted": "",
       "id": "d5a71f5f39a3",
       "first_seen": "2026-12-03T02:19:33+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2661,7 +2771,7 @@
       "posted": "2026-12-01T17:01:05.811+0000",
       "id": "9817790b26e3",
       "first_seen": "2026-12-02T02:23:24+00:00",
-      "last_seen": "2026-12-20T21:39:42+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2683,7 +2793,7 @@
       "posted": "2026-12-01",
       "id": "be545d1af5b0",
       "first_seen": "2026-12-02T02:23:24+00:00",
-      "last_seen": "2026-12-20T21:39:42+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2694,7 +2804,7 @@
       "posted": "2026-12-01",
       "id": "1c1a9c5d7d46",
       "first_seen": "2026-12-02T02:23:24+00:00",
-      "last_seen": "2026-12-20T21:39:42+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2705,7 +2815,7 @@
       "posted": "2026-12-01",
       "id": "29e20201d8fe",
       "first_seen": "2026-12-02T02:23:24+00:00",
-      "last_seen": "2026-12-20T21:39:42+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2716,7 +2826,7 @@
       "posted": "2026-12-01",
       "id": "6b99167963d6",
       "first_seen": "2026-12-02T02:23:24+00:00",
-      "last_seen": "2026-12-20T21:39:42+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2727,7 +2837,7 @@
       "posted": "",
       "id": "6c701084b8d5",
       "first_seen": "2026-12-02T02:23:24+00:00",
-      "last_seen": "2026-12-21T15:12:30+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2738,7 +2848,7 @@
       "posted": "2026-12-01T12:46:20-05:00",
       "id": "f8653e1735ee",
       "first_seen": "2026-12-02T02:23:24+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2749,7 +2859,7 @@
       "posted": "2026-12-14T11:22:56-05:00",
       "id": "21e059ff9ebe",
       "first_seen": "2026-12-02T02:23:24+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2760,7 +2870,7 @@
       "posted": "2026-12-21T11:55:47-05:00",
       "id": "9a77f855e95b",
       "first_seen": "2026-12-02T02:23:24+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -2881,7 +2991,7 @@
       "posted": "",
       "id": "fc61d09ed3b7",
       "first_seen": "2026-12-02T02:23:24+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -3079,7 +3189,7 @@
       "posted": "",
       "id": "f9b2a79f709b",
       "first_seen": "2026-12-01T06:03:36+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -3090,7 +3200,7 @@
       "posted": "",
       "id": "82eae8d58f76",
       "first_seen": "2026-12-01T06:03:36+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -3101,7 +3211,7 @@
       "posted": "",
       "id": "947f26bb2d79",
       "first_seen": "2026-11-30T03:04:46+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -3134,7 +3244,7 @@
       "posted": "",
       "id": "a433fa89693b",
       "first_seen": "2026-11-29T12:10:00+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -3145,7 +3255,7 @@
       "posted": "2026-11-24",
       "id": "fe739e215768",
       "first_seen": "2026-11-28T20:18:11+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -3178,7 +3288,7 @@
       "posted": "2026-11-26T00:00:00.000+0000",
       "id": "610084bdda6e",
       "first_seen": "2026-11-27T01:59:46+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -3189,7 +3299,7 @@
       "posted": "2026-11-26T14:49:43.316+0000",
       "id": "497ce1311d83",
       "first_seen": "2026-11-26T17:08:55+00:00",
-      "last_seen": "2026-12-20T21:39:42+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -3288,7 +3398,7 @@
       "posted": "2026-12-11T10:04:27-05:00",
       "id": "57c354f28ec1",
       "first_seen": "2026-11-25T19:34:19+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -3332,7 +3442,7 @@
       "posted": "2018-04-22T17:57:54.000+0000",
       "id": "aa39b175ce5b",
       "first_seen": "2026-11-25T19:34:19+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -3343,7 +3453,7 @@
       "posted": "",
       "id": "204754396f98",
       "first_seen": "2026-11-25T19:34:19+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -3552,7 +3662,7 @@
       "posted": "2026-11-24T00:00:00.000+0000",
       "id": "e3fa7ea14fb0",
       "first_seen": "2026-11-25T00:12:50+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -3563,7 +3673,7 @@
       "posted": "",
       "id": "7243c82306f3",
       "first_seen": "2026-11-25T00:12:50+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -3607,7 +3717,7 @@
       "posted": "2026-11-23T21:13:14.803+0000",
       "id": "5b4717f22791",
       "first_seen": "2026-11-24T02:34:20+00:00",
-      "last_seen": "2026-12-20T21:39:42+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -3651,7 +3761,7 @@
       "posted": "2026-11-23T16:41:46-05:00",
       "id": "1976b9de095d",
       "first_seen": "2026-11-24T02:34:20+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -3750,7 +3860,7 @@
       "posted": "2018-04-22T17:57:54.000+0000",
       "id": "8814dae9ef0b",
       "first_seen": "2026-11-23T12:48:32+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -3783,7 +3893,7 @@
       "posted": "",
       "id": "460e62e15181",
       "first_seen": "2026-11-22T11:30:45+00:00",
-      "last_seen": "2026-12-21T15:12:30+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -3805,7 +3915,7 @@
       "posted": "",
       "id": "2ef30610b948",
       "first_seen": "2026-11-22T11:30:45+00:00",
-      "last_seen": "2026-12-21T15:12:30+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -3816,7 +3926,7 @@
       "posted": "",
       "id": "efdd8bec36ff",
       "first_seen": "2026-11-22T11:30:45+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -3838,7 +3948,7 @@
       "posted": "2026-11-17",
       "id": "52310c45462e",
       "first_seen": "2026-11-21T19:28:19+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -3893,7 +4003,7 @@
       "posted": "2018-04-22T17:57:54.000+0000",
       "id": "d7cb8f724f18",
       "first_seen": "2026-11-21T11:18:12+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -3904,7 +4014,7 @@
       "posted": "",
       "id": "5f62dd3ee049",
       "first_seen": "2026-11-21T11:18:12+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -3937,7 +4047,7 @@
       "posted": "2026-05-04T00:00:00.000+0000",
       "id": "9416090c8b4d",
       "first_seen": "2026-11-21T02:36:29+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -3981,7 +4091,7 @@
       "posted": "",
       "id": "3c49ac9b3746",
       "first_seen": "2026-11-20T20:29:51+00:00",
-      "last_seen": "2026-12-21T15:12:30+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -4080,7 +4190,7 @@
       "posted": "2018-04-22T17:57:54.000+0000",
       "id": "9adb7bf1fae2",
       "first_seen": "2026-11-20T11:54:11+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -4135,7 +4245,7 @@
       "posted": "",
       "id": "2fee762a6cbd",
       "first_seen": "2026-11-20T02:45:03+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -4146,7 +4256,7 @@
       "posted": "",
       "id": "c8aeadee942a",
       "first_seen": "2026-11-20T02:45:03+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -4278,7 +4388,7 @@
       "posted": "",
       "id": "4191205402a3",
       "first_seen": "2026-11-19T20:55:19+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -4289,7 +4399,7 @@
       "posted": "",
       "id": "aa6f1a46fb8a",
       "first_seen": "2026-11-19T20:55:19+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -4308,10 +4418,10 @@
       "title": "Systems Engineer",
       "location": "Covington, KY",
       "url": "https://wd1.myworkdaysite.com/recruiting/fmr/FidelityCareers/job/Covington-KY/Systems-Engineer_2138027",
-      "posted": "2026-11-21",
+      "posted": "2026-11-22",
       "id": "eeb28f12b6e5",
       "first_seen": "2026-11-19T20:55:19+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -4322,7 +4432,7 @@
       "posted": "2026-12-10T10:30:24-05:00",
       "id": "43bda2608955",
       "first_seen": "2026-11-19T20:55:19+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -4396,10 +4506,10 @@
       "title": "IS Epic Application Coordinator - HIM",
       "location": "431 S 18th St, Columbus, OH",
       "url": "https://nationwidechildrens.wd5.myworkdayjobs.com/NCHCareers/job/431-S-18th-St-Columbus-OH/IS-Epic-Application-Coordinator---HIM_R-28941-1",
-      "posted": "2026-11-18",
+      "posted": "2026-11-22",
       "id": "9954e2d7ad94",
       "first_seen": "2026-11-19T02:53:39+00:00",
-      "last_seen": "2026-12-08T23:49:31+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -4465,7 +4575,7 @@
       "posted": "2026-11-16",
       "id": "1fda6004c1a8",
       "first_seen": "2026-11-18T20:50:09+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -4476,7 +4586,7 @@
       "posted": "2026-11-16",
       "id": "cb37a8fd28a1",
       "first_seen": "2026-11-18T20:50:09+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -4487,7 +4597,7 @@
       "posted": "2026-11-12",
       "id": "3fcd75c3307a",
       "first_seen": "2026-11-18T20:50:09+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -4498,7 +4608,7 @@
       "posted": "2026-11-19T10:50:07-05:00",
       "id": "18a6f3cfc59b",
       "first_seen": "2026-11-18T20:50:09+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -4509,7 +4619,7 @@
       "posted": "2026-11-23T11:34:46-05:00",
       "id": "d7b26b0e4f26",
       "first_seen": "2026-11-18T20:50:09+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -4539,10 +4649,10 @@
       "title": "OS Platform Engineer III",
       "location": "Easton Ops Cols C Oh",
       "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Easton-Ops-Cols-C-Oh/OS-Platform-Engineer-III_R0077083",
-      "posted": "2026-12-04",
+      "posted": "2026-12-05",
       "id": "079286cffdf0",
       "first_seen": "2026-11-18T20:50:09+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -4608,7 +4718,7 @@
       "posted": "",
       "id": "e6b05daf12c3",
       "first_seen": "2026-11-18T20:50:09+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -4641,7 +4751,7 @@
       "posted": "2026-11-17T16:42:34-05:00",
       "id": "6af7a01cd05d",
       "first_seen": "2026-11-18T03:13:16+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -4652,7 +4762,7 @@
       "posted": "2026-11-17",
       "id": "c72df21d7912",
       "first_seen": "2026-11-18T03:13:16+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -4663,7 +4773,7 @@
       "posted": "2026-12-21T11:55:47-05:00",
       "id": "7efa83a1dc42",
       "first_seen": "2026-11-18T03:13:16+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -4704,10 +4814,10 @@
       "title": "Software Developer - Senior",
       "location": "Columbus, OH",
       "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Software-Developer---Senior_R0077788",
-      "posted": "2026-11-21",
+      "posted": "2026-11-22",
       "id": "2990bda3d939",
       "first_seen": "2026-11-18T03:13:16+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -4737,10 +4847,10 @@
       "title": "Epic Project Manager",
       "location": "Work from Home - Hybrid - Ohio",
       "url": "https://daytonchildrens.wd1.myworkdayjobs.com/dayton_childrens_career_site/job/Work-from-Home---Hybrid---Ohio/Epic-Project-Manager_R24828",
-      "posted": "2026-12-09",
+      "posted": "2026-12-10",
       "id": "6e3779ff3d46",
       "first_seen": "2026-11-18T03:13:16+00:00",
-      "last_seen": "2026-12-20T00:02:19+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -4759,10 +4869,10 @@
       "title": "Data Engineer/Database Administrator",
       "location": "Brooklyn OH",
       "url": "https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=ec39fb3c-5d4b-41bd-8b7e-a1f2950e5063",
-      "posted": "2026-12-12T16:39:05.356Z",
+      "posted": "2026-12-21T17:06:47.494Z",
       "id": "d67420a963dc",
       "first_seen": "2026-11-18T03:13:16+00:00",
-      "last_seen": "2026-12-20T21:39:42+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -4795,7 +4905,7 @@
       "posted": "",
       "id": "89c65dfca0cf",
       "first_seen": "2026-11-17T18:53:12+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -4850,7 +4960,7 @@
       "posted": "2026-12-15T00:00:00.000+0000",
       "id": "901a3a7b1d57",
       "first_seen": "2026-11-17T18:53:12+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -4861,7 +4971,7 @@
       "posted": "2026-12-15T00:00:00.000+0000",
       "id": "7d604b81492f",
       "first_seen": "2026-11-17T18:53:12+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -4971,7 +5081,7 @@
       "posted": "",
       "id": "984d1826edea",
       "first_seen": "2026-11-17T08:10:42+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -4982,7 +5092,7 @@
       "posted": "",
       "id": "7e4cd0d978af",
       "first_seen": "2026-11-17T08:10:42+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -5015,7 +5125,7 @@
       "posted": "2026-11-16T08:58:04-05:00",
       "id": "427b2033a90c",
       "first_seen": "2026-11-16T22:17:30+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -5125,7 +5235,7 @@
       "posted": "2026-12-01T00:00:00.000+0000",
       "id": "43e39dcadbbc",
       "first_seen": "2026-11-16T22:17:30+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -5180,7 +5290,7 @@
       "posted": "2018-04-22T17:57:54.000+0000",
       "id": "77365047e86c",
       "first_seen": "2026-11-16T11:30:13+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -5257,7 +5367,7 @@
       "posted": "2026-11-12",
       "id": "29dc230f47e8",
       "first_seen": "2026-11-14T13:41:42+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -5279,7 +5389,7 @@
       "posted": "2026-11-10",
       "id": "a3e97cd1dae0",
       "first_seen": "2026-11-14T13:41:42+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -5290,7 +5400,7 @@
       "posted": "2026-11-10",
       "id": "5ba22e297352",
       "first_seen": "2026-11-14T13:41:42+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -5301,7 +5411,7 @@
       "posted": "2026-11-09",
       "id": "68109fafd31d",
       "first_seen": "2026-11-14T13:41:42+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -5320,10 +5430,10 @@
       "title": "Manager, Enterprise Engineering Solutions (EES)",
       "location": "Remote",
       "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/Manager--Enterprise-Engineering-Solutions--EES-_R14292",
-      "posted": "2026-11-19",
+      "posted": "2026-12-22",
       "id": "be646ec7146e",
       "first_seen": "2026-11-13T23:48:03+00:00",
-      "last_seen": "2026-12-16T08:37:08+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -5411,7 +5521,7 @@
       "posted": "2026-11-13T00:00:00.000+0000",
       "id": "76815d3eb0b0",
       "first_seen": "2026-11-13T23:48:03+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -5466,7 +5576,7 @@
       "posted": "2026-11-13T00:00:00.000+0000",
       "id": "efa7bfeee8ef",
       "first_seen": "2026-11-13T17:32:35+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -5540,10 +5650,10 @@
       "title": "Software Engineer Senior-1",
       "location": "Main Campus, Columbus, OH",
       "url": "https://nationwidechildrens.wd5.myworkdayjobs.com/NCHCareers/job/Main-Campus-Columbus-OH/Software-Engineer-Senior-1_R-28894-1",
-      "posted": "2026-11-12",
+      "posted": "2026-11-22",
       "id": "57bc6e02c40e",
       "first_seen": "2026-11-12T23:56:08+00:00",
-      "last_seen": "2026-12-08T23:49:31+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -5584,10 +5694,10 @@
       "title": "AI Compliance Analyst II - Healthcare preferred",
       "location": "Remote",
       "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/AI-Compliance-Analyst-II---Healthcare-preferred_R14425",
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "id": "135559c2991c",
       "first_seen": "2026-11-12T18:01:34+00:00",
-      "last_seen": "2026-12-20T12:19:19+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -5639,10 +5749,10 @@
       "title": "Java Developer- API and Microservices",
       "location": "Columbus, OH",
       "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Java-Developer--API-and-Microservices_R0077546",
-      "posted": "2026-11-21",
+      "posted": "2026-11-22",
       "id": "1e931387efed",
       "first_seen": "2026-11-12T18:01:34+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -5675,7 +5785,7 @@
       "posted": "",
       "id": "6159f2b327c1",
       "first_seen": "2026-11-12T18:01:34+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -5686,7 +5796,7 @@
       "posted": "",
       "id": "4aacaaa6165f",
       "first_seen": "2026-11-12T07:26:11+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -6071,7 +6181,7 @@
       "posted": "2026-11-10T00:00:00.000+0000",
       "id": "4386e05566a2",
       "first_seen": "2026-11-10T23:35:55+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -6126,7 +6236,7 @@
       "posted": "2026-11-10",
       "id": "6167f96e6b00",
       "first_seen": "2026-11-10T17:27:45+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -6225,7 +6335,7 @@
       "posted": "",
       "id": "33e62ad4489d",
       "first_seen": "2026-11-10T07:31:55+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -6247,7 +6357,7 @@
       "posted": "2018-04-22T17:57:54.000+0000",
       "id": "6f6142358ea4",
       "first_seen": "2026-11-10T07:31:55+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -6258,7 +6368,7 @@
       "posted": "2018-04-22T17:57:54.000+0000",
       "id": "ba646dc99eec",
       "first_seen": "2026-11-10T07:31:55+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -6269,7 +6379,7 @@
       "posted": "2026-04-23T00:00:00.000+0000",
       "id": "a1cbbfff1941",
       "first_seen": "2026-11-10T07:31:55+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -6368,7 +6478,7 @@
       "posted": "2026-11-09T00:00:00.000+0000",
       "id": "bc40e62d345c",
       "first_seen": "2026-11-09T22:38:51+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -6394,17 +6504,6 @@
       "readme_posted": true
     },
     {
-      "firm": "Compunnel",
-      "title": "Senior Genesys Cloud CX Engineer",
-      "location": "Remote, Oregon, United States",
-      "url": "https://jobs.compunnel.com/jobs/6030937",
-      "posted": "2026-10-22",
-      "id": "f8f89baee2a3",
-      "first_seen": "2026-11-08T13:42:11+00:00",
-      "last_seen": "2026-11-08T19:58:21+00:00",
-      "readme_posted": true
-    },
-    {
       "firm": "Battelle",
       "title": "Junior Embedded Systems Developer",
       "location": "Columbus, OH",
@@ -6412,7 +6511,7 @@
       "posted": "2018-04-22T17:57:54.000+0000",
       "id": "85ad2b276f5a",
       "first_seen": "2026-11-07T22:08:30+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -6423,7 +6522,7 @@
       "posted": "2018-04-22T17:57:54.000+0000",
       "id": "f55cac3d0c9c",
       "first_seen": "2026-11-07T22:08:30+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -6434,7 +6533,7 @@
       "posted": "2026-11-06",
       "id": "f3527d7e689c",
       "first_seen": "2026-11-07T18:04:42+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -6588,7 +6687,7 @@
       "posted": "",
       "id": "3d1aae4115e7",
       "first_seen": "2026-11-07T01:16:07+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -6596,10 +6695,10 @@
       "title": "Engineer/Technical Specialist (Mid \u2013 Sr.) | Generation Control Systems Engineering",
       "location": "Columbus, OH",
       "url": "https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/Engineer-Technical-Specialist--Mid---Sr----Generation-Control-Systems-Engineering_R20547",
-      "posted": "2026-11-23",
+      "posted": "2026-11-24",
       "id": "e84d20fd316b",
       "first_seen": "2026-11-07T01:16:07+00:00",
-      "last_seen": "2026-12-20T21:39:42+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -6783,10 +6882,10 @@
       "title": "Segment Risk Manager - Cybersecurity",
       "location": "Columbus, OH",
       "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Segment-Risk-Manager---Cybersecurity_R0077549-1",
-      "posted": "2026-11-21",
+      "posted": "2026-11-22",
       "id": "b4037b43432f",
       "first_seen": "2026-11-06T19:43:11+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -6830,7 +6929,7 @@
       "posted": "2026-12-12T16:32:37.598Z",
       "id": "5aed8e158702",
       "first_seen": "2026-11-06T19:43:11+00:00",
-      "last_seen": "2026-12-20T21:39:42+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -6841,7 +6940,7 @@
       "posted": "2026-12-12T16:31:44.52Z",
       "id": "f0703c9e8dde",
       "first_seen": "2026-11-06T19:43:11+00:00",
-      "last_seen": "2026-12-20T21:39:42+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -6882,10 +6981,10 @@
       "title": "2027 Summer Internship Program - Cybersecurity",
       "location": "Remote",
       "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Cybersecurity_R14178",
-      "posted": "2026-12-10",
+      "posted": "2026-12-11",
       "id": "7cd3da89f775",
       "first_seen": "2026-11-06T01:55:48+00:00",
-      "last_seen": "2026-12-20T12:19:19+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -6937,10 +7036,10 @@
       "title": "Senior Software Developer",
       "location": "Columbus, OH",
       "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Senior-Software-Developer_R0076613",
-      "posted": "2026-11-21",
+      "posted": "2026-11-22",
       "id": "0bc38a44a576",
       "first_seen": "2026-11-06T01:55:48+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -6962,7 +7061,7 @@
       "posted": "2026-11-05T00:00:00.000+0000",
       "id": "30f90cfabc59",
       "first_seen": "2026-11-06T01:55:48+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -7138,7 +7237,7 @@
       "posted": "1793805184",
       "id": "bb01be9f1798",
       "first_seen": "2026-11-04T21:44:50+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -7149,7 +7248,7 @@
       "posted": "1793804913",
       "id": "bacd42ce0c58",
       "first_seen": "2026-11-04T21:44:50+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -7160,7 +7259,7 @@
       "posted": "",
       "id": "403de9b61829",
       "first_seen": "2026-11-04T21:44:50+00:00",
-      "last_seen": "2026-12-21T15:12:30+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -7237,7 +7336,7 @@
       "posted": "2018-04-22T17:57:54.000+0000",
       "id": "3a00bf8cd922",
       "first_seen": "2026-11-04T21:44:50+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -7542,10 +7641,10 @@
       "title": "AI Analyst IV",
       "location": "Remote",
       "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/AI-Analyst-IV_R14265",
-      "posted": "2026-12-04",
+      "posted": "2026-12-05",
       "id": "d1b64f0badea",
       "first_seen": "2026-11-02T22:04:37+00:00",
-      "last_seen": "2026-12-20T12:19:19+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -7743,7 +7842,7 @@
       "posted": "",
       "id": "7e540442d3d0",
       "first_seen": "2026-11-02T22:04:37+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -7754,7 +7853,7 @@
       "posted": "",
       "id": "19c3854e54f2",
       "first_seen": "2026-11-02T22:04:37+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -7853,7 +7952,7 @@
       "posted": "2026-11-19T20:52:37.668Z",
       "id": "8b5a2b9c930e",
       "first_seen": "2026-11-02T01:02:27+00:00",
-      "last_seen": "2026-12-20T21:39:42+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -7864,7 +7963,7 @@
       "posted": "2026-11-19T20:39:56.697Z",
       "id": "9bead7fcd5cd",
       "first_seen": "2026-11-02T01:02:27+00:00",
-      "last_seen": "2026-12-20T21:39:42+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -7908,7 +8007,7 @@
       "posted": "",
       "id": "d2a807ab5b0b",
       "first_seen": "2026-11-01T13:38:26+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -7919,7 +8018,7 @@
       "posted": "",
       "id": "3c8bd11a7941",
       "first_seen": "2026-11-01T13:38:26+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -7941,7 +8040,7 @@
       "posted": "",
       "id": "9b4e60e00df0",
       "first_seen": "2026-11-01T06:16:36+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -7996,7 +8095,7 @@
       "posted": "2026-10-30T17:09:12-04:00",
       "id": "e27533da4257",
       "first_seen": "2026-10-30T22:40:05+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -8007,7 +8106,7 @@
       "posted": "2026-12-21T17:17:53-05:00",
       "id": "b2643c4d8bb7",
       "first_seen": "2026-10-30T22:40:05+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -8018,7 +8117,7 @@
       "posted": "2026-11-03T12:04:52-05:00",
       "id": "c4707faf91b0",
       "first_seen": "2026-10-30T22:40:05+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -8117,7 +8216,7 @@
       "posted": "2022-12-08T15:31:47.000+0000",
       "id": "accaf888c90a",
       "first_seen": "2026-10-30T22:40:05+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -8205,7 +8304,7 @@
       "posted": "2026-11-17T14:33:58-05:00",
       "id": "d0227dee81c1",
       "first_seen": "2026-10-30T18:26:06+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -8227,7 +8326,7 @@
       "posted": "2026-10-30T11:09:16-04:00",
       "id": "f096df229725",
       "first_seen": "2026-10-30T18:26:06+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -8238,7 +8337,7 @@
       "posted": "2026-10-30T11:09:16-04:00",
       "id": "9ccd3ff1f032",
       "first_seen": "2026-10-30T18:26:06+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -8304,7 +8403,7 @@
       "posted": "",
       "id": "00ed98f7b625",
       "first_seen": "2026-10-30T10:28:35+00:00",
-      "last_seen": "2026-12-21T15:12:30+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -8315,7 +8414,7 @@
       "posted": "2018-04-22T17:57:54.000+0000",
       "id": "5516417d97aa",
       "first_seen": "2026-10-30T10:28:35+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -8348,7 +8447,7 @@
       "posted": "2017-08-11T19:38:54.000Z",
       "id": "3372dad13f1f",
       "first_seen": "2026-10-30T01:20:42+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -8359,7 +8458,7 @@
       "posted": "2017-07-10T14:51:01.000Z",
       "id": "cfe3dd625ad1",
       "first_seen": "2026-10-30T01:20:42+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -8370,7 +8469,7 @@
       "posted": "2017-06-05T16:32:14.000Z",
       "id": "b99eab4188a1",
       "first_seen": "2026-10-30T01:20:42+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -8425,7 +8524,7 @@
       "posted": "2018-04-22T17:57:54.000+0000",
       "id": "1d63c949d6bd",
       "first_seen": "2026-10-30T01:20:42+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -8436,7 +8535,7 @@
       "posted": "2018-04-22T17:57:54.000+0000",
       "id": "9429cd101b3f",
       "first_seen": "2026-10-30T01:20:42+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -8447,7 +8546,7 @@
       "posted": "2018-04-22T17:57:54.000+0000",
       "id": "5599e69fa458",
       "first_seen": "2026-10-30T01:20:42+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -8458,7 +8557,7 @@
       "posted": "2018-04-22T17:57:54.000+0000",
       "id": "bce42d162d85",
       "first_seen": "2026-10-30T01:20:42+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -8480,7 +8579,7 @@
       "posted": "1793802811",
       "id": "e88637124bf3",
       "first_seen": "2026-10-29T18:49:29+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -8502,7 +8601,7 @@
       "posted": "2026-12-09T09:11:28-05:00",
       "id": "20bd1c16883a",
       "first_seen": "2026-10-29T18:49:29+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -8513,7 +8612,7 @@
       "posted": "2026-12-21T08:15:19-05:00",
       "id": "aeb5ee0ce2a7",
       "first_seen": "2026-10-29T18:49:29+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -8612,7 +8711,7 @@
       "posted": "",
       "id": "3781436be3bc",
       "first_seen": "2026-10-29T01:18:25+00:00",
-      "last_seen": "2026-12-21T15:12:30+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -8623,7 +8722,7 @@
       "posted": "",
       "id": "b99d1de27a31",
       "first_seen": "2026-10-29T01:18:25+00:00",
-      "last_seen": "2026-12-21T15:12:30+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -8634,7 +8733,7 @@
       "posted": "",
       "id": "6360b61b1a21",
       "first_seen": "2026-10-29T01:18:25+00:00",
-      "last_seen": "2026-12-21T15:12:30+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -8645,7 +8744,7 @@
       "posted": "",
       "id": "bab7b0e59c39",
       "first_seen": "2026-10-29T01:18:25+00:00",
-      "last_seen": "2026-12-21T15:12:30+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -8821,7 +8920,7 @@
       "posted": "2026-12-12T16:23:34.195Z",
       "id": "9b55038fdcf0",
       "first_seen": "2026-10-28T20:39:01+00:00",
-      "last_seen": "2026-12-20T21:39:42+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -8953,7 +9052,7 @@
       "posted": "2026-10-28T11:51:53.272Z",
       "id": "c8594a6cc504",
       "first_seen": "2026-10-28T13:11:17+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -9162,7 +9261,7 @@
       "posted": "2026-10-27T20:19:45.104Z",
       "id": "fbcbf870a5c2",
       "first_seen": "2026-10-27T22:35:09+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -9173,7 +9272,7 @@
       "posted": "2026-12-12T16:34:56.946Z",
       "id": "71b82f88cb72",
       "first_seen": "2026-10-27T22:35:09+00:00",
-      "last_seen": "2026-12-20T21:39:42+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -9313,10 +9412,10 @@
       "title": "Audit Manager",
       "location": "Covington, KY",
       "url": "https://wd1.myworkdaysite.com/recruiting/fmr/FidelityCareers/job/Covington-KY/Audit-Manager_2137323",
-      "posted": "2026-11-21",
+      "posted": "2026-11-22",
       "id": "fd1b165b1490",
       "first_seen": "2026-10-27T15:42:52+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -9756,7 +9855,7 @@
       "posted": "",
       "id": "5b8da362e40c",
       "first_seen": "2026-10-24T21:07:08+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -9768,28 +9867,6 @@
       "id": "64c9d7a3606b",
       "first_seen": "2026-10-24T16:20:40+00:00",
       "last_seen": "2026-11-14T06:25:28+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Agility Connect",
-      "title": "Sr Data Engineer",
-      "location": "Columbus, OH",
-      "url": "https://agilityconnect.io/jobs/8576",
-      "posted": "2026-10-22",
-      "id": "72069a23d06c",
-      "first_seen": "2026-10-24T16:20:40+00:00",
-      "last_seen": "2026-11-14T06:25:28+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Agility Connect",
-      "title": "Sr Software Engineer",
-      "location": "Columbus, OH",
-      "url": "https://agilityconnect.io/jobs/8573",
-      "posted": "2026-10-22",
-      "id": "fd23af9f3729",
-      "first_seen": "2026-10-24T16:20:40+00:00",
-      "last_seen": "2026-12-08T11:05:27+00:00",
       "readme_posted": true
     },
     {
@@ -9881,17 +9958,6 @@
       "readme_posted": true
     },
     {
-      "firm": "Mindlance",
-      "title": "Engineering/Technical - Quality Assurance Engineer III",
-      "location": "Fairfield, OH",
-      "url": "https://www2.jobdiva.com/portal/?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&compid=0&jobid=29507059#/jobs/29507059",
-      "posted": "2026-10-22",
-      "id": "b01415ed0286",
-      "first_seen": "2026-10-23T21:52:03+00:00",
-      "last_seen": "2026-10-26T20:54:38+00:00",
-      "readme_posted": true
-    },
-    {
       "firm": "Sherwin-Williams",
       "title": "IT Digital Product Manager \u2013Supply Chain Accounting",
       "location": "Cleveland, OH, United States",
@@ -9921,7 +9987,7 @@
       "posted": "2026-10-23",
       "id": "13bbb2facbdf",
       "first_seen": "2026-10-23T21:52:03+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -9976,7 +10042,7 @@
       "posted": "",
       "id": "f0232621f246",
       "first_seen": "2026-10-23T21:52:03+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -9987,7 +10053,7 @@
       "posted": "1793743132",
       "id": "1bbf8900dd4e",
       "first_seen": "2026-10-23T17:31:00+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -10024,17 +10090,6 @@
       "readme_posted": true
     },
     {
-      "firm": "Artech",
-      "title": "Information Technology - ERP Consultant - Oracle",
-      "location": "Remote, TX",
-      "url": "https://www1.jobdiva.com/portal/?a=kvjdnwtsxgckrpsoozx5qc0oueybw1005779v7x6soig8eyqqmzaubfdl9tcx21s&compid=0&jobid=33286902#/jobs/33286902",
-      "posted": "2026-10-22",
-      "id": "0e8ec6a4b4ab",
-      "first_seen": "2026-10-23T05:10:03+00:00",
-      "last_seen": "2026-10-26T13:24:35+00:00",
-      "readme_posted": true
-    },
-    {
       "firm": "Honeywell",
       "title": "Building Automation Systems Programmer",
       "location": "Independence, OH, United States",
@@ -10057,61 +10112,6 @@
       "readme_posted": true
     },
     {
-      "firm": "Russell Tobin",
-      "title": "ERP Consultant",
-      "location": "Remote, TX",
-      "url": "https://www2.jobdiva.com/portal/?a=nyjdnw8rs3eurnjvdink7d2fl4mnyy0b22tjlzi328snknlo1pzpk0ue533mvm7r&compid=2&jobid=29510589#/jobs/29510589",
-      "posted": "2026-10-22",
-      "id": "a0add9cd8328",
-      "first_seen": "2026-10-22T21:59:27+00:00",
-      "last_seen": "2026-10-27T09:18:37+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Artech",
-      "title": "High Availability Mainframe Developer",
-      "location": "Remote, NY",
-      "url": "https://www1.jobdiva.com/portal/?a=kvjdnwtsxgckrpsoozx5qc0oueybw1005779v7x6soig8eyqqmzaubfdl9tcx21s&compid=0&jobid=33286544#/jobs/33286544",
-      "posted": "2026-10-22",
-      "id": "5ce51bd42f21",
-      "first_seen": "2026-10-22T21:59:27+00:00",
-      "last_seen": "2026-10-26T13:24:35+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Artech",
-      "title": "Mainframe Systems Analyst / Interface & Documentation Specialist",
-      "location": "Remote, NY",
-      "url": "https://www1.jobdiva.com/portal/?a=kvjdnwtsxgckrpsoozx5qc0oueybw1005779v7x6soig8eyqqmzaubfdl9tcx21s&compid=0&jobid=33286656#/jobs/33286656",
-      "posted": "2026-10-22",
-      "id": "4f22c8aa95dd",
-      "first_seen": "2026-10-22T21:59:27+00:00",
-      "last_seen": "2026-10-26T13:24:35+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Artech",
-      "title": "SailPoint Developer",
-      "location": "Cleveland, OH",
-      "url": "https://www1.jobdiva.com/portal/?a=kvjdnwtsxgckrpsoozx5qc0oueybw1005779v7x6soig8eyqqmzaubfdl9tcx21s&compid=0&jobid=33285237#/jobs/33285237",
-      "posted": "2026-10-22",
-      "id": "581fb701fa1f",
-      "first_seen": "2026-10-22T21:59:27+00:00",
-      "last_seen": "2026-10-26T13:24:35+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Artech",
-      "title": "Senior Oracle DBA",
-      "location": "Remote",
-      "url": "https://www1.jobdiva.com/portal/?a=kvjdnwtsxgckrpsoozx5qc0oueybw1005779v7x6soig8eyqqmzaubfdl9tcx21s&compid=0&jobid=33284827#/jobs/33284827",
-      "posted": "2026-10-22",
-      "id": "c09928efc793",
-      "first_seen": "2026-10-22T21:59:27+00:00",
-      "last_seen": "2026-10-26T13:24:35+00:00",
-      "readme_posted": true
-    },
-    {
       "firm": "CareSource",
       "title": "Business Analyst IV - Facets/Claim IT experience",
       "location": "Remote",
@@ -10131,39 +10131,6 @@
       "id": "d7b15b134cec",
       "first_seen": "2026-10-22T21:59:27+00:00",
       "last_seen": "2026-11-16T11:30:13+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Fifth Third Bank",
-      "title": "Senior Data Engineer",
-      "location": "Cincinnati, OH",
-      "url": "https://fifththird.wd5.myworkdayjobs.com/53careers/job/Cincinnati-OH/Senior-Data-Engineer_R73824-1",
-      "posted": "2026-10-22",
-      "id": "ecee1dc86dd6",
-      "first_seen": "2026-10-22T21:59:27+00:00",
-      "last_seen": "2026-10-23T17:31:00+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Artech",
-      "title": "Manufacturing Quality Engineer",
-      "location": "Fairfield, OH",
-      "url": "https://www1.jobdiva.com/portal/?a=kvjdnwtsxgckrpsoozx5qc0oueybw1005779v7x6soig8eyqqmzaubfdl9tcx21s&compid=0&jobid=33283519#/jobs/33283519",
-      "posted": "2026-10-22",
-      "id": "532bed57b423",
-      "first_seen": "2026-10-22T17:30:25+00:00",
-      "last_seen": "2026-10-26T13:24:35+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "CareSource",
-      "title": "Senior Financial Data Analyst - Reconciliation & Controls",
-      "location": "Remote",
-      "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/Senior-Financial-Data-Analyst---Reconciliation---Controls_R14067",
-      "posted": "2026-10-22",
-      "id": "ff2fc96f1440",
-      "first_seen": "2026-10-22T17:30:25+00:00",
-      "last_seen": "2026-10-23T12:01:34+00:00",
       "readme_posted": true
     },
     {
@@ -10200,28 +10167,6 @@
       "readme_posted": true
     },
     {
-      "firm": "Honda",
-      "title": "Manufacturing Quality Engineer",
-      "location": "Anna, Ohio, United States",
-      "url": "https://careers.honda.com/us/en/job/12885",
-      "posted": "2026-10-22T00:00:00.000+0000",
-      "id": "e2ed14e19a97",
-      "first_seen": "2026-10-22T17:30:25+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Honda",
-      "title": "Supplier Quality Engineer",
-      "location": "Raymond, Ohio, United States",
-      "url": "https://careers.honda.com/us/en/job/12996",
-      "posted": "2026-10-22T00:00:00.000+0000",
-      "id": "deafbafbea6d",
-      "first_seen": "2026-10-22T17:30:25+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
-      "readme_posted": true
-    },
-    {
       "firm": "Total Quality Logistics",
       "title": "Data Analyst II",
       "location": "Cincinnati, Ohio, USA",
@@ -10240,7 +10185,7 @@
       "posted": "",
       "id": "6ab90c9d34b6",
       "first_seen": "2026-10-22T12:12:16+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -10266,28 +10211,6 @@
       "readme_posted": true
     },
     {
-      "firm": "TRU Staffing Partners",
-      "title": "Senior Data Engineer",
-      "location": "Anywhere",
-      "url": "https://jobs.trustaffingpartners.com/?jobid=7606#/jobs/7606",
-      "posted": "",
-      "id": "5d22401ce0bf",
-      "first_seen": "2026-10-22T04:58:59+00:00",
-      "last_seen": "2026-12-16T08:37:08+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Huntington Bank",
-      "title": "Data Analytics Project Manager",
-      "location": "Columbus, OH",
-      "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Data-Analytics-Project-Manager_R0076976",
-      "posted": "2026-10-22",
-      "id": "879c798aecb5",
-      "first_seen": "2026-10-21T21:58:39+00:00",
-      "last_seen": "2026-11-17T08:10:42+00:00",
-      "readme_posted": true
-    },
-    {
       "firm": "Scotts Miracle-Gro",
       "title": "Technical Manager, Cloud Computing Engineering",
       "location": "Marysville, OH",
@@ -10296,17 +10219,6 @@
       "id": "b9429f6f8139",
       "first_seen": "2026-10-21T21:58:39+00:00",
       "last_seen": "2026-12-01T06:03:36+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Huntington Bank",
-      "title": "Data Engineer Lead",
-      "location": "Columbus, OH",
-      "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Data-Engineer-Lead_R0076720",
-      "posted": "2026-10-22",
-      "id": "3c0827d05ce2",
-      "first_seen": "2026-10-21T17:29:46+00:00",
-      "last_seen": "2026-11-03T07:03:19+00:00",
       "readme_posted": true
     },
     {
@@ -10322,24 +10234,13 @@
     },
     {
       "firm": "American Electric Power",
-      "title": "Data Scientist Intern - Columbus, OH",
-      "location": "Columbus, OH",
-      "url": "https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/Data-Scientist-Intern---Columbus--OH_R20499",
-      "posted": "2026-10-22",
-      "id": "38d391fd1cd9",
-      "first_seen": "2026-10-20T19:35:29+00:00",
-      "last_seen": "2026-11-12T23:56:08+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "American Electric Power",
       "title": "Technology Manager - AI Platforms",
       "location": "Columbus, OH",
       "url": "https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/Technology-Manager---AI-Platforms_R20308",
-      "posted": "2026-11-18",
+      "posted": "2026-12-22",
       "id": "a25011495207",
       "first_seen": "2026-10-20T19:35:29+00:00",
-      "last_seen": "2026-11-18T20:50:09+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -10380,10 +10281,10 @@
       "title": "Senior Mainframe Systems/Platform Engineer",
       "location": "Columbus, OH",
       "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Senior-Mainframe-Systems-Platform-Engineer_R0076755",
-      "posted": "2026-11-21",
+      "posted": "2026-11-22",
       "id": "0ddf1991e0ec",
       "first_seen": "2026-10-19T20:55:23+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -10765,10 +10666,10 @@
       "title": "Lead, Residential Solar QA & Partner Success",
       "location": "Ohio Remote",
       "url": "https://igsenergy.wd1.myworkdayjobs.com/IGS/job/Ohio-Remote/Lead--Residential-Solar-QA---Partner-Success_R6381",
-      "posted": "2026-12-01",
+      "posted": "2026-12-02",
       "id": "a2837e7d1719",
       "first_seen": "2026-10-09T18:47:41+00:00",
-      "last_seen": "2026-12-20T12:19:19+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -10834,7 +10735,7 @@
       "posted": "2026-12-01T09:33:34-05:00",
       "id": "e7e3dba3a832",
       "first_seen": "2026-10-07T19:16:05+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -10889,7 +10790,7 @@
       "posted": "2026-10-30T11:09:16-04:00",
       "id": "a9c0b7f07ba0",
       "first_seen": "2026-10-06T20:43:34+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -10911,7 +10812,7 @@
       "posted": "2026-10-30T11:09:16-04:00",
       "id": "7332ba7cf580",
       "first_seen": "2026-10-05T22:27:48+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -10941,10 +10842,10 @@
       "title": "IS Technical Specialist (Full-Stack SDE)",
       "location": "Columbus, OH",
       "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/IS-Technical-Specialist--Full-Stack-SDE-_R0076340",
-      "posted": "2026-11-21",
+      "posted": "2026-11-22",
       "id": "9d45ac6ca719",
       "first_seen": "2026-10-05T22:27:48+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -10955,7 +10856,7 @@
       "posted": "2026-12-12T16:23:56.749Z",
       "id": "bfbeb68f5525",
       "first_seen": "2026-10-05T22:27:48+00:00",
-      "last_seen": "2026-12-20T21:39:42+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -10988,7 +10889,7 @@
       "posted": "2026-10-24T00:00:00.000+0000",
       "id": "85551480798a",
       "first_seen": "2026-10-03T05:40:41+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -11044,17 +10945,6 @@
       "id": "66fd478d36b5",
       "first_seen": "2026-10-02T18:17:14+00:00",
       "last_seen": "2026-11-11T06:27:13+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "CareSource",
-      "title": "Data Scientist I",
-      "location": "Remote",
-      "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/Data-Scientist-I_R13840",
-      "posted": "2026-10-22",
-      "id": "77fe23dbca50",
-      "first_seen": "2026-10-02T01:12:46+00:00",
-      "last_seen": "2026-11-16T11:30:13+00:00",
       "readme_posted": true
     },
     {
@@ -11117,10 +11007,10 @@
       "title": "Principal OT Systems Engineer - Columbus, OH",
       "location": "United States - Ohio - Columbus",
       "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers2/job/United-States---Ohio---Columbus/Principal-OT-Systems-Engineer---Columbus--OH_31163476",
-      "posted": "2026-11-21",
+      "posted": "2026-11-22",
       "id": "bb237de4ccfe",
       "first_seen": "2026-09-30T20:33:18+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -11205,10 +11095,10 @@
       "title": "Platform Engineer, Content Delivery and Engineering Tools (Remote)",
       "location": "Columbus, Ohio",
       "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/Platform-Engineer--Content-Delivery-and-Engineering-Tools--Remote-_JR103889",
-      "posted": "2026-12-07",
+      "posted": "2026-12-08",
       "id": "3c55aed53607",
       "first_seen": "2026-09-29T18:36:49+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -11231,28 +11121,6 @@
       "id": "411ccd916105",
       "first_seen": "2026-09-29T18:36:49+00:00",
       "last_seen": "2026-12-03T02:19:33+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Vertiv",
-      "title": "Sr Applied AI/ML Software Developer",
-      "location": "Westerville, OH, United States",
-      "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20283126",
-      "posted": "2026-10-22",
-      "id": "1dcee351c46f",
-      "first_seen": "2026-09-29T18:36:49+00:00",
-      "last_seen": "2026-10-28T13:11:17+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Vertiv",
-      "title": "Applied AI/ML Software Developer",
-      "location": "Westerville, OH, United States",
-      "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20283127",
-      "posted": "2026-10-22",
-      "id": "60534960e311",
-      "first_seen": "2026-09-29T18:36:49+00:00",
-      "last_seen": "2026-10-28T13:11:17+00:00",
       "readme_posted": true
     },
     {
@@ -11351,7 +11219,7 @@
       "posted": "2026-12-11T00:00:00.000+0000",
       "id": "a4c74004a59d",
       "first_seen": "2026-09-25T22:00:13+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -11461,7 +11329,7 @@
       "posted": "2026-12-02T00:00:00.000+0000",
       "id": "4479ef416c8c",
       "first_seen": "2026-09-21T20:25:53+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -11590,10 +11458,10 @@
       "title": "IS Technical Specialist (Senior Application Developer and Technical Lead)",
       "location": "Columbus, OH",
       "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/IS-Technical-Specialist--Senior-Application-Developer-and-Technical-Lead-_R0071765-1",
-      "posted": "2026-11-21",
+      "posted": "2026-11-22",
       "id": "e40263f67e0e",
       "first_seen": "2026-09-15T21:49:48+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -12063,10 +11931,10 @@
       "title": "Java Developer III (Senior)",
       "location": "Columbus, OH",
       "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Java-Developer-III--Senior-_R0074924",
-      "posted": "2026-11-21",
+      "posted": "2026-11-22",
       "id": "b7cf73e533b3",
       "first_seen": "2026-09-04T21:13:52+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -12077,7 +11945,7 @@
       "posted": "2026-10-29T00:00:00.000+0000",
       "id": "29ed9528b763",
       "first_seen": "2026-09-04T21:13:52+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -12195,10 +12063,10 @@
       "title": "Senior ETL Developer",
       "location": "525 E. Mound St, Columbus, OH",
       "url": "https://nationwidechildrens.wd5.myworkdayjobs.com/NCHCareers/job/525-E-Mound-St-Columbus-OH/Senior-ETL-Developer_R-27712",
-      "posted": "2026-11-27",
+      "posted": "2026-11-28",
       "id": "ab3ff5a5a7c8",
       "first_seen": "2026-08-26T20:31:13+00:00",
-      "last_seen": "2026-12-08T23:49:31+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -12228,10 +12096,10 @@
       "title": "Senior Cloud Infrastructure Engineer - AWS",
       "location": "431 S 18th St, Columbus, OH",
       "url": "https://nationwidechildrens.wd5.myworkdayjobs.com/NCHCareers/job/431-S-18th-St-Columbus-OH/Senior-Cloud-Infrastructure-Engineer---AWS_R-20751-1",
-      "posted": "2026-11-08",
+      "posted": "2026-11-22",
       "id": "016d923ab383",
       "first_seen": "2026-08-25T13:45:22+00:00",
-      "last_seen": "2026-12-08T23:49:31+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -12371,10 +12239,10 @@
       "title": "Analyst, Fraud Data Analytics and Insights",
       "location": "Covington, KY",
       "url": "https://wd1.myworkdaysite.com/recruiting/fmr/FidelityCareers/job/Covington-KY/Analyst--Fraud-Data-Analytics-and-Insights_2131396-1",
-      "posted": "2026-11-30",
+      "posted": "2026-12-01",
       "id": "5c5bf7ac152e",
       "first_seen": "2026-08-20T22:11:17+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -12789,10 +12657,10 @@
       "title": "IS Systems Analyst Senior IS E-Chart 1",
       "location": "431 S 18th St, Columbus, OH",
       "url": "https://nationwidechildrens.wd5.myworkdayjobs.com/NCHCareers/job/431-S-18th-St-Columbus-OH/IS-Systems-Analyst-Senior-IS-E-Chart-1_2024-53632-2",
-      "posted": "2026-11-08",
+      "posted": "2026-11-22",
       "id": "e2bb6294f642",
       "first_seen": "2026-06-28T21:41:37+00:00",
-      "last_seen": "2026-12-08T23:49:31+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -12822,10 +12690,10 @@
       "title": "The Digital Site Reliability Engineer (SRE) - GCP Cloud Adoption Engineer",
       "location": "Columbus, OH",
       "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/The-Digital-Site-Reliability-Engineer--SRE----GCP-Cloud-Adoption-Engineer_R0069687",
-      "posted": "2026-11-21",
+      "posted": "2026-11-22",
       "id": "29632fd961f7",
       "first_seen": "2026-06-28T00:54:32+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -12833,10 +12701,10 @@
       "title": "Digital - Principal SRE (AI Engineer)",
       "location": "Columbus, OH",
       "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Digital---Principal-SRE-1_R0069689",
-      "posted": "2026-11-21",
+      "posted": "2026-11-22",
       "id": "c0202a23416a",
       "first_seen": "2026-06-28T00:54:32+00:00",
-      "last_seen": "2026-12-21T22:45:38+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     },
     {
@@ -12877,10 +12745,10 @@
       "title": "Software Engineering Lead (Solar Product)",
       "location": "Ohio Remote",
       "url": "https://igsenergy.wd1.myworkdayjobs.com/IGS/job/Ohio-Remote/Software-Engineering-Lead_R6084",
-      "posted": "2026-11-05",
+      "posted": "2026-12-22",
       "id": "40aa4f72b81f",
       "first_seen": "2026-06-27T23:56:59+00:00",
-      "last_seen": "2026-12-05T18:08:53+00:00",
+      "last_seen": "2026-12-22T06:49:15+00:00",
       "readme_posted": true
     }
   ]
