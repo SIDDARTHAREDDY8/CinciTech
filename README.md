@@ -56,27 +56,20 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 8 new roles this update · 1163 tracked total · updated `2026-12-22T23:12:10+00:00`
+### 🆕 5 new roles this update · 1149 tracked total · updated `2026-12-23T06:06:19+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 3 |
-| TRU Staffing Partners | 1 |
-| Bread Financial | 1 |
-| Cincinnati Children's Hospital | 1 |
-| Honda | 1 |
-| Park National Bank | 1 |
+| Robert Half | 4 |
+| Compunnel | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Quality Assurance Coordinator](https://www.roberthalf.com/us/en/job/independence-oh/quality-assurance-coordinator/03340-0013522307-usen) | Robert Half | Independence, OH | 2026-12-22 |
-| [Site Reliability Engineer Sre](https://www.roberthalf.com/us/en/job/maumee-oh/site-reliability-engineer-sre/03340-0013519435-usen) | Robert Half | Maumee, OH | 2026-12-22 |
-| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552195-usen) | Robert Half | Massillon, OH | 2026-12-22 |
-| [AI Advisor](https://jobs.trustaffingpartners.com/?jobid=7492#/jobs/7492) | TRU Staffing Partners | Anywhere | 2026-12-22 |
-| [Lead - Credit Analytics, Data Science](https://alliancedata.wd5.myworkdayjobs.com/breadfinancial_US/job/Columbus-OH/Lead---Credit-Analytics--Data-Science_R1013503) | Bread Financial | Columbus, OH | 2026-12-22 |
-| [Senior Business Intelligence Analyst](https://cincinnatichildrens.wd5.myworkdayjobs.com/careersatcincinnatichildrens/job/Burnet-Campus/Senior-Business-Intelligence-Analyst_JR228519) | Cincinnati Children's Hospital | Burnet Campus | 2026-12-22 |
-| [Data Analytics and BI Assistant Manager](https://careers.honda.com/us/en/job/13712) | Honda | Marysville, Ohio, United States | 2026-12-22 |
-| [Core Systems Analyst](https://recruiting.ultipro.com/PAR1025PNATB/JobBoard/78198a68-8e94-4f76-b970-3a27214b2ee3/OpportunityDetail?opportunityId=bd5903ee-0552-4d66-8a95-8830bd6de24e) | Park National Bank | CEN Newark Alford Bldg | 2026-12-22 |
+| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552182-usen) | Robert Half | Massillon, OH | 2026-12-23 |
+| [Workday Reporting Lead](https://www.roberthalf.com/us/en/job/akron-oh/workday-reporting-lead/03340-0013514417-usen) | Robert Half | Akron, OH | 2026-12-23 |
+| [Software Engineer](https://www.roberthalf.com/us/en/job/maumee-oh/software-engineer/03340-0013530556-usen) | Robert Half | Maumee, OH | 2026-12-23 |
+| [Business Systems Dynamics 365 Analyst](https://www.roberthalf.com/us/en/job/north-canton-oh/business-systems-dynamics-365-analyst/03340-0013554179-usen) | Robert Half | North Canton, OH | 2026-12-23 |
+| [Product SpecialistData Engineering](https://jobs.compunnel.com/jobs/6376972) | Compunnel | Columbus, Ohio, United States | 2026-12-23 |
 <!-- JOBS:END -->
 
 ## How it works
