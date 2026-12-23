@@ -56,22 +56,31 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 6 new roles this update · 1151 tracked total · updated `2026-12-23T13:53:04+00:00`
+### 🆕 11 new roles this update · 1158 tracked total · updated `2026-12-23T20:48:07+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 3 |
-| Agility Connect | 2 |
+| Robert Half | 5 |
 | Vernovis | 1 |
+| Great American Insurance | 1 |
+| FirstEnergy | 1 |
+| Procter & Gamble | 1 |
+| Cincinnati Insurance | 1 |
+| Cintas | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Quality Assurance Coordinator](https://www.roberthalf.com/us/en/job/independence-oh/quality-assurance-coordinator/03340-0013522307-usen) | Robert Half | Independence, OH | 2026-12-23 |
-| [Site Reliability Engineer Sre](https://www.roberthalf.com/us/en/job/maumee-oh/site-reliability-engineer-sre/03340-0013519435-usen) | Robert Half | Maumee, OH | 2026-12-23 |
-| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552195-usen) | Robert Half | Massillon, OH | 2026-12-23 |
-| [Junior Analytics Engineer](https://agilityconnect.io/jobs/8733) | Agility Connect | Columbus, OH | 2026-12-23 |
-| [Software Engineer](https://agilityconnect.io/jobs/8732) | Agility Connect | Columbus, Ohio | 2026-12-23 |
-| [Software QA Test Engineer](https://vernovis.com/blog/jobs/12394/) | Vernovis | Cincinnati, | 2026-12-23 |
+| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552182-usen) | Robert Half | Massillon, OH | 2026-12-23 |
+| [Workday Reporting Lead](https://www.roberthalf.com/us/en/job/akron-oh/workday-reporting-lead/03340-0013514417-usen) | Robert Half | Akron, OH | 2026-12-23 |
+| [Software Engineer](https://www.roberthalf.com/us/en/job/maumee-oh/software-engineer/03340-0013530556-usen) | Robert Half | Maumee, OH | 2026-12-23 |
+| [Business Systems Dynamics 365 Analyst](https://www.roberthalf.com/us/en/job/north-canton-oh/business-systems-dynamics-365-analyst/03340-0013554179-usen) | Robert Half | North Canton, OH | 2026-12-23 |
+| [Software Engineer](https://www.roberthalf.com/us/en/job/independence-oh/software-engineer/03340-0013555672-usen) | Robert Half | Independence, OH | 2026-12-23 |
+| [Data Engineer](https://vernovis.com/blog/jobs/12395/) | Vernovis | Cincinnati, | 2026-12-23 |
+| [Associate Data Scientist - 2027 Graduate Development Program](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019-1) | Great American Insurance | Richfield, OH (USA) | 2026-12-23 |
+| [Systems Engineer V - Energy Delivery - Smart Meter Strategy - Akron Central Electric Lab](https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/106312) | FirstEnergy | Akron, OH, United States | 2026-12-23 |
+| [Vice President, Information Security – Identity & Access, Data Protection](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Vice-President--Information-Security---Identity---Access--Data-Protection_R000165224) | Procter & Gamble | CINCINNATI GENERAL OFFICES | 2026-12-23 |
+| [Student Opportunities - Data Science Intern - Summer 2027 (Hybrid)](https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=171129) | Cincinnati Insurance | ["OH-Fairfield"] | 2026-12-23 |
+| [HRIS Product Owner at Cintas](https://careers.cintas.com/job/Mason-HRIS-Product-Owner-at-Cintas-OH-45040/1460967700/) | Cintas | OH | 2026-12-23 |
 <!-- JOBS:END -->
 
 ## How it works
