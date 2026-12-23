@@ -56,20 +56,22 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 5 new roles this update · 1149 tracked total · updated `2026-12-23T06:06:19+00:00`
+### 🆕 6 new roles this update · 1151 tracked total · updated `2026-12-23T13:53:04+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 4 |
-| Compunnel | 1 |
+| Robert Half | 3 |
+| Agility Connect | 2 |
+| Vernovis | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552182-usen) | Robert Half | Massillon, OH | 2026-12-23 |
-| [Workday Reporting Lead](https://www.roberthalf.com/us/en/job/akron-oh/workday-reporting-lead/03340-0013514417-usen) | Robert Half | Akron, OH | 2026-12-23 |
-| [Software Engineer](https://www.roberthalf.com/us/en/job/maumee-oh/software-engineer/03340-0013530556-usen) | Robert Half | Maumee, OH | 2026-12-23 |
-| [Business Systems Dynamics 365 Analyst](https://www.roberthalf.com/us/en/job/north-canton-oh/business-systems-dynamics-365-analyst/03340-0013554179-usen) | Robert Half | North Canton, OH | 2026-12-23 |
-| [Product SpecialistData Engineering](https://jobs.compunnel.com/jobs/6376972) | Compunnel | Columbus, Ohio, United States | 2026-12-23 |
+| [Quality Assurance Coordinator](https://www.roberthalf.com/us/en/job/independence-oh/quality-assurance-coordinator/03340-0013522307-usen) | Robert Half | Independence, OH | 2026-12-23 |
+| [Site Reliability Engineer Sre](https://www.roberthalf.com/us/en/job/maumee-oh/site-reliability-engineer-sre/03340-0013519435-usen) | Robert Half | Maumee, OH | 2026-12-23 |
+| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552195-usen) | Robert Half | Massillon, OH | 2026-12-23 |
+| [Junior Analytics Engineer](https://agilityconnect.io/jobs/8733) | Agility Connect | Columbus, OH | 2026-12-23 |
+| [Software Engineer](https://agilityconnect.io/jobs/8732) | Agility Connect | Columbus, Ohio | 2026-12-23 |
+| [Software QA Test Engineer](https://vernovis.com/blog/jobs/12394/) | Vernovis | Cincinnati, | 2026-12-23 |
 <!-- JOBS:END -->
 
 ## How it works
