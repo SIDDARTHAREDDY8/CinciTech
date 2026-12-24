@@ -56,21 +56,32 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 6 new roles this update · 1154 tracked total · updated `2026-12-24T10:22:28+00:00`
+### 🆕 14 new roles this update · 1163 tracked total · updated `2026-12-24T18:49:21+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 5 |
-| Lincoln Electric | 1 |
+| Agility Connect | 7 |
+| Robert Half | 3 |
+| Cleveland Clinic | 2 |
+| TEKsystems | 1 |
+| Medical Mutual of Ohio | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552182-usen) | Robert Half | Massillon, OH | 2026-12-24 |
-| [Workday Reporting Lead](https://www.roberthalf.com/us/en/job/akron-oh/workday-reporting-lead/03340-0013514417-usen) | Robert Half | Akron, OH | 2026-12-24 |
-| [Software Engineer](https://www.roberthalf.com/us/en/job/maumee-oh/software-engineer/03340-0013530556-usen) | Robert Half | Maumee, OH | 2026-12-24 |
-| [Business Systems Dynamics 365 Analyst](https://www.roberthalf.com/us/en/job/north-canton-oh/business-systems-dynamics-365-analyst/03340-0013554179-usen) | Robert Half | North Canton, OH | 2026-12-24 |
-| [Software Engineer](https://www.roberthalf.com/us/en/job/independence-oh/software-engineer/03340-0013555672-usen) | Robert Half | Independence, OH | 2026-12-24 |
-| [IT Business Analyst](https://jobs.lincolnelectric.com/job/Cleveland-IT-Business-Analyst-OH-44117/1450910833/) | Lincoln Electric | OH | 2026-12-24 |
+| [Desktop IT Hardware Refresh Technician](https://careers.teksystems.com/us/en/job/JP-006494940/Desktop-IT-Hardware-Refresh-Technician) | TEKsystems | Bowling Green, Ohio | 2026-12-24 |
+| [Quality Assurance Coordinator](https://www.roberthalf.com/us/en/job/independence-oh/quality-assurance-coordinator/03340-0013522307-usen) | Robert Half | Independence, OH | 2026-12-24 |
+| [Site Reliability Engineer Sre](https://www.roberthalf.com/us/en/job/maumee-oh/site-reliability-engineer-sre/03340-0013519435-usen) | Robert Half | Maumee, OH | 2026-12-24 |
+| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552195-usen) | Robert Half | Massillon, OH | 2026-12-24 |
+| [ETL Developer](https://agilityconnect.io/jobs/8735) | Agility Connect | OH | 2026-12-24 |
+| [Lead Business Systems Analyst](https://agilityconnect.io/jobs/8740) | Agility Connect | OH | 2026-12-24 |
+| [Senior Analytics Engineer](https://agilityconnect.io/jobs/8738) | Agility Connect | Columbus, OH | 2026-12-24 |
+| [Senior Data Engineer](https://agilityconnect.io/jobs/8739) | Agility Connect | Cincinnati, OH | 2026-12-24 |
+| [QA Test Automation Lead](https://agilityconnect.io/jobs/8736) | Agility Connect | OH | 2026-12-24 |
+| [Quality Engineer](https://agilityconnect.io/jobs/8734) | Agility Connect | Cincinnati, Ohio | 2026-12-24 |
+| [Senior DevOps Engineer](https://agilityconnect.io/jobs/8737) | Agility Connect | Cincinnati, Ohio | 2026-12-24 |
+| [Senior Data Scientist / Data Scientist III](https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Remote-Location/Senior-Data-Scientist---Data-Scientist-III_358764) | Cleveland Clinic | Remote Location | 2026-12-24 |
+| [Bioinformatics Technologist](https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Cleveland-Clinic-Main-Campus/Bioinformatics-Technologist_361657-1) | Cleveland Clinic | Cleveland Clinic Main Campus | 2026-12-24 |
+| [IT Security Specialist](https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=b597407d-056a-49e6-97af-3d771842c023) | Medical Mutual of Ohio | Brooklyn OH | 2026-12-24 |
 <!-- JOBS:END -->
 
 ## How it works
