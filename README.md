@@ -56,26 +56,21 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 8 new roles this update · 1151 tracked total · updated `2026-12-24T01:32:08+00:00`
+### 🆕 6 new roles this update · 1154 tracked total · updated `2026-12-24T10:22:28+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 3 |
-| Vernovis | 2 |
-| Stanton House | 1 |
-| Nesco Resource | 1 |
-| DHL | 1 |
+| Robert Half | 5 |
+| Lincoln Electric | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Quality Assurance Coordinator](https://www.roberthalf.com/us/en/job/independence-oh/quality-assurance-coordinator/03340-0013522307-usen) | Robert Half | Independence, OH | 2026-12-24 |
-| [Site Reliability Engineer Sre](https://www.roberthalf.com/us/en/job/maumee-oh/site-reliability-engineer-sre/03340-0013519435-usen) | Robert Half | Maumee, OH | 2026-12-24 |
-| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552195-usen) | Robert Half | Massillon, OH | 2026-12-24 |
-| [Principal Product Security Engineer](https://www.stantonhouse.com/us/jobs/33227-Principal-Product-Security-Engineer) | Stanton House | Chicago, IL (hybrid) | 2026-12-24 |
-| [ERP Integration & Technical Support Consultant](https://vernovis.com/blog/jobs/12399/) | Vernovis | Cincinnati, | 2026-12-24 |
-| [Senior Infor ERP / CPQ Technical Consultant](https://vernovis.com/blog/jobs/12398/) | Vernovis | Cincinnati, | 2026-12-24 |
-| [Cybersecurity GRC Analyst – Continuous Control Monitoring](https://www.nescoresource.com/job-details/cybersecurity-grc-analyst-%E2%80%93-continuous-control-monitoring-in-jobs-1843400) | Nesco Resource | Remote, FL | 2026-12-24 |
-| [Business Data Analyst II](https://cf-apply.jobappnetwork.com/apply/c_dhl/l_en/Business-Data-Analyst-II-USN--job-Westerville-OH-US-11207658.html) | DHL | Westerville, Ohio | 2026-12-24 |
+| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552182-usen) | Robert Half | Massillon, OH | 2026-12-24 |
+| [Workday Reporting Lead](https://www.roberthalf.com/us/en/job/akron-oh/workday-reporting-lead/03340-0013514417-usen) | Robert Half | Akron, OH | 2026-12-24 |
+| [Software Engineer](https://www.roberthalf.com/us/en/job/maumee-oh/software-engineer/03340-0013530556-usen) | Robert Half | Maumee, OH | 2026-12-24 |
+| [Business Systems Dynamics 365 Analyst](https://www.roberthalf.com/us/en/job/north-canton-oh/business-systems-dynamics-365-analyst/03340-0013554179-usen) | Robert Half | North Canton, OH | 2026-12-24 |
+| [Software Engineer](https://www.roberthalf.com/us/en/job/independence-oh/software-engineer/03340-0013555672-usen) | Robert Half | Independence, OH | 2026-12-24 |
+| [IT Business Analyst](https://jobs.lincolnelectric.com/job/Cleveland-IT-Business-Analyst-OH-44117/1450910833/) | Lincoln Electric | OH | 2026-12-24 |
 <!-- JOBS:END -->
 
 ## How it works
