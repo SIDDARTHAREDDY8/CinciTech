@@ -56,18 +56,26 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 3 new roles this update · 1156 tracked total · updated `2026-12-25T10:34:53+00:00`
+### 🆕 12 new roles this update · 1165 tracked total · updated `2026-12-25T18:49:49+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 2 |
-| Cintas | 1 |
+| Robert Half | 12 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Site Reliability Engineer Sre](https://www.roberthalf.com/us/en/job/maumee-oh/site-reliability-engineer-sre/03340-0013519435-usen) | Robert Half | Maumee, OH | 2026-12-25 |
-| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552195-usen) | Robert Half | Massillon, OH | 2026-12-25 |
-| [SAP Security Administrator-Level 3](https://careers.cintas.com/job/Mason-SAP-Security-Administrator-Level-3-OH-45040/1443415300/) | Cintas | OH | 2026-12-25 |
+| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552182-usen) | Robert Half | Massillon, OH | 2026-12-25 |
+| [Workday Reporting Lead](https://www.roberthalf.com/us/en/job/akron-oh/workday-reporting-lead/03340-0013514417-usen) | Robert Half | Akron, OH | 2026-12-25 |
+| [Software Engineer](https://www.roberthalf.com/us/en/job/maumee-oh/software-engineer/03340-0013530556-usen) | Robert Half | Maumee, OH | 2026-12-25 |
+| [Business Systems Dynamics 365 Analyst](https://www.roberthalf.com/us/en/job/north-canton-oh/business-systems-dynamics-365-analyst/03340-0013554179-usen) | Robert Half | North Canton, OH | 2026-12-25 |
+| [Software Engineer](https://www.roberthalf.com/us/en/job/independence-oh/software-engineer/03340-0013555672-usen) | Robert Half | Independence, OH | 2026-12-25 |
+| [Help Deskdesktop Support Analyst](https://www.roberthalf.com/us/en/job/columbus-oh/help-deskdesktop-support-analyst/03410-0013552594-usen) | Robert Half | Columbus, OH | 2026-12-25 |
+| [Data Scientist](https://www.roberthalf.com/us/en/job/lockbourne-oh/data-scientist/03410-0013556855-usen) | Robert Half | Lockbourne, OH | 2026-12-25 |
+| [Information Security Engineer](https://www.roberthalf.com/us/en/job/solon-oh/information-security-engineer/03340-0013556072-usen) | Robert Half | Solon, OH | 2026-12-25 |
+| [Software Developer](https://www.roberthalf.com/us/en/job/columbus-oh/software-developer/03410-0013543043-usen) | Robert Half | Columbus, OH | 2026-12-25 |
+| [Front End Developer](https://www.roberthalf.com/us/en/job/columbus-oh/front-end-developer/03410-0013543038-usen) | Robert Half | Columbus, OH | 2026-12-25 |
+| [Help Deskdesktop Support Analyst](https://www.roberthalf.com/us/en/job/columbus-oh/help-deskdesktop-support-analyst/03410-0013557711-usen) | Robert Half | Columbus, OH | 2026-12-25 |
+| [Networksystems Administrator](https://www.roberthalf.com/us/en/job/columbus-oh/networksystems-administrator/03410-0013550926-usen) | Robert Half | Columbus, OH | 2026-12-25 |
 <!-- JOBS:END -->
 
 ## How it works
