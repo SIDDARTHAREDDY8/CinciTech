@@ -56,32 +56,15 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 16 new roles this update · 1092 tracked total · updated `2026-12-28T01:09:11+00:00`
+### 🆕 1 new roles this update · 1080 tracked total · updated `2026-12-28T11:24:16+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 12 |
-| Medical Mutual of Ohio | 3 |
-| Kroger | 1 |
+| Robert Half | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552182-usen) | Robert Half | Massillon, OH | 2026-12-28 |
-| [Workday Reporting Lead](https://www.roberthalf.com/us/en/job/akron-oh/workday-reporting-lead/03340-0013514417-usen) | Robert Half | Akron, OH | 2026-12-28 |
-| [Software Engineer](https://www.roberthalf.com/us/en/job/maumee-oh/software-engineer/03340-0013530556-usen) | Robert Half | Maumee, OH | 2026-12-28 |
-| [Business Systems Dynamics 365 Analyst](https://www.roberthalf.com/us/en/job/north-canton-oh/business-systems-dynamics-365-analyst/03340-0013554179-usen) | Robert Half | North Canton, OH | 2026-12-28 |
-| [Software Engineer](https://www.roberthalf.com/us/en/job/independence-oh/software-engineer/03340-0013555672-usen) | Robert Half | Independence, OH | 2026-12-28 |
-| [Help Deskdesktop Support Analyst](https://www.roberthalf.com/us/en/job/columbus-oh/help-deskdesktop-support-analyst/03410-0013552594-usen) | Robert Half | Columbus, OH | 2026-12-28 |
-| [Data Scientist](https://www.roberthalf.com/us/en/job/lockbourne-oh/data-scientist/03410-0013556855-usen) | Robert Half | Lockbourne, OH | 2026-12-28 |
-| [Information Security Engineer](https://www.roberthalf.com/us/en/job/solon-oh/information-security-engineer/03340-0013556072-usen) | Robert Half | Solon, OH | 2026-12-28 |
-| [Software Developer](https://www.roberthalf.com/us/en/job/columbus-oh/software-developer/03410-0013543043-usen) | Robert Half | Columbus, OH | 2026-12-28 |
-| [Front End Developer](https://www.roberthalf.com/us/en/job/columbus-oh/front-end-developer/03410-0013543038-usen) | Robert Half | Columbus, OH | 2026-12-28 |
-| [Help Deskdesktop Support Analyst](https://www.roberthalf.com/us/en/job/columbus-oh/help-deskdesktop-support-analyst/03410-0013557711-usen) | Robert Half | Columbus, OH | 2026-12-28 |
-| [Networksystems Administrator](https://www.roberthalf.com/us/en/job/columbus-oh/networksystems-administrator/03410-0013550926-usen) | Robert Half | Columbus, OH | 2026-12-28 |
-| [FRONT END/UTILITY CLERK](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/266074) | Kroger | Cincinnati, OH, United States | 2026-12-28 |
-| [Software Developer - AI Transformation](https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=b871b0ad-1d11-4115-b268-02a837092d97) | Medical Mutual of Ohio | Brooklyn OH | 2026-12-28 |
-| [Software Developer](https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=9b0287f6-fa32-40b8-8df0-3c3b211cd1b3) | Medical Mutual of Ohio | Brooklyn OH | 2026-12-28 |
-| [Software Developer - OnBase](https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=14ccef04-d384-4f0a-bb3d-c575189072be) | Medical Mutual of Ohio | Brooklyn OH | 2026-12-28 |
+| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552195-usen) | Robert Half | Massillon, OH | 2026-12-28 |
 <!-- JOBS:END -->
 
 ## How it works
