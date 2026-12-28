@@ -56,15 +56,41 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 1080 tracked total · updated `2026-12-28T11:24:16+00:00`
+### 🆕 22 new roles this update · 1092 tracked total · updated `2026-12-28T22:31:10+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 1 |
+| Robert Half | 14 |
+| Cintas | 3 |
+| Medical Mutual of Ohio | 2 |
+| TEKsystems | 1 |
+| Vertiv | 1 |
+| DHL | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552195-usen) | Robert Half | Massillon, OH | 2026-12-28 |
+| [Desktop IT Hardware Refresh Technician](https://careers.teksystems.com/us/en/job/JP-006495853/Desktop-IT-Hardware-Refresh-Technician) | TEKsystems | Bowling Green, Ohio | 2026-12-28 |
+| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552182-usen) | Robert Half | Massillon, OH | 2026-12-28 |
+| [Workday Reporting Lead](https://www.roberthalf.com/us/en/job/akron-oh/workday-reporting-lead/03340-0013514417-usen) | Robert Half | Akron, OH | 2026-12-28 |
+| [Software Engineer](https://www.roberthalf.com/us/en/job/maumee-oh/software-engineer/03340-0013530556-usen) | Robert Half | Maumee, OH | 2026-12-28 |
+| [Business Systems Dynamics 365 Analyst](https://www.roberthalf.com/us/en/job/north-canton-oh/business-systems-dynamics-365-analyst/03340-0013554179-usen) | Robert Half | North Canton, OH | 2026-12-28 |
+| [Software Engineer](https://www.roberthalf.com/us/en/job/independence-oh/software-engineer/03340-0013555672-usen) | Robert Half | Independence, OH | 2026-12-28 |
+| [Help Deskdesktop Support Analyst](https://www.roberthalf.com/us/en/job/columbus-oh/help-deskdesktop-support-analyst/03410-0013552594-usen) | Robert Half | Columbus, OH | 2026-12-28 |
+| [Data Scientist](https://www.roberthalf.com/us/en/job/lockbourne-oh/data-scientist/03410-0013556855-usen) | Robert Half | Lockbourne, OH | 2026-12-28 |
+| [Information Security Engineer](https://www.roberthalf.com/us/en/job/solon-oh/information-security-engineer/03340-0013556072-usen) | Robert Half | Solon, OH | 2026-12-28 |
+| [Software Developer](https://www.roberthalf.com/us/en/job/columbus-oh/software-developer/03410-0013543043-usen) | Robert Half | Columbus, OH | 2026-12-28 |
+| [Front End Developer](https://www.roberthalf.com/us/en/job/columbus-oh/front-end-developer/03410-0013543038-usen) | Robert Half | Columbus, OH | 2026-12-28 |
+| [Help Deskdesktop Support Analyst](https://www.roberthalf.com/us/en/job/columbus-oh/help-deskdesktop-support-analyst/03410-0013557711-usen) | Robert Half | Columbus, OH | 2026-12-28 |
+| [Networksystems Administrator](https://www.roberthalf.com/us/en/job/columbus-oh/networksystems-administrator/03410-0013550926-usen) | Robert Half | Columbus, OH | 2026-12-28 |
+| [Software Developer](https://www.roberthalf.com/us/en/job/moraine-oh/software-developer/03410-0013546093-usen) | Robert Half | Moraine, OH | 2026-12-28 |
+| [It Managerdirector](https://www.roberthalf.com/us/en/job/new-albany-oh/it-managerdirector/03410-0013549903-usen) | Robert Half | New Albany, OH | 2026-12-28 |
+| [Associate Application Engineer, AC Power](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20292774) | Vertiv | Delaware, OH, United States | 2026-12-28 |
+| [IT Database Analyst - Oracle E-Business Suite](https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=12e16df6-b4a0-41e8-81a1-ee71b0ecd053) | Medical Mutual of Ohio | Brooklyn OH | 2026-12-28 |
+| [Software Developer](https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=964a53a4-2e4e-408a-af3a-2d91d4a3dc5f) | Medical Mutual of Ohio | Brooklyn OH | 2026-12-28 |
+| [Intern - Data Analytics](https://careers.cintas.com/job/Mason-Intern-Data-Analytics-OH-45040/1461358100/) | Cintas | OH | 2026-12-28 |
+| [Intern - Data Analytics](https://careers.cintas.com/job/Mason-Intern-Data-Analytics-OH-45040/1461357600/) | Cintas | OH | 2026-12-28 |
+| [Intern - Data Analytics](https://careers.cintas.com/job/Mason-Intern-Data-Analytics-OH-45040/1461357800/) | Cintas | OH | 2026-12-28 |
+| [Lead AI Analytics Solution Engineer](https://cf-apply.jobappnetwork.com/apply/c_dhl/l_en/Lead-AI-Analytics-Solution-Engineer-USO-job-Westerville-OH-US-11210758.html) | DHL | Westerville, Ohio | 2026-12-28 |
 <!-- JOBS:END -->
 
 ## How it works
