@@ -56,26 +56,42 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 9 new roles this update · 1058 tracked total · updated `2026-12-30T14:20:59+00:00`
+### 🆕 21 new roles this update · 1068 tracked total · updated `2026-12-30T21:28:43+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Battelle | 4 |
-| Collabera | 3 |
-| Robert Half | 1 |
-| Total Quality Logistics | 1 |
+| Robert Half | 13 |
+| L3Harris | 2 |
+| Vernovis | 1 |
+| ProMedica | 1 |
+| Cleveland Clinic | 1 |
+| Vertiv | 1 |
+| Battelle | 1 |
+| Medical Mutual of Ohio | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552195-usen) | Robert Half | Massillon, OH | 2026-12-30 |
-| [Front End Project Manager](https://jobs.smartrecruiters.com/Collabera2/743999657694743) | Collabera | Mason, OH | 2026-12-30 |
-| [Technical/Help Desk Support](https://jobs.smartrecruiters.com/Collabera2/743999655330136) | Collabera | Mason, OH | 2026-12-30 |
-| [IT Technical Writer](https://jobs.smartrecruiters.com/Collabera2/743999652323334) | Collabera | Mason, OH | 2026-12-30 |
-| [Mid-level Vulnerability Researcher](https://jobs.battelle.org/us/en/job/76252) | Battelle | Columbus, OH | 2026-12-30 |
-| [Junior Vulnerability Researcher](https://jobs.battelle.org/us/en/job/76251) | Battelle | Columbus, OH | 2026-12-30 |
-| [Senior Vulnerability Researcher](https://jobs.battelle.org/us/en/job/76230) | Battelle | Columbus, OH | 2026-12-30 |
-| [Sr. Network Engineer](https://jobs.battelle.org/us/en/job/76273) | Battelle | Columbus, OH | 2026-12-30 |
-| [Senior IT Financial Operations Leader](https://careers.tql.com/en_US/TQLexternalcareers/JobDetail/United-States-Senior-IT-Financial-Operations-Leader/21724?source=External+Career+Site) | Total Quality Logistics | Cincinnati, Ohio, USA | 2026-12-30 |
+| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552182-usen) | Robert Half | Massillon, OH | 2026-12-30 |
+| [Workday Reporting Lead](https://www.roberthalf.com/us/en/job/akron-oh/workday-reporting-lead/03340-0013514417-usen) | Robert Half | Akron, OH | 2026-12-30 |
+| [Software Engineer](https://www.roberthalf.com/us/en/job/independence-oh/software-engineer/03340-0013555672-usen) | Robert Half | Independence, OH | 2026-12-30 |
+| [Help Deskdesktop Support Analyst](https://www.roberthalf.com/us/en/job/columbus-oh/help-deskdesktop-support-analyst/03410-0013552594-usen) | Robert Half | Columbus, OH | 2026-12-30 |
+| [Data Scientist](https://www.roberthalf.com/us/en/job/lockbourne-oh/data-scientist/03410-0013556855-usen) | Robert Half | Lockbourne, OH | 2026-12-30 |
+| [Information Security Engineer](https://www.roberthalf.com/us/en/job/solon-oh/information-security-engineer/03340-0013556072-usen) | Robert Half | Solon, OH | 2026-12-30 |
+| [Software Developer](https://www.roberthalf.com/us/en/job/columbus-oh/software-developer/03410-0013543043-usen) | Robert Half | Columbus, OH | 2026-12-30 |
+| [Front End Developer](https://www.roberthalf.com/us/en/job/columbus-oh/front-end-developer/03410-0013543038-usen) | Robert Half | Columbus, OH | 2026-12-30 |
+| [Help Deskdesktop Support Analyst](https://www.roberthalf.com/us/en/job/columbus-oh/help-deskdesktop-support-analyst/03410-0013557711-usen) | Robert Half | Columbus, OH | 2026-12-30 |
+| [Networksystems Administrator](https://www.roberthalf.com/us/en/job/columbus-oh/networksystems-administrator/03410-0013550926-usen) | Robert Half | Columbus, OH | 2026-12-30 |
+| [Software Developer](https://www.roberthalf.com/us/en/job/moraine-oh/software-developer/03410-0013546093-usen) | Robert Half | Moraine, OH | 2026-12-30 |
+| [It Managerdirector](https://www.roberthalf.com/us/en/job/new-albany-oh/it-managerdirector/03410-0013549903-usen) | Robert Half | New Albany, OH | 2026-12-30 |
+| [Data Analyst](https://www.roberthalf.com/us/en/job/independence-oh/data-analyst/03340-0013559040-usen) | Robert Half | Independence, OH | 2026-12-30 |
+| [ServiceNow Configuration Management Database (CMDB) Analyst](https://vernovis.com/blog/jobs/11424/) | Vernovis | Cincinnati, | 2026-12-30 |
+| [ServiceNow Engineer- Remote](https://promedica.wd12.myworkdayjobs.com/External_Careers/job/Remote---US/ServiceNow-Engineer--Remote_JR-11612) | ProMedica | Remote - US | 2026-12-30 |
+| [Software Developer III - DDI Research & Innovation](https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Cleveland-Clinic-Main-Campus/Software-Developer-III---DDI-Research---Innovation_356270) | Cleveland Clinic | Cleveland Clinic Main Campus | 2026-12-30 |
+| [Preferred Account Representative, Neocloud / AI Factory](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293513) | Vertiv | Columbus, OH, United States | 2026-12-30 |
+| [Software Engineer](https://jobs.battelle.org/us/en/job/76185) | Battelle | Columbus, OH | 2026-12-30 |
+| [Enterprise Business Intelligence & Reporting Analyst](https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=c6687cea-73bc-4643-9ae1-ce7f75e80cf0) | Medical Mutual of Ohio | Brooklyn OH | 2026-12-30 |
+| [Senior Specialist, Supplier Quality Engineering](https://careers.l3harris.com/en/job/mason/senior-specialist-supplier-quality-engineering/4832/105251705344) | L3Harris | Mason, OH | 2026-12-30 |
+| [Senior Specialist, Supplier Quality Engineering](https://careers.l3harris.com/en/job/mason/senior-specialist-supplier-quality-engineering/4832/105251705312) | L3Harris | Mason, OH | 2026-12-30 |
 <!-- JOBS:END -->
 
 ## How it works
