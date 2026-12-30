@@ -56,20 +56,32 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 4 new roles this update · 1063 tracked total · updated `2026-12-29T23:40:43+00:00`
+### 🆕 16 new roles this update · 1068 tracked total · updated `2026-12-30T06:22:50+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Path Robotics | 2 |
-| Robert Half | 1 |
-| FirstEnergy | 1 |
+| Robert Half | 13 |
+| L3Harris | 2 |
+| Compunnel | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552195-usen) | Robert Half | Massillon, OH | 2026-12-29 |
-| [Quality Engineer - Build & Deployment](https://boards.greenhouse.io/pathrobotics/jobs/9002580002?gh_jid=9002580002) | Path Robotics | Columbus, Ohio | 2026-12-29 |
-| [Quality Engineer - Design & Build](https://boards.greenhouse.io/pathrobotics/jobs/9001123002?gh_jid=9001123002) | Path Robotics | Columbus, Ohio | 2026-12-29 |
-| [Systems Engineer V - Smart Network Technology & Engineering - Akron Central Electric Lab](https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/106333) | FirstEnergy | Akron, OH, United States | 2026-12-29 |
+| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552182-usen) | Robert Half | Massillon, OH | 2026-12-30 |
+| [Workday Reporting Lead](https://www.roberthalf.com/us/en/job/akron-oh/workday-reporting-lead/03340-0013514417-usen) | Robert Half | Akron, OH | 2026-12-30 |
+| [Software Engineer](https://www.roberthalf.com/us/en/job/independence-oh/software-engineer/03340-0013555672-usen) | Robert Half | Independence, OH | 2026-12-30 |
+| [Help Deskdesktop Support Analyst](https://www.roberthalf.com/us/en/job/columbus-oh/help-deskdesktop-support-analyst/03410-0013552594-usen) | Robert Half | Columbus, OH | 2026-12-30 |
+| [Data Scientist](https://www.roberthalf.com/us/en/job/lockbourne-oh/data-scientist/03410-0013556855-usen) | Robert Half | Lockbourne, OH | 2026-12-30 |
+| [Information Security Engineer](https://www.roberthalf.com/us/en/job/solon-oh/information-security-engineer/03340-0013556072-usen) | Robert Half | Solon, OH | 2026-12-30 |
+| [Software Developer](https://www.roberthalf.com/us/en/job/columbus-oh/software-developer/03410-0013543043-usen) | Robert Half | Columbus, OH | 2026-12-30 |
+| [Front End Developer](https://www.roberthalf.com/us/en/job/columbus-oh/front-end-developer/03410-0013543038-usen) | Robert Half | Columbus, OH | 2026-12-30 |
+| [Help Deskdesktop Support Analyst](https://www.roberthalf.com/us/en/job/columbus-oh/help-deskdesktop-support-analyst/03410-0013557711-usen) | Robert Half | Columbus, OH | 2026-12-30 |
+| [Networksystems Administrator](https://www.roberthalf.com/us/en/job/columbus-oh/networksystems-administrator/03410-0013550926-usen) | Robert Half | Columbus, OH | 2026-12-30 |
+| [Software Developer](https://www.roberthalf.com/us/en/job/moraine-oh/software-developer/03410-0013546093-usen) | Robert Half | Moraine, OH | 2026-12-30 |
+| [It Managerdirector](https://www.roberthalf.com/us/en/job/new-albany-oh/it-managerdirector/03410-0013549903-usen) | Robert Half | New Albany, OH | 2026-12-30 |
+| [Data Analyst](https://www.roberthalf.com/us/en/job/independence-oh/data-analyst/03340-0013559040-usen) | Robert Half | Independence, OH | 2026-12-30 |
+| [Network Architect](https://jobs.compunnel.com/jobs/6433813) | Compunnel | Avon Lake, Ohio, United States | 2026-12-30 |
+| [Senior Specialist, Application Developer - Full Stack Developer](https://careers.l3harris.com/en/job/united-states/senior-specialist-application-developer-full-stack-developer/4832/105227937104) | L3Harris | Remote | 2026-12-30 |
+| [Lead, Total Rewards - Digital Experience (ServiceNow)](https://careers.l3harris.com/en/job/united-states/lead-total-rewards-digital-experience-servicenow/4832/105227937072) | L3Harris | Remote | 2026-12-30 |
 <!-- JOBS:END -->
 
 ## How it works
