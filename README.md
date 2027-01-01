@@ -56,26 +56,28 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 9 new roles this update · 1013 tracked total · updated `2027-01-01T17:30:51+00:00`
+### 🆕 13 new roles this update · 1021 tracked total · updated `2027-01-01T23:42:23+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 5 |
-| Next Step Systems | 2 |
-| Gina's Tech Jobs | 1 |
-| Root Insurance | 1 |
+| Robert Half | 11 |
+| Root Insurance | 2 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Help Desk Analyst](https://www.roberthalf.com/us/en/job/green-oh/help-desk-analyst/03340-0013560593-usen) | Robert Half | Green, OH | 2027-01-01 |
-| [Internal Audit Manager](https://www.roberthalf.com/us/en/job/cinncinnati-oh/internal-audit-manager/02942-0013559616-usen) | Robert Half | Cinncinnati, OH | 2027-01-01 |
-| [It Product Owner](https://www.roberthalf.com/us/en/job/cincinnati-oh/it-product-owner/01300-0013540086-usen) | Robert Half | Cincinnati, OH | 2027-01-01 |
-| [Db2 Zos Dba](https://www.roberthalf.com/us/en/job/marysville-oh/db2-zos-dba/04837-0013540865-usen) | Robert Half | Marysville, OH | 2027-01-01 |
-| [Help Desk Analyst](https://www.roberthalf.com/us/en/job/green-oh/help-desk-analyst/03340-0013560597-usen) | Robert Half | Green, OH | 2027-01-01 |
-| [Data Analyst, Python Programming – Work From Home](https://www.ginastechjobs.com/job/data-analyst-work-from-home/) | Gina's Tech Jobs | Washington D.C., DC, USA (Remote) | 2027-01-01 |
-| [Network Engineer with Multicast – Work From Home](https://www.nextstepsystems.com/job/network-engineer-with-multicast-work-from-home/) | Next Step Systems | Chicago, IL, USA (Remote) | 2027-01-01 |
-| [Network Engineer with Python – Work From Home](https://www.nextstepsystems.com/job/network-engineer-with-python-work-from-home/) | Next Step Systems | Chicago, IL, USA (Remote) | 2027-01-01 |
-| [Staff Machine Learning Engineer, Pricing Platform](https://ats.rippling.com/joinroot/jobs/eb244920-c537-4fdc-a01c-0fc811a35630) | Root Insurance | Remote (United States) | 2027-01-01 |
+| [Workday Reporting Lead](https://www.roberthalf.com/us/en/job/akron-oh/workday-reporting-lead/03340-0013514417-usen) | Robert Half | Akron, OH | 2027-01-01 |
+| [Help Deskdesktop Support Analyst](https://www.roberthalf.com/us/en/job/columbus-oh/help-deskdesktop-support-analyst/03410-0013552594-usen) | Robert Half | Columbus, OH | 2027-01-01 |
+| [Data Scientist](https://www.roberthalf.com/us/en/job/lockbourne-oh/data-scientist/03410-0013556855-usen) | Robert Half | Lockbourne, OH | 2027-01-01 |
+| [Information Security Engineer](https://www.roberthalf.com/us/en/job/solon-oh/information-security-engineer/03340-0013556072-usen) | Robert Half | Solon, OH | 2027-01-01 |
+| [Software Developer](https://www.roberthalf.com/us/en/job/columbus-oh/software-developer/03410-0013543043-usen) | Robert Half | Columbus, OH | 2027-01-01 |
+| [Front End Developer](https://www.roberthalf.com/us/en/job/columbus-oh/front-end-developer/03410-0013543038-usen) | Robert Half | Columbus, OH | 2027-01-01 |
+| [Help Deskdesktop Support Analyst](https://www.roberthalf.com/us/en/job/columbus-oh/help-deskdesktop-support-analyst/03410-0013557711-usen) | Robert Half | Columbus, OH | 2027-01-01 |
+| [Networksystems Administrator](https://www.roberthalf.com/us/en/job/columbus-oh/networksystems-administrator/03410-0013550926-usen) | Robert Half | Columbus, OH | 2027-01-01 |
+| [Software Developer](https://www.roberthalf.com/us/en/job/moraine-oh/software-developer/03410-0013546093-usen) | Robert Half | Moraine, OH | 2027-01-01 |
+| [It Managerdirector](https://www.roberthalf.com/us/en/job/new-albany-oh/it-managerdirector/03410-0013549903-usen) | Robert Half | New Albany, OH | 2027-01-01 |
+| [Data Analyst](https://www.roberthalf.com/us/en/job/independence-oh/data-analyst/03340-0013559040-usen) | Robert Half | Independence, OH | 2027-01-01 |
+| [Lead Software Engineer, AI Platform](https://ats.rippling.com/joinroot/jobs/3c8a3de6-12c7-4fa8-aa35-5ba7909145d0) | Root Insurance | Remote (United States) | 2027-01-01 |
+| [Staff Software Engineer, AI Systems](https://ats.rippling.com/joinroot/jobs/81f9b048-86d1-40cf-bdc4-200643cf551f) | Root Insurance | Remote (United States) | 2027-01-01 |
 <!-- JOBS:END -->
 
 ## How it works
