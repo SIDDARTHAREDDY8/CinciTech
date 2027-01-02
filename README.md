@@ -56,24 +56,19 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 10 new roles this update · 1004 tracked total · updated `2027-01-02T13:43:36+00:00`
+### 🆕 5 new roles this update · 998 tracked total · updated `2027-01-02T20:07:48+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 10 |
+| Robert Half | 5 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Workday Reporting Lead](https://www.roberthalf.com/us/en/job/akron-oh/workday-reporting-lead/03340-0013514417-usen) | Robert Half | Akron, OH | 2027-01-02 |
-| [Help Deskdesktop Support Analyst](https://www.roberthalf.com/us/en/job/columbus-oh/help-deskdesktop-support-analyst/03410-0013552594-usen) | Robert Half | Columbus, OH | 2027-01-02 |
-| [Data Scientist](https://www.roberthalf.com/us/en/job/lockbourne-oh/data-scientist/03410-0013556855-usen) | Robert Half | Lockbourne, OH | 2027-01-02 |
-| [Software Developer](https://www.roberthalf.com/us/en/job/columbus-oh/software-developer/03410-0013543043-usen) | Robert Half | Columbus, OH | 2027-01-02 |
-| [Front End Developer](https://www.roberthalf.com/us/en/job/columbus-oh/front-end-developer/03410-0013543038-usen) | Robert Half | Columbus, OH | 2027-01-02 |
-| [Help Deskdesktop Support Analyst](https://www.roberthalf.com/us/en/job/columbus-oh/help-deskdesktop-support-analyst/03410-0013557711-usen) | Robert Half | Columbus, OH | 2027-01-02 |
-| [Networksystems Administrator](https://www.roberthalf.com/us/en/job/columbus-oh/networksystems-administrator/03410-0013550926-usen) | Robert Half | Columbus, OH | 2027-01-02 |
-| [Software Developer](https://www.roberthalf.com/us/en/job/moraine-oh/software-developer/03410-0013546093-usen) | Robert Half | Moraine, OH | 2027-01-02 |
-| [It Managerdirector](https://www.roberthalf.com/us/en/job/new-albany-oh/it-managerdirector/03410-0013549903-usen) | Robert Half | New Albany, OH | 2027-01-02 |
-| [Data Analyst](https://www.roberthalf.com/us/en/job/independence-oh/data-analyst/03340-0013559040-usen) | Robert Half | Independence, OH | 2027-01-02 |
+| [Help Desk Analyst](https://www.roberthalf.com/us/en/job/green-oh/help-desk-analyst/03340-0013560593-usen) | Robert Half | Green, OH | 2027-01-02 |
+| [Internal Audit Manager](https://www.roberthalf.com/us/en/job/cinncinnati-oh/internal-audit-manager/02942-0013559616-usen) | Robert Half | Cinncinnati, OH | 2027-01-02 |
+| [It Product Owner](https://www.roberthalf.com/us/en/job/cincinnati-oh/it-product-owner/01300-0013540086-usen) | Robert Half | Cincinnati, OH | 2027-01-02 |
+| [Db2 Zos Dba](https://www.roberthalf.com/us/en/job/marysville-oh/db2-zos-dba/04837-0013540865-usen) | Robert Half | Marysville, OH | 2027-01-02 |
+| [Help Desk Analyst](https://www.roberthalf.com/us/en/job/green-oh/help-desk-analyst/03340-0013560597-usen) | Robert Half | Green, OH | 2027-01-02 |
 <!-- JOBS:END -->
 
 ## How it works
